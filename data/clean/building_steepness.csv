@@ -1,0 +1,1260 @@
+box,id,name,city,storeys,high_rise,ground_model,cells_30m,fabdem_max_30m,dtm_max_30m,fabdem_mean_30m,dtm_mean_30m,cells_50m,fabdem_max_50m,dtm_max_50m,fabdem_mean_50m,dtm_mean_50m,fabdem_clean_nearby,measure,ground_slope_deg,ground_ge25,ground_ge30
+hk_midlevels,hk/5876,Po Fat Bldg,Hong Kong,6.0,False,dtm5_to_30m,6,16.86,14.92,9.33,12.7,12,35.13,15.02,15.01,12.85,False,max_30m,14.92,False,False
+hk_midlevels,hk/5879,Karling House,Hong Kong,6.0,False,dtm5_to_30m,5,25.92,15.5,22.44,13.19,13,34.86,20.07,24.17,13.07,False,max_30m,15.5,False,False
+hk_midlevels,hk/6375,PALATIAL CREST,Hong Kong,6.0,False,dtm5_to_30m,10,38.32,19.45,31.25,15.5,18,38.32,19.45,30.63,13.94,False,max_30m,19.45,False,False
+hk_midlevels,hk/6590,LILY COURT TOWER 1,Hong Kong,3.0,False,dtm5_to_30m,9,25.72,24.21,20.5,15.75,17,34.86,24.21,21.93,14.48,False,max_30m,24.21,False,False
+hk_midlevels,hk/6706,GRAMERCY,Hong Kong,3.0,False,dtm5_to_30m,6,17.21,13.62,10.19,12.85,16,22.74,13.62,12.09,12.16,False,max_30m,13.62,False,False
+hk_midlevels,hk/7010,,Hong Kong,,False,dtm5_to_30m,4,27.84,31.49,26.83,27.15,9,28.56,31.49,26.81,25.56,False,max_30m,31.49,True,True
+hk_midlevels,hk/11523,,Hong Kong,,False,dtm5_to_30m,4,17.42,10.81,12.97,9.52,12,17.61,11.19,12.47,9.36,False,max_30m,10.81,False,False
+hk_midlevels,hk/14190,LKF Tower,Hong Kong,23.0,True,dtm5_to_30m,5,7.0,17.59,4.74,11.56,14,14.69,20.47,5.98,11.82,False,max_30m,17.59,False,False
+hk_midlevels,hk/14191,Dina House,Hong Kong,19.0,False,dtm5_to_30m,9,18.5,22.98,15.07,13.14,19,19.39,32.39,13.23,15.34,False,max_30m,22.98,False,False
+hk_midlevels,hk/14192,Zetland Street Station Building,Hong Kong,1.0,False,dtm5_to_30m,7,18.5,22.81,13.84,15.93,14,18.5,22.81,11.26,15.12,False,max_30m,22.81,False,False
+hk_midlevels,hk/14243,Baskerville House,Hong Kong,14.0,False,dtm5_to_30m,7,18.5,30.64,9.95,20.25,14,18.5,32.39,10.49,19.99,False,max_30m,30.64,True,True
+hk_midlevels,hk/14245,Printing House,Hong Kong,21.0,True,dtm5_to_30m,7,18.5,32.39,12.53,21.55,16,18.5,32.39,11.78,20.0,False,max_30m,32.39,True,True
+hk_midlevels,hk/16189,,Hong Kong,2.0,False,dtm5_to_30m,18,29.56,26.54,23.06,13.04,31,29.92,26.54,21.33,13.01,False,max_30m,26.54,True,False
+hk_midlevels,hk/16322,Robinson Road 8 Substation,Hong Kong,,False,dtm5_to_30m,5,29.56,26.54,26.69,20.75,11,29.92,26.54,25.71,16.56,False,max_30m,26.54,True,False
+hk_midlevels,hk/16323,Regal Crest,Hong Kong,26.0,True,dtm5_to_30m,5,23.87,25.52,21.39,18.86,14,29.56,26.54,20.32,18.35,False,max_30m,25.52,True,False
+hk_midlevels,hk/16640,Pine Court Block F,Hong Kong,6.0,False,dtm5_to_30m,6,13.51,20.61,11.4,16.86,12,15.23,32.71,10.26,18.7,False,max_30m,20.61,False,False
+hk_midlevels,hk/16710,The Albany,Hong Kong,33.0,True,dtm5_to_30m,8,26.87,12.85,15.8,10.53,15,26.87,16.82,16.25,11.02,False,max_30m,12.85,False,False
+hk_midlevels,hk/16711,CANOSSA HOSPITAL,Hong Kong,6.0,False,dtm5_to_30m,12,20.75,30.76,10.75,15.13,23,26.87,32.71,13.95,14.79,False,max_30m,30.76,True,True
+hk_midlevels,hk/16712,Pine Court Block E,Hong Kong,6.0,False,dtm5_to_30m,7,15.23,20.61,11.95,15.6,13,15.23,26.88,9.97,17.25,False,max_30m,20.61,False,False
+hk_midlevels,hk/16713,,Hong Kong,20.0,True,dtm5_to_30m,4,21.66,14.28,18.39,11.84,14,23.48,20.39,15.52,11.22,False,max_30m,14.28,False,False
+hk_midlevels,hk/16769,Kam Yuen Mansion Block F,Hong Kong,7.0,False,dtm5_to_30m,6,13.7,20.15,12.02,11.11,13,14.31,21.54,11.92,11.3,False,max_30m,20.15,False,False
+hk_midlevels,hk/16775,Pine Court Block D,Hong Kong,6.0,False,dtm5_to_30m,5,15.23,19.94,12.99,13.65,13,15.23,21.54,10.77,14.99,False,max_30m,19.94,False,False
+hk_midlevels,hk/16776,Pine Court Block C,Hong Kong,6.0,False,dtm5_to_30m,7,15.23,21.54,12.44,14.41,12,15.23,21.54,10.82,13.49,False,max_30m,21.54,False,False
+hk_midlevels,hk/16777,Pine Court Block B,Hong Kong,6.0,False,dtm5_to_30m,5,15.23,21.54,12.21,14.34,13,15.23,21.54,10.92,13.59,False,max_30m,21.54,False,False
+hk_midlevels,hk/16778,CANOSSA HOSPITAL,Hong Kong,,False,dtm5_to_30m,3,13.25,11.09,12.24,8.83,10,19.1,12.82,12.4,9.82,False,max_30m,11.09,False,False
+hk_midlevels,hk/16779,Kam Yuen Mansion Block J,Hong Kong,7.0,False,dtm5_to_30m,6,15.23,21.54,11.7,13.42,12,15.23,21.54,11.48,13.11,False,max_30m,21.54,False,False
+hk_midlevels,hk/16835,Pine Court Block A,Hong Kong,6.0,False,dtm5_to_30m,6,15.23,21.54,12.29,12.72,14,15.23,21.54,11.24,12.62,False,max_30m,21.54,False,False
+hk_midlevels,hk/16836,Kam Yuen Mansion Block G,Hong Kong,7.0,False,dtm5_to_30m,5,13.7,17.65,11.89,11.05,13,15.23,21.54,12.0,11.71,False,max_30m,17.65,False,False
+hk_midlevels,hk/16837,Kam Yuen Mansion Block H,Hong Kong,7.0,False,dtm5_to_30m,6,13.7,21.54,11.44,12.8,14,15.23,21.54,11.64,12.55,False,max_30m,21.54,False,False
+hk_midlevels,hk/16838,Kam Yuen Mansion Block E,Hong Kong,7.0,False,dtm5_to_30m,6,14.31,20.15,12.25,9.89,13,14.31,20.15,12.15,11.28,False,max_30m,20.15,False,False
+hk_midlevels,hk/16839,Kam Yuen Mansion Block D,Hong Kong,7.0,False,dtm5_to_30m,6,14.31,20.15,12.51,9.58,13,14.31,20.15,12.15,11.28,False,max_30m,20.15,False,False
+hk_midlevels,hk/16840,Kam Yuen Mansion Block B,Hong Kong,7.0,False,dtm5_to_30m,5,14.21,20.15,11.84,12.83,13,14.31,20.15,12.13,12.33,False,max_30m,20.15,False,False
+hk_midlevels,hk/16841,Kam Yuen Mansion Block C,Hong Kong,7.0,False,dtm5_to_30m,6,14.21,20.15,12.15,11.41,12,14.31,20.15,11.88,12.37,False,max_30m,20.15,False,False
+hk_midlevels,hk/16882,Ablutions Block,Hong Kong,4.0,False,dtm5_to_30m,6,19.1,11.19,14.39,10.17,14,21.95,11.19,13.91,9.92,False,max_30m,11.19,False,False
+hk_midlevels,hk/16890,CANOSSA HOSPITAL,Hong Kong,6.0,False,dtm5_to_30m,13,26.87,32.71,13.61,16.8,21,26.87,32.71,15.42,17.67,False,max_30m,32.71,True,True
+hk_midlevels,hk/16900,Robinson Garden Apartment,Hong Kong,11.0,False,dtm5_to_30m,6,15.64,33.5,11.59,22.84,13,15.64,35.51,10.13,25.48,False,max_30m,33.5,True,True
+hk_midlevels,hk/16903,Old Peak Mansion,Hong Kong,6.0,False,dtm5_to_30m,7,14.31,32.71,11.01,22.98,16,14.31,32.71,9.99,20.61,False,max_30m,32.71,True,True
+hk_midlevels,hk/17427,,Hong Kong,,False,dtm5_to_30m,4,41.16,36.12,27.9,23.86,9,45.67,38.51,25.47,22.68,False,max_30m,36.12,True,True
+hk_midlevels,hk/21853,2 & 3 Garden Terrace Block 3,Hong Kong,37.0,True,dtm5_to_30m,7,13.73,27.37,12.14,17.43,16,14.21,27.89,11.4,16.77,False,max_30m,27.37,True,False
+hk_midlevels,hk/32495,,Hong Kong,4.0,False,dtm5_to_30m,12,21.45,27.58,13.69,13.95,22,22.66,31.61,15.13,16.3,False,max_30m,27.58,True,False
+hk_midlevels,hk/41363,Honor Villa,Hong Kong,26.0,True,dtm5_to_30m,6,24.33,16.53,15.24,14.02,13,29.13,16.55,15.77,13.39,False,max_30m,16.53,False,False
+hk_midlevels,hk/45555,OLD PEAK MANSION,Hong Kong,,False,dtm5_to_30m,6,12.43,26.88,7.98,21.43,16,13.51,32.71,10.3,20.5,False,max_30m,26.88,True,False
+hk_midlevels,hk/45797,CODA PLAZA,Hong Kong,4.0,False,dtm5_to_30m,4,25.03,12.2,17.25,8.72,12,26.48,17.14,17.66,11.12,False,max_30m,12.2,False,False
+hk_midlevels,hk/46140,,Hong Kong,3.0,False,dtm5_to_30m,8,17.04,29.35,12.99,20.0,17,17.04,29.35,12.08,18.07,False,max_30m,29.35,True,False
+hk_midlevels,hk/56076,,Hong Kong,,False,dtm5_to_30m,6,28.12,34.21,24.55,29.39,15,28.12,36.4,21.28,29.91,False,max_30m,34.21,True,True
+hk_midlevels,hk/56145,,Hong Kong,,False,dtm5_to_30m,7,27.42,33.81,21.83,27.49,13,28.12,36.4,21.75,28.19,False,max_30m,33.81,True,True
+hk_midlevels,hk/58276,San Fat Building,Hong Kong,6.0,False,dtm5_to_30m,5,22.74,13.62,11.85,12.41,14,30.44,13.62,14.55,12.05,False,max_30m,13.62,False,False
+hk_midlevels,hk/58339,Conway Mansion Block E-F,Hong Kong,20.0,True,dtm5_to_30m,6,14.98,38.7,8.67,24.6,14,14.99,39.49,8.81,26.73,False,max_30m,38.7,True,True
+hk_midlevels,hk/58340,Conway Mansion Block C-D,Hong Kong,20.0,True,dtm5_to_30m,4,11.56,32.71,6.87,20.79,14,14.98,39.09,7.93,24.77,False,max_30m,32.71,True,True
+hk_midlevels,hk/58700,Victoria Peak Radio Station Office,Hong Kong,,False,dtm5_to_30m,7,11.13,10.53,6.88,6.68,11,17.72,19.11,9.22,9.62,True,max_30m,10.53,False,False
+hk_midlevels,hk/61277,Well On Commercial Building,Hong Kong,10.0,False,dtm5_to_30m,4,9.24,12.27,8.44,10.01,11,11.94,16.37,9.19,9.73,False,max_30m,12.27,False,False
+hk_midlevels,hk/61576,Bel Mount Garden,Hong Kong,33.0,True,dtm5_to_30m,6,12.06,19.27,9.37,16.65,12,13.73,21.68,10.06,16.76,False,max_30m,19.27,False,False
+hk_midlevels,hk/61582,Caritas Francis Hsu College,Hong Kong,6.0,False,dtm5_to_30m,7,12.06,21.68,9.24,17.91,13,12.06,21.68,9.83,16.03,False,max_30m,21.68,False,False
+hk_midlevels,hk/61583,Cordial Mansion,Hong Kong,25.0,True,dtm5_to_30m,5,11.34,21.68,10.08,19.71,13,13.86,21.68,9.78,17.12,False,max_30m,21.68,False,False
+hk_midlevels,hk/61644,Yuen Ming Building,Hong Kong,13.0,False,dtm5_to_30m,5,11.34,21.68,9.28,19.01,12,12.06,21.68,9.58,16.95,False,max_30m,21.68,False,False
+hk_midlevels,hk/61645,Avon Court,Hong Kong,9.0,False,dtm5_to_30m,5,17.97,18.86,13.97,14.72,14,21.97,21.68,13.83,14.74,False,max_30m,18.86,False,False
+hk_midlevels,hk/61950,PALM COURT,Hong Kong,,False,dtm5_to_30m,6,27.72,21.38,23.24,14.59,16,30.28,24.39,22.26,16.37,False,max_30m,21.38,False,False
+hk_midlevels,hk/62280,VC House,Hong Kong,11.0,False,dtm5_to_30m,4,12.76,15.55,9.67,11.33,11,16.31,19.99,9.92,9.74,False,max_30m,15.55,False,False
+hk_midlevels,hk/62281,Ruttonjee House,Hong Kong,25.0,True,dtm5_to_30m,7,18.5,22.81,13.1,16.1,14,18.5,32.39,11.66,18.87,False,max_30m,22.81,False,False
+hk_midlevels,hk/62334,Entertainment Building,Hong Kong,,True,dtm5_to_30m,8,11.44,7.01,5.83,4.11,19,14.05,10.1,8.05,4.3,False,max_30m,7.01,False,False
+hk_midlevels,hk/62336,Central Building,Hong Kong,20.0,True,dtm5_to_30m,11,26.7,1.87,15.08,1.25,21,34.29,5.39,16.4,1.54,False,max_30m,1.87,False,False
+hk_midlevels,hk/62337,THE BISHOP'S HOUSE,Hong Kong,,False,dtm5_to_30m,7,14.69,16.08,9.67,11.93,14,14.69,23.77,9.1,14.74,False,max_30m,16.08,False,False
+hk_midlevels,hk/64507,PRIMROSE COURT,Hong Kong,,False,dtm5_to_30m,7,22.69,31.32,17.48,22.64,13,25.03,32.01,16.75,21.87,False,max_30m,31.32,True,True
+hk_midlevels,hk/64560,China Building,Hong Kong,19.0,False,dtm5_to_30m,10,20.18,3.35,14.27,2.2,18,27.2,4.4,14.77,2.09,False,max_30m,3.35,False,False
+hk_midlevels,hk/65257,,Hong Kong,5.0,False,dtm5_to_30m,4,35.47,11.12,28.49,10.42,12,38.32,16.26,27.94,11.08,False,max_30m,11.12,False,False
+hk_midlevels,hk/65260,Sung Tak Mansion,Hong Kong,6.0,False,dtm5_to_30m,5,14.85,13.59,8.59,12.19,12,35.09,14.92,13.81,12.55,False,max_30m,13.59,False,False
+hk_midlevels,hk/65261,Prince Palace,Hong Kong,7.0,False,dtm5_to_30m,6,35.09,14.92,14.54,12.76,11,35.13,15.02,15.72,12.78,False,max_30m,14.92,False,False
+hk_midlevels,hk/65262,,Hong Kong,6.0,False,dtm5_to_30m,5,7.63,13.82,4.71,13.11,11,16.86,14.92,9.44,12.57,False,max_30m,13.82,False,False
+hk_midlevels,hk/65263,,Hong Kong,18.0,False,dtm5_to_30m,5,38.32,16.26,31.62,12.82,12,38.32,19.45,30.21,13.4,False,max_30m,16.26,False,False
+hk_midlevels,hk/65264,,Hong Kong,6.0,False,dtm5_to_30m,5,38.32,16.26,31.77,11.89,10,38.32,16.26,27.63,12.1,False,max_30m,16.26,False,False
+hk_midlevels,hk/65265,Kam Lee Building,Hong Kong,19.0,False,dtm5_to_30m,7,38.32,16.26,32.83,12.31,14,38.32,19.45,30.18,12.85,False,max_30m,16.26,False,False
+hk_midlevels,hk/65266,Palm Court,Hong Kong,12.0,False,dtm5_to_30m,8,27.72,21.38,20.28,15.93,17,30.28,24.39,21.61,16.63,False,max_30m,21.38,False,False
+hk_midlevels,hk/65267,,Hong Kong,6.0,False,dtm5_to_30m,4,38.32,16.26,36.28,12.31,12,38.32,19.45,31.73,12.58,False,max_30m,16.26,False,False
+hk_midlevels,hk/65268,,Hong Kong,5.0,False,dtm5_to_30m,4,35.47,11.12,28.49,10.42,12,38.32,16.26,27.94,11.08,False,max_30m,11.12,False,False
+hk_midlevels,hk/66465,,Hong Kong,2.0,False,dtm5_to_30m,4,22.17,24.21,21.55,19.99,12,30.44,24.21,21.53,16.04,False,max_30m,24.21,False,False
+hk_midlevels,hk/68626,THE REDNAXELA,Hong Kong,2.0,False,dtm5_to_30m,5,35.13,15.02,30.47,12.8,11,38.32,16.55,25.95,13.33,False,max_30m,15.02,False,False
+hk_midlevels,hk/68627,PEACE TOWER,Hong Kong,1.0,False,dtm5_to_30m,4,19.44,13.83,18.6,11.57,12,25.72,19.73,19.03,11.95,False,max_30m,13.83,False,False
+hk_midlevels,hk/68628,THE REDNAXELA,Hong Kong,2.0,False,dtm5_to_30m,6,35.13,15.02,27.87,12.38,14,38.32,17.61,25.13,12.89,False,max_30m,15.02,False,False
+hk_midlevels,hk/68629,,Hong Kong,8.0,False,dtm5_to_30m,9,21.2,23.34,15.85,15.31,19,26.0,26.53,15.95,15.72,False,max_30m,23.34,False,False
+hk_midlevels,hk/68760,,Hong Kong,12.0,False,dtm5_to_30m,10,21.5,30.64,15.35,20.25,20,26.0,30.64,15.25,20.44,False,max_30m,30.64,True,True
+hk_midlevels,hk/68862,Pedder Building,Hong Kong,,False,dtm5_to_30m,7,24.47,2.56,18.03,1.98,17,34.29,2.65,17.89,1.86,False,max_30m,2.56,False,False
+hk_midlevels,hk/69091,Pine Court Block K,Hong Kong,12.0,False,dtm5_to_30m,6,12.43,26.88,7.98,21.43,16,13.51,32.71,10.3,20.5,False,max_30m,26.88,True,False
+hk_midlevels,hk/69254,WILLIAM MANSION,Hong Kong,,False,dtm5_to_30m,6,20.02,21.58,13.86,17.48,11,25.03,27.23,13.86,17.7,False,max_30m,21.58,False,False
+hk_midlevels,hk/69295,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,4,12.48,9.12,9.5,7.68,10,13.07,14.11,10.89,8.83,False,max_30m,9.12,False,False
+hk_midlevels,hk/69320,,Hong Kong,,False,dtm5_to_30m,4,31.17,31.62,28.91,26.35,10,38.79,37.07,32.37,28.72,False,max_30m,31.62,True,True
+hk_midlevels,hk/69322,Overthorpe Block D,Hong Kong,3.0,False,dtm5_to_30m,4,22.05,18.08,17.55,13.48,12,32.54,31.22,20.79,19.15,True,max_30m,18.08,False,False
+hk_midlevels,hk/69323,,Hong Kong,,False,dtm5_to_30m,3,36.21,34.66,32.32,31.38,10,39.16,37.07,32.86,30.38,False,max_30m,34.66,True,True
+hk_midlevels,hk/69326,,Hong Kong,,False,dtm5_to_30m,3,15.95,16.53,14.45,14.92,9,17.77,19.11,14.48,15.43,True,max_30m,16.53,False,False
+hk_midlevels,hk/69331,Yung Kee Building,Hong Kong,7.0,False,dtm5_to_30m,7,10.26,9.27,7.01,7.82,16,11.26,17.56,7.06,8.23,False,max_30m,9.27,False,False
+hk_midlevels,hk/69332,,Hong Kong,6.0,False,dtm5_to_30m,4,6.31,8.69,4.84,7.75,12,10.26,9.18,5.06,6.64,False,max_30m,8.69,False,False
+hk_midlevels,hk/69334,,Hong Kong,7.0,False,dtm5_to_30m,4,6.31,8.69,4.84,7.75,12,10.26,9.27,5.65,6.93,False,max_30m,8.69,False,False
+hk_midlevels,hk/69755,Overthorpe Block K,Hong Kong,2.0,False,dtm5_to_30m,5,23.51,27.28,20.1,20.29,12,32.54,29.47,21.93,21.44,False,max_30m,27.28,True,False
+hk_midlevels,hk/69757,PEAK GARDENS,Hong Kong,5.0,False,dtm5_to_30m,7,17.89,19.27,14.52,14.75,14,28.94,29.46,17.12,17.46,False,max_30m,19.27,False,False
+hk_midlevels,hk/69759,GRENVILLE HOUSE,Hong Kong,,False,dtm5_to_30m,3,31.32,25.38,29.66,24.48,10,31.32,30.32,28.27,22.7,True,max_30m,25.38,True,False
+hk_midlevels,hk/69764,PEAK GARDENS,Hong Kong,5.0,False,dtm5_to_30m,6,17.89,21.72,14.04,16.01,15,28.52,31.23,16.84,17.84,False,max_30m,21.72,False,False
+hk_midlevels,hk/69814,,Hong Kong,2.0,False,dtm5_to_30m,6,54.5,38.79,44.8,30.13,13,54.5,45.93,42.61,32.68,False,max_30m,38.79,True,True
+hk_midlevels,hk/69909,CANOSSA HOSPITAL,Hong Kong,,False,dtm5_to_30m,4,13.51,17.04,8.84,13.29,12,15.23,30.76,10.22,14.72,False,max_30m,17.04,False,False
+hk_midlevels,hk/70003,,Hong Kong,,False,dtm5_to_30m,4,15.12,29.35,12.17,24.0,10,17.04,29.35,11.65,19.85,False,max_30m,29.35,True,False
+hk_midlevels,hk/70013,Overthorpe Block N,Hong Kong,3.0,False,dtm5_to_30m,6,22.1,25.77,17.83,17.39,11,28.71,28.88,18.71,17.69,False,max_30m,25.77,True,False
+hk_midlevels,hk/70122,Overthorpe Block B,Hong Kong,3.0,False,dtm5_to_30m,5,19.0,18.15,16.25,12.78,9,22.1,25.77,16.93,14.95,False,max_30m,18.15,False,False
+hk_midlevels,hk/70131,HAYSTACK,Hong Kong,,False,dtm5_to_30m,5,11.67,14.4,8.79,7.68,11,17.89,14.4,10.65,9.39,False,max_30m,14.4,False,False
+hk_midlevels,hk/70132,,Hong Kong,,False,dtm5_to_30m,3,18.35,15.93,16.73,11.39,9,19.28,23.81,16.19,16.05,False,max_30m,15.93,False,False
+hk_midlevels,hk/70284,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,4,12.85,12.37,10.3,7.29,9,13.07,14.11,11.09,8.49,False,max_30m,12.37,False,False
+hk_midlevels,hk/70349,,Hong Kong,,False,dtm5_to_30m,4,36.21,34.66,31.28,28.62,9,38.79,37.07,32.16,29.66,False,max_30m,34.66,True,True
+hk_midlevels,hk/70350,,Hong Kong,,False,dtm5_to_30m,4,23.51,25.77,20.99,20.9,9,32.54,29.47,21.04,19.84,True,max_30m,25.77,True,False
+hk_midlevels,hk/70432,Overthorpe Block E,Hong Kong,3.0,False,dtm5_to_30m,5,32.54,31.22,23.53,21.19,10,40.72,38.85,25.88,23.69,True,max_30m,31.22,True,True
+hk_midlevels,hk/70434,Overthorpe Block M,Hong Kong,3.0,False,dtm5_to_30m,4,28.71,28.88,22.78,24.23,12,30.14,28.88,20.99,21.27,False,max_30m,28.88,True,False
+hk_midlevels,hk/70435,,Hong Kong,,False,dtm5_to_30m,3,36.21,34.66,32.32,31.38,9,38.79,37.07,32.16,29.66,False,max_30m,34.66,True,True
+hk_midlevels,hk/70437,,Hong Kong,,False,dtm5_to_30m,3,13.1,11.83,8.5,8.77,10,13.1,13.35,8.62,8.37,True,max_30m,11.83,False,False
+hk_midlevels,hk/70556,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,4,18.76,10.66,13.97,7.52,10,23.48,14.28,14.59,9.92,False,max_30m,10.66,False,False
+hk_midlevels,hk/70575,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,6,10.4,13.41,9.46,8.69,12,18.76,17.46,12.17,10.6,False,max_30m,13.41,False,False
+hk_midlevels,hk/70628,Overthorpe Block F,Hong Kong,3.0,False,dtm5_to_30m,5,32.54,31.22,23.53,21.19,11,40.72,38.85,25.49,23.96,True,max_30m,31.22,True,True
+hk_midlevels,hk/70637,,Hong Kong,,False,dtm5_to_30m,4,26.41,20.5,13.82,11.46,9,38.22,37.01,17.5,14.94,False,max_30m,20.5,False,False
+hk_midlevels,hk/70662,HONG KONG Y.W.C.A HEADQUARTERS,Hong Kong,14.0,False,dtm5_to_30m,4,25.03,10.82,22.01,7.47,10,25.03,20.23,16.89,12.19,False,max_30m,10.82,False,False
+hk_midlevels,hk/72265,,Hong Kong,,False,dtm5_to_30m,4,18.32,17.56,10.62,10.71,10,25.22,23.61,16.55,15.62,True,max_30m,17.56,False,False
+hk_midlevels,hk/73627,Clovelly Court Block 1-2,Hong Kong,40.0,True,dtm5_to_30m,10,21.8,25.58,17.35,14.92,21,25.84,26.87,17.7,17.6,False,max_30m,25.58,True,False
+hk_midlevels,hk/75066,Long Mansion,Hong Kong,14.0,False,dtm5_to_30m,6,28.62,14.44,20.72,10.19,14,28.62,14.44,20.71,9.37,False,max_30m,14.44,False,False
+hk_midlevels,hk/75409,Chic Corner,Hong Kong,6.0,False,dtm5_to_30m,5,6.31,8.69,4.77,7.46,10,7.82,8.69,4.52,6.67,False,max_30m,8.69,False,False
+hk_midlevels,hk/75472,Old Bailey Street Police Married Quarters,Hong Kong,,True,dtm5_to_30m,8,20.48,12.25,15.63,10.56,14,22.18,12.25,15.66,10.63,False,max_30m,12.25,False,False
+hk_midlevels,hk/75531,Hong Kong House,Hong Kong,15.0,False,dtm5_to_30m,6,10.54,8.69,8.48,6.7,13,10.54,9.27,7.77,6.21,False,max_30m,8.69,False,False
+hk_midlevels,hk/75569,Lilian Court,Hong Kong,25.0,True,dtm5_to_30m,5,17.61,12.25,15.53,10.08,10,17.61,12.25,15.27,9.66,False,max_30m,12.25,False,False
+hk_midlevels,hk/75570,Hoseinee House,Hong Kong,15.0,False,dtm5_to_30m,5,11.26,17.56,9.4,14.11,10,11.26,17.56,8.77,12.64,False,max_30m,17.56,False,False
+hk_midlevels,hk/75571,Luen On House,Hong Kong,6.0,False,dtm5_to_30m,5,11.26,17.56,8.88,10.5,13,11.26,17.56,7.93,9.79,False,max_30m,17.56,False,False
+hk_midlevels,hk/75572,HOPSON MANSION,Hong Kong,23.0,True,dtm5_to_30m,4,12.93,12.25,11.16,11.44,12,20.48,12.25,13.71,10.8,False,max_30m,12.25,False,False
+hk_midlevels,hk/75573,,Hong Kong,5.0,False,dtm5_to_30m,6,17.43,12.25,13.16,11.27,14,20.48,12.29,14.15,10.92,False,max_30m,12.25,False,False
+hk_midlevels,hk/75574,South China Building,Hong Kong,23.0,True,dtm5_to_30m,7,11.44,10.1,7.21,5.89,14,12.76,10.1,6.25,5.68,False,max_30m,10.1,False,False
+hk_midlevels,hk/75619,The Hong Kong Swatow Christian Church,Hong Kong,6.0,False,dtm5_to_30m,9,20.48,11.53,13.67,10.71,15,22.18,12.25,14.36,10.8,False,max_30m,11.53,False,False
+hk_midlevels,hk/75670,Green Field Court,Hong Kong,21.0,True,dtm5_to_30m,6,27.23,16.8,25.11,13.35,12,29.15,17.28,24.55,13.25,False,max_30m,16.8,False,False
+hk_midlevels,hk/75675,Wyndham Mansion,Hong Kong,12.0,False,dtm5_to_30m,7,14.69,12.56,9.91,11.17,15,14.69,18.42,9.07,12.66,False,max_30m,12.56,False,False
+hk_midlevels,hk/75676,Kwong Fook Building,Hong Kong,11.0,False,dtm5_to_30m,6,28.56,15.57,21.96,12.83,13,29.13,16.55,21.66,13.63,False,max_30m,15.57,False,False
+hk_midlevels,hk/75677,World-wide Commercial Building,Hong Kong,14.0,False,dtm5_to_30m,6,14.69,12.56,10.09,11.03,12,14.69,16.84,8.78,12.42,False,max_30m,12.56,False,False
+hk_midlevels,hk/75729,The Fortune Gardens Block A,Hong Kong,31.0,True,dtm5_to_30m,6,29.29,16.8,26.42,12.86,14,29.64,17.61,26.73,13.55,False,max_30m,16.8,False,False
+hk_midlevels,hk/75730,Ying Fai Court,Hong Kong,25.0,True,dtm5_to_30m,4,33.27,16.55,30.33,13.72,12,35.09,16.55,27.92,13.61,False,max_30m,16.55,False,False
+hk_midlevels,hk/75731,The Fortune Gardens Block B,Hong Kong,31.0,True,dtm5_to_30m,7,34.73,17.61,28.53,13.59,13,35.09,17.61,29.01,13.95,False,max_30m,17.61,False,False
+hk_midlevels,hk/75732,Grand Progress Building,Hong Kong,10.0,False,dtm5_to_30m,4,5.77,12.33,3.34,9.36,13,14.69,14.27,5.94,10.06,False,max_30m,12.33,False,False
+hk_midlevels,hk/75787,Good View Court,Hong Kong,25.0,True,dtm5_to_30m,6,22.17,24.21,17.48,16.13,12,23.17,25.36,17.7,15.26,False,max_30m,24.21,False,False
+hk_midlevels,hk/75841,Right Mansion,Hong Kong,17.0,False,dtm5_to_30m,6,19.44,15.97,16.14,9.31,14,21.07,26.53,15.06,14.65,False,max_30m,15.97,False,False
+hk_midlevels,hk/76636,,Hong Kong,,False,dtm5_to_30m,4,18.94,20.57,17.71,16.56,12,27.64,25.12,17.5,16.83,True,max_30m,20.57,False,False
+hk_midlevels,hk/76673,Wai Lan House,Hong Kong,6.0,False,dtm5_to_30m,5,5.77,12.33,3.07,8.68,10,14.13,13.81,4.39,9.28,False,max_30m,12.33,False,False
+hk_midlevels,hk/76680,Ivy House,Hong Kong,6.0,False,dtm5_to_30m,4,10.29,15.55,8.09,11.79,12,16.31,19.99,8.71,11.11,False,max_30m,15.55,False,False
+hk_midlevels,hk/76681,On Lan Centre,Hong Kong,13.0,False,dtm5_to_30m,5,14.0,11.59,10.76,6.59,12,17.04,15.55,10.75,7.0,False,max_30m,11.59,False,False
+hk_midlevels,hk/76684,Kai Kwong House,Hong Kong,6.0,False,dtm5_to_30m,4,10.29,13.38,6.03,9.9,12,14.37,15.55,6.9,10.06,False,max_30m,13.38,False,False
+hk_midlevels,hk/76685,Cosmos Building,Hong Kong,15.0,False,dtm5_to_30m,6,5.77,12.33,3.29,8.47,13,14.13,13.81,4.83,9.09,False,max_30m,12.33,False,False
+hk_midlevels,hk/76686,The Foreign Correspondent's Club,Hong Kong,,False,dtm5_to_30m,5,14.37,15.55,10.56,13.7,13,16.31,19.99,8.64,11.62,False,max_30m,15.55,False,False
+hk_midlevels,hk/76687,Kowloon Dairy Building,Hong Kong,8.0,False,dtm5_to_30m,4,14.0,11.59,10.95,6.89,12,17.04,15.55,11.22,7.12,False,max_30m,11.59,False,False
+hk_midlevels,hk/76733,Galuxe Building,Hong Kong,9.0,False,dtm5_to_30m,4,12.76,15.55,9.67,11.33,12,17.04,19.99,10.51,10.15,False,max_30m,15.55,False,False
+hk_midlevels,hk/76737,Lan Kwai Place,Hong Kong,6.0,False,dtm5_to_30m,4,4.81,10.69,3.1,7.66,12,14.13,13.81,4.83,8.98,False,max_30m,10.69,False,False
+hk_midlevels,hk/76740,Lan Kwai House,Hong Kong,6.0,False,dtm5_to_30m,4,4.81,10.69,3.1,7.66,13,14.13,13.81,4.81,8.77,False,max_30m,10.69,False,False
+hk_midlevels,hk/76928,Fat Lee Mansion,Hong Kong,6.0,False,dtm5_to_30m,6,14.08,15.63,11.04,13.52,12,25.03,15.63,14.4,13.2,False,max_30m,15.63,False,False
+hk_midlevels,hk/76929,Woodlands Terrace,Hong Kong,26.0,True,dtm5_to_30m,5,25.95,15.88,21.65,13.41,11,27.22,17.44,22.68,13.61,False,max_30m,15.88,False,False
+hk_midlevels,hk/76935,Hollywood Commercial House,Hong Kong,13.0,False,dtm5_to_30m,6,17.61,11.13,14.49,9.59,14,17.61,12.25,13.39,9.38,False,max_30m,11.13,False,False
+hk_midlevels,hk/76941,Pentecostal Tabernacle,Hong Kong,5.0,False,dtm5_to_30m,7,26.14,20.58,22.6,15.01,13,28.11,22.12,21.97,14.46,False,max_30m,20.58,False,False
+hk_midlevels,hk/77816,,Hong Kong,6.0,False,dtm5_to_30m,5,10.66,12.33,5.95,10.19,10,14.69,16.34,6.13,10.75,False,max_30m,12.33,False,False
+hk_midlevels,hk/77871,Hang Shun Building,Hong Kong,8.0,False,dtm5_to_30m,4,12.76,10.1,8.05,8.34,11,14.0,15.55,8.67,8.39,False,max_30m,10.1,False,False
+hk_midlevels,hk/80451,Malahon Centre,Hong Kong,21.0,True,dtm5_to_30m,6,10.54,7.79,8.38,5.38,14,13.66,8.69,7.97,5.1,False,max_30m,7.79,False,False
+hk_midlevels,hk/80456,Central Tower,Hong Kong,,True,dtm5_to_30m,9,14.0,8.09,9.87,3.29,19,14.0,11.59,8.75,4.06,False,max_30m,8.09,False,False
+hk_midlevels,hk/80457,,Hong Kong,,False,dtm5_to_30m,4,10.54,7.38,9.87,5.81,13,13.66,9.27,9.06,6.0,False,max_30m,7.38,False,False
+hk_midlevels,hk/80458,Kailey Tower,Hong Kong,21.0,True,dtm5_to_30m,6,10.54,7.79,9.76,5.56,13,13.66,9.27,8.59,6.14,False,max_30m,7.79,False,False
+hk_midlevels,hk/80629,ASIA PACIFIC CENTRE,Hong Kong,25.0,True,dtm5_to_30m,7,14.0,10.1,10.05,5.37,14,14.0,15.55,8.86,6.47,False,max_30m,10.1,False,False
+hk_midlevels,hk/80630,Wong Chung Ming Commercial House,Hong Kong,14.0,False,dtm5_to_30m,5,12.76,15.55,8.29,9.78,10,12.76,15.55,7.91,9.3,False,max_30m,15.55,False,False
+hk_midlevels,hk/80631,Man Cheung Building,Hong Kong,13.0,False,dtm5_to_30m,6,14.13,13.81,6.13,9.64,12,14.37,15.55,6.44,10.37,False,max_30m,13.81,False,False
+hk_midlevels,hk/80632,Wplace,Hong Kong,9.0,False,dtm5_to_30m,4,7.0,17.59,5.98,13.97,13,10.04,21.68,6.58,14.91,False,max_30m,17.59,False,False
+hk_midlevels,hk/80675,Chui  Man House,Hong Kong,6.0,False,dtm5_to_30m,5,17.61,12.29,15.78,10.92,11,17.61,12.29,14.89,10.07,False,max_30m,12.29,False,False
+hk_midlevels,hk/80776,Hong Kong Diamond Exchange Building,Hong Kong,25.0,True,dtm5_to_30m,7,18.5,32.39,8.9,24.98,15,18.5,32.39,9.06,23.08,False,max_30m,32.39,True,True
+hk_midlevels,hk/80845,Botanical Court,Hong Kong,24.0,True,dtm5_to_30m,5,13.73,19.27,10.81,14.96,10,13.73,19.27,10.43,15.58,False,max_30m,19.27,False,False
+hk_midlevels,hk/80846,Arbuthnot Road Refuse Collection Point,Hong Kong,2.0,False,dtm5_to_30m,6,13.73,18.38,11.26,14.87,14,15.26,23.99,11.34,16.88,False,max_30m,18.38,False,False
+hk_midlevels,hk/81873,LL Tower,Hong Kong,19.0,False,dtm5_to_30m,6,17.61,11.13,16.63,9.17,11,17.61,12.25,14.58,9.2,False,max_30m,11.13,False,False
+hk_midlevels,hk/84311,Hoover Court,Hong Kong,24.0,True,dtm5_to_30m,5,15.11,20.54,13.3,14.76,14,31.33,23.23,18.32,14.12,False,max_30m,20.54,False,False
+hk_midlevels,hk/84431,Macdonnell House,Hong Kong,25.0,True,dtm5_to_30m,7,20.02,21.58,10.67,16.02,15,25.03,27.23,11.0,16.04,False,max_30m,21.58,False,False
+hk_midlevels,hk/84508,WELLESLEY,Hong Kong,25.0,True,dtm5_to_30m,8,16.95,20.13,12.07,12.25,17,21.45,27.58,14.62,14.32,False,max_30m,20.13,False,False
+hk_midlevels,hk/85180,18 On Lan Street,Hong Kong,24.0,True,dtm5_to_30m,5,17.04,15.55,11.21,11.09,11,17.04,19.99,12.0,9.45,False,max_30m,15.55,False,False
+hk_midlevels,hk/85310,FOOK KEE COURT,Hong Kong,1.0,False,dtm5_to_30m,4,22.17,24.21,21.55,19.99,12,30.44,24.21,21.53,16.04,False,max_30m,24.21,False,False
+hk_midlevels,hk/88405,Peacock Mansion,Hong Kong,11.0,False,dtm5_to_30m,6,29.03,13.72,27.11,11.72,13,29.29,15.9,26.03,12.08,False,max_30m,13.72,False,False
+hk_midlevels,hk/88406,,Hong Kong,6.0,False,dtm5_to_30m,5,16.49,12.29,13.05,11.3,11,16.49,12.29,12.22,11.29,False,max_30m,12.29,False,False
+hk_midlevels,hk/88964,,Hong Kong,4.0,False,dtm5_to_30m,5,16.49,12.29,12.54,11.16,12,16.49,12.29,12.29,11.19,False,max_30m,12.29,False,False
+hk_midlevels,hk/89030,Carlos Court,Hong Kong,15.0,False,dtm5_to_30m,4,19.47,15.36,17.76,12.85,12,26.95,17.22,18.45,11.22,False,max_30m,15.36,False,False
+hk_midlevels,hk/89031,Cheong Ngar Court,Hong Kong,7.0,False,dtm5_to_30m,5,17.21,12.4,13.36,11.6,12,17.21,13.48,11.26,11.8,False,max_30m,12.4,False,False
+hk_midlevels,hk/89032,Bonito Casa,Hong Kong,6.0,False,dtm5_to_30m,4,14.85,13.59,9.29,11.87,13,35.13,14.92,15.45,12.42,False,max_30m,13.59,False,False
+hk_midlevels,hk/89033,Lijiang House,Hong Kong,4.0,False,dtm5_to_30m,4,14.85,13.59,9.29,11.87,11,35.13,14.92,17.38,12.3,False,max_30m,13.59,False,False
+hk_midlevels,hk/89034,Tung Yuen Building,Hong Kong,6.0,False,dtm5_to_30m,6,22.18,10.62,19.84,9.57,12,22.45,13.79,18.7,10.12,False,max_30m,10.62,False,False
+hk_midlevels,hk/89035,,Hong Kong,4.0,False,dtm5_to_30m,5,35.13,12.26,19.3,11.18,11,35.47,14.92,20.08,11.93,False,max_30m,12.26,False,False
+hk_midlevels,hk/89825,LILY COURT TOWER 1,Hong Kong,25.0,True,dtm5_to_30m,3,21.18,19.73,18.94,14.64,9,25.72,20.07,20.2,13.97,False,max_30m,19.73,False,False
+hk_midlevels,hk/89828,,Hong Kong,5.0,False,dtm5_to_30m,5,13.73,23.86,11.48,15.72,11,15.85,25.03,11.99,17.44,False,max_30m,23.86,False,False
+hk_midlevels,hk/89883,Coda Plaza,Hong Kong,22.0,True,dtm5_to_30m,7,25.03,16.37,15.92,10.76,14,26.48,18.15,17.83,12.11,False,max_30m,16.37,False,False
+hk_midlevels,hk/89922,RIGHT MANSION,Hong Kong,,False,dtm5_to_30m,4,21.07,16.6,19.55,11.58,10,21.07,16.6,17.05,11.02,False,max_30m,16.6,False,False
+hk_midlevels,hk/90052,PANORAMA,Hong Kong,,False,dtm5_to_30m,3,18.47,37.34,16.42,34.45,10,22.33,39.53,14.35,31.84,False,max_30m,37.34,True,True
+hk_midlevels,hk/90077,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,4,12.67,13.81,11.65,12.33,9,16.66,20.91,13.07,14.82,False,max_30m,13.81,False,False
+hk_midlevels,hk/90179,TAK MANSION,Hong Kong,,False,dtm5_to_30m,4,22.74,13.62,13.36,12.14,11,30.44,13.62,15.4,11.98,False,max_30m,13.62,False,False
+hk_midlevels,hk/90261,RAIMONDI COLLEGE,Hong Kong,,False,dtm5_to_30m,4,28.88,26.54,24.26,23.92,10,29.92,26.54,23.87,19.19,False,max_30m,26.54,True,False
+hk_midlevels,hk/90344,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,4,12.67,14.34,12.03,13.2,9,13.82,17.45,12.33,14.18,False,max_30m,14.34,False,False
+hk_midlevels,hk/90543,PEARL GARDENS,Hong Kong,,False,dtm5_to_30m,4,22.33,37.34,17.9,34.56,11,27.61,39.53,17.97,34.18,False,max_30m,37.34,True,True
+hk_midlevels,hk/90549,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,4,13.85,14.63,13.4,14.41,12,17.45,25.03,13.7,16.42,False,max_30m,14.63,False,False
+hk_midlevels,hk/90550,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,3,12.67,13.81,11.86,12.81,8,16.66,20.91,12.98,14.49,True,max_30m,13.81,False,False
+hk_midlevels,hk/90559,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,4,13.49,14.48,12.65,14.1,9,17.45,24.68,13.38,15.37,False,max_30m,14.48,False,False
+hk_midlevels,hk/90565,,Hong Kong,,False,dtm5_to_30m,4,6.04,8.73,4.7,3.81,12,8.71,17.73,5.31,5.43,False,max_30m,8.73,False,False
+hk_midlevels,hk/90594,,Hong Kong,,False,dtm5_to_30m,3,29.56,21.7,28.38,11.41,10,29.92,26.54,23.41,13.0,False,max_30m,21.7,False,False
+hk_midlevels,hk/90604,MacDonnell Rd. 16 Substation,Hong Kong,,False,dtm5_to_30m,4,16.49,23.23,13.42,19.91,8,16.49,23.23,13.36,18.75,False,max_30m,23.23,False,False
+hk_midlevels,hk/90648,SUNRISE HSE,Hong Kong,22.0,True,dtm5_to_30m,4,17.21,11.73,15.26,10.9,9,22.18,12.43,15.51,10.71,False,max_30m,11.73,False,False
+hk_midlevels,hk/90755,CLIFFVIEW MANSIONS,Hong Kong,,False,dtm5_to_30m,6,14.15,20.79,8.74,17.48,16,19.63,24.39,9.86,16.58,False,max_30m,20.79,False,False
+hk_midlevels,hk/90767,CANOSSIAN MISSIONS,Hong Kong,,False,dtm5_to_30m,4,24.55,12.35,19.14,9.87,10,30.44,13.42,18.7,11.09,False,max_30m,12.35,False,False
+hk_midlevels,hk/90770,,Hong Kong,,False,dtm5_to_30m,4,30.44,12.31,23.64,10.54,12,34.26,20.07,20.51,12.54,False,max_30m,12.31,False,False
+hk_midlevels,hk/90817,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,3,13.49,14.48,12.65,14.19,10,17.45,25.03,13.91,16.67,False,max_30m,14.48,False,False
+hk_midlevels,hk/90819,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,4,26.87,26.37,24.11,17.87,9,26.87,26.37,21.04,17.08,False,max_30m,26.37,True,False
+hk_midlevels,hk/90868,,Hong Kong,,False,dtm5_to_30m,5,30.44,13.62,20.54,11.73,9,34.26,14.01,19.11,11.85,False,max_30m,13.62,False,False
+hk_midlevels,hk/90942,THE HK SWATOW CHRISTIAN CHURCH,Hong Kong,,False,dtm5_to_30m,4,14.83,11.32,11.58,10.81,12,20.48,12.25,14.12,10.92,False,max_30m,11.32,False,False
+hk_midlevels,hk/91000,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,4,13.49,14.48,12.65,14.1,10,13.85,17.45,12.65,13.91,False,max_30m,14.48,False,False
+hk_midlevels,hk/91010,PEARL GARDENS,Hong Kong,,False,dtm5_to_30m,4,22.33,35.3,17.18,34.05,9,22.67,37.36,17.66,33.18,False,max_30m,35.3,True,True
+hk_midlevels,hk/91063,HONG KONG CENTRAL HOSPITAL,Hong Kong,1.0,False,dtm5_to_30m,4,8.66,27.93,5.79,22.34,10,15.56,30.64,7.7,20.83,False,max_30m,27.93,True,False
+hk_midlevels,hk/91079,ALFORD HSE,Hong Kong,,False,dtm5_to_30m,3,12.96,22.07,10.11,18.78,9,15.85,23.92,10.5,17.37,False,max_30m,22.07,False,False
+hk_midlevels,hk/91131,,Hong Kong,6.0,False,dtm5_to_30m,5,21.2,18.07,17.64,13.49,10,26.0,23.34,16.71,15.76,False,max_30m,18.07,False,False
+hk_midlevels,hk/91248,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,4,12.7,17.76,10.81,10.65,10,12.7,17.76,10.6,10.24,False,max_30m,17.76,False,False
+hk_midlevels,hk/91351,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,3,16.62,21.35,14.69,18.8,10,24.0,24.64,15.76,17.42,False,max_30m,21.35,False,False
+hk_midlevels,hk/91353,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,4,13.85,14.63,13.4,14.41,9,15.14,15.47,13.2,14.2,False,max_30m,14.63,False,False
+hk_midlevels,hk/91360,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,4,13.82,17.45,12.91,15.07,10,13.85,17.45,12.69,14.34,False,max_30m,17.45,False,False
+hk_midlevels,hk/91361,CHATER HALL,Hong Kong,,False,dtm5_to_30m,11,13.36,35.51,10.35,24.36,20,16.25,35.51,11.1,23.88,False,max_30m,35.51,True,True
+hk_midlevels,hk/91611,Tak Mansion,Hong Kong,10.0,False,dtm5_to_30m,6,22.74,13.62,13.22,12.36,14,30.44,13.62,15.73,11.63,False,max_30m,13.62,False,False
+hk_midlevels,hk/91615,,Hong Kong,7.0,False,dtm5_to_30m,7,13.48,20.79,6.17,13.25,15,21.44,20.79,8.34,13.08,False,max_30m,20.79,False,False
+hk_midlevels,hk/91647,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,3,12.97,16.75,11.82,8.0,9,12.97,16.75,11.16,9.56,False,max_30m,16.75,False,False
+hk_midlevels,hk/91665,Peace Tower,Hong Kong,22.0,True,dtm5_to_30m,4,19.44,13.83,18.6,11.57,12,25.72,19.73,19.03,11.95,False,max_30m,13.83,False,False
+hk_midlevels,hk/91666,Sacred Heart Canossian School,Hong Kong,10.0,False,dtm5_to_30m,8,28.62,12.16,22.31,9.2,15,28.62,14.44,20.87,9.94,False,max_30m,12.16,False,False
+hk_midlevels,hk/91667,Ming Garden,Hong Kong,23.0,True,dtm5_to_30m,4,26.0,17.34,23.55,15.33,12,33.34,17.34,23.03,12.13,False,max_30m,17.34,False,False
+hk_midlevels,hk/91733,,Hong Kong,,False,dtm5_to_30m,8,9.15,18.21,5.83,6.12,17,14.72,21.16,7.69,10.42,True,max_30m,18.21,False,False
+hk_midlevels,hk/91734,,Hong Kong,,False,dtm5_to_30m,5,14.72,18.19,9.11,9.93,11,14.72,21.16,9.08,11.83,False,max_30m,18.19,False,False
+hk_midlevels,hk/91859,JING TAI GARDEN MANSION,Hong Kong,,False,dtm5_to_30m,6,16.64,26.53,11.86,16.93,13,19.44,31.61,12.29,15.79,False,max_30m,26.53,True,False
+hk_midlevels,hk/91969,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,6,26.87,26.37,21.38,16.87,11,26.87,26.37,19.78,16.51,False,max_30m,26.37,True,False
+hk_midlevels,hk/92055,Tak Mansion,Hong Kong,,False,dtm5_to_30m,4,22.74,13.62,13.36,12.14,12,30.44,13.62,15.18,11.94,False,max_30m,13.62,False,False
+hk_midlevels,hk/92192,THE CENTRIUM,Hong Kong,,False,dtm5_to_30m,6,9.81,19.56,7.19,15.3,14,13.86,21.68,7.64,15.09,False,max_30m,19.56,False,False
+hk_midlevels,hk/92236,HONG KONG CENTRAL HOSPITAL,Hong Kong,1.0,False,dtm5_to_30m,4,8.66,27.93,5.79,22.34,13,15.56,30.64,7.99,19.68,False,max_30m,27.93,True,False
+hk_midlevels,hk/92237,CATHOLIC DIOCESE CENTRE,Hong Kong,,False,dtm5_to_30m,4,28.51,11.46,20.27,7.99,12,29.92,21.7,20.24,10.27,False,max_30m,11.46,False,False
+hk_midlevels,hk/92294,,Hong Kong,,False,dtm5_to_30m,4,11.24,17.73,8.51,14.63,12,12.97,21.52,8.49,10.68,False,max_30m,17.73,False,False
+hk_midlevels,hk/92340,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,5,12.7,17.76,11.38,13.26,10,12.7,17.76,10.94,11.39,False,max_30m,17.76,False,False
+hk_midlevels,hk/92602,RIGHT MANSION,Hong Kong,,False,dtm5_to_30m,4,19.44,13.83,18.45,9.39,9,21.07,16.6,17.31,11.11,False,max_30m,13.83,False,False
+hk_midlevels,hk/92710,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,5,11.9,16.74,10.75,11.37,11,13.82,17.45,11.17,12.67,False,max_30m,16.74,False,False
+hk_midlevels,hk/92740,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,4,24.84,26.37,20.76,19.26,11,26.87,30.77,19.72,19.1,False,max_30m,26.37,True,False
+hk_midlevels,hk/92851,BUXEY LODGE,Hong Kong,,False,dtm5_to_30m,5,12.64,39.18,8.25,32.35,13,27.29,44.19,11.04,30.15,False,max_30m,39.18,True,True
+hk_midlevels,hk/93040,CATHOLIC DIOCESE CENTRE,Hong Kong,,False,dtm5_to_30m,5,29.92,12.65,19.27,8.53,11,29.92,21.7,19.24,11.73,False,max_30m,12.65,False,False
+hk_midlevels,hk/93055,RIGHT MANSION,Hong Kong,,False,dtm5_to_30m,3,19.44,10.48,17.71,8.84,10,21.07,16.6,17.28,11.37,False,max_30m,10.48,False,False
+hk_midlevels,hk/93068,RIGHT MANSION,Hong Kong,,False,dtm5_to_30m,4,19.44,10.48,17.88,8.55,9,21.07,16.6,17.31,11.11,False,max_30m,10.48,False,False
+hk_midlevels,hk/93073,,Hong Kong,,False,dtm5_to_30m,6,14.72,19.11,10.64,14.06,12,15.56,21.16,10.56,12.83,False,max_30m,19.11,False,False
+hk_midlevels,hk/93151,,Hong Kong,,False,dtm5_to_30m,6,19.36,35.79,15.14,28.04,12,21.49,35.79,15.15,23.88,False,max_30m,35.79,True,True
+hk_midlevels,hk/93230,BUXEY LODGE,Hong Kong,,False,dtm5_to_30m,6,17.14,44.19,8.4,35.21,13,27.29,44.19,10.84,31.27,False,max_30m,44.19,True,True
+hk_midlevels,hk/93235,Reptile House,Hong Kong,,False,dtm5_to_30m,4,14.78,16.87,13.5,13.82,10,16.66,22.07,13.79,15.72,False,max_30m,16.87,False,False
+hk_midlevels,hk/93237,,Hong Kong,,False,dtm5_to_30m,4,12.97,16.75,9.74,14.38,9,12.97,17.73,8.66,11.28,False,max_30m,16.75,False,False
+hk_midlevels,hk/93255,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,4,13.82,17.45,12.91,15.07,10,13.85,17.45,12.69,14.34,False,max_30m,17.45,False,False
+hk_midlevels,hk/93613,Hillsborough Court Tower 3,Hong Kong,35.0,True,dtm5_to_30m,7,25.17,35.21,20.97,14.94,14,25.17,37.87,19.39,17.86,False,max_30m,35.21,True,True
+hk_midlevels,hk/93646,Tregunter Tower 2,Hong Kong,34.0,True,dtm5_to_30m,7,18.52,35.04,14.41,25.7,14,23.62,36.44,16.36,26.53,False,max_30m,35.04,True,True
+hk_midlevels,hk/93648,Swimming Pool (Indoor),Hong Kong,5.0,False,dtm5_to_30m,6,28.19,20.73,24.82,16.72,15,29.92,29.24,22.13,19.37,False,max_30m,20.73,False,False
+hk_midlevels,hk/93650,The Royal Tower,Hong Kong,36.0,True,dtm5_to_30m,7,25.17,35.21,20.13,14.6,16,27.84,37.87,19.91,19.19,False,max_30m,35.21,True,True
+hk_midlevels,hk/93651,Hillsborough Court Tower 2,Hong Kong,35.0,True,dtm5_to_30m,6,25.17,33.61,21.08,17.07,14,25.17,37.87,19.4,20.33,False,max_30m,33.61,True,True
+hk_midlevels,hk/93652,Hillsborough Court Tower 1,Hong Kong,36.0,True,dtm5_to_30m,7,24.91,37.85,18.99,24.22,15,25.17,37.87,18.32,22.11,False,max_30m,37.85,True,True
+hk_midlevels,hk/93653,Tregunter Tower 3,Hong Kong,60.0,True,dtm5_to_30m,10,18.52,30.19,14.73,19.64,16,21.81,33.61,15.67,18.25,False,max_30m,30.19,True,True
+hk_midlevels,hk/93691,Tregunter Tower 1,Hong Kong,35.0,True,dtm5_to_30m,7,30.89,35.76,18.8,23.39,16,35.3,36.87,19.58,25.68,False,max_30m,35.76,True,True
+hk_midlevels,hk/93693,Tavistock II,Hong Kong,38.0,True,dtm5_to_30m,7,16.14,32.09,12.26,20.67,16,23.79,37.88,14.98,22.71,False,max_30m,32.09,True,True
+hk_midlevels,hk/93694,Aigburth,Hong Kong,35.0,True,dtm5_to_30m,8,19.28,23.24,16.15,18.64,16,20.06,24.96,16.22,18.53,False,max_30m,23.24,False,False
+hk_midlevels,hk/93912,RAIMONDI COLLEGE,Hong Kong,,False,dtm5_to_30m,3,29.92,11.28,23.58,8.36,9,29.92,26.54,23.94,14.56,False,max_30m,11.28,False,False
+hk_midlevels,hk/93915,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,4,15.85,25.03,13.9,20.81,10,17.45,25.03,14.53,19.24,False,max_30m,25.03,True,False
+hk_midlevels,hk/93985,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,4,24.0,16.82,18.26,13.27,9,26.87,21.35,17.34,13.97,True,max_30m,16.82,False,False
+hk_midlevels,hk/93994,,Hong Kong,,False,dtm5_to_30m,5,28.51,13.62,15.98,11.69,10,35.13,13.62,16.2,11.82,False,max_30m,13.62,False,False
+hk_midlevels,hk/94018,,Hong Kong,,False,dtm5_to_30m,4,28.51,12.26,18.17,11.2,12,35.47,14.01,21.73,11.49,False,max_30m,12.26,False,False
+hk_midlevels,hk/94099,BUXEY LODGE,Hong Kong,,False,dtm5_to_30m,4,10.84,42.6,6.56,29.36,12,25.55,44.19,10.97,29.72,False,max_30m,42.6,True,True
+hk_midlevels,hk/94142,,Hong Kong,,False,dtm5_to_30m,8,26.23,33.86,21.94,28.85,17,26.23,41.21,21.94,29.38,False,max_30m,33.86,True,True
+hk_midlevels,hk/94227,,Hong Kong,,False,dtm5_to_30m,4,13.24,28.96,11.56,20.24,12,22.02,30.44,14.82,19.91,False,max_30m,28.96,True,False
+hk_midlevels,hk/94424,,Hong Kong,,False,dtm5_to_30m,3,9.66,15.07,7.63,10.92,9,10.83,17.42,8.11,11.22,False,max_30m,15.07,False,False
+hk_midlevels,hk/95260,,Hong Kong,,False,dtm5_to_30m,4,28.12,31.47,23.65,28.09,12,28.12,36.4,21.1,29.32,False,max_30m,31.47,True,True
+hk_midlevels,hk/95275,MIRROR MARINA,Hong Kong,,False,dtm5_to_30m,4,20.73,25.87,18.33,21.42,10,21.9,25.87,17.89,22.01,True,max_30m,25.87,True,False
+hk_midlevels,hk/95327,39 Conduit Road,Hong Kong,34.0,True,dtm5_to_30m,8,20.75,29.95,17.29,20.06,16,22.68,43.89,17.5,24.34,False,max_30m,29.95,True,False
+hk_midlevels,hk/95411,,Hong Kong,,False,dtm5_to_30m,3,27.22,11.24,25.25,10.89,9,29.29,13.72,25.61,12.11,False,max_30m,11.24,False,False
+hk_midlevels,hk/95412,39 CONDUIT ROAD,Hong Kong,,False,dtm5_to_30m,4,18.08,20.17,15.02,17.91,9,20.5,22.47,16.35,19.08,False,max_30m,20.17,False,False
+hk_midlevels,hk/97084,Nikken Heights,Hong Kong,24.0,True,dtm5_to_30m,4,35.09,15.02,24.84,13.48,12,35.13,16.55,22.44,13.39,False,max_30m,15.02,False,False
+hk_midlevels,hk/97121,,Hong Kong,3.0,False,dtm5_to_30m,5,17.67,15.36,11.46,8.39,13,22.95,17.22,12.99,10.84,False,max_30m,15.36,False,False
+hk_midlevels,hk/97123,,Hong Kong,7.0,False,dtm5_to_30m,4,33.27,16.53,18.07,15.07,11,35.09,16.55,17.72,14.07,False,max_30m,16.53,False,False
+hk_midlevels,hk/97124,Sunny Building,Hong Kong,6.0,False,dtm5_to_30m,4,11.26,20.73,10.44,18.0,13,11.26,20.73,8.58,14.08,False,max_30m,20.73,False,False
+hk_midlevels,hk/97125,,Hong Kong,6.0,False,dtm5_to_30m,4,14.39,12.4,10.92,11.46,12,14.83,13.93,9.38,12.07,False,max_30m,12.4,False,False
+hk_midlevels,hk/97127,,Hong Kong,,False,dtm5_to_30m,5,27.23,16.8,25.79,13.7,12,30.28,17.61,26.86,13.69,False,max_30m,16.8,False,False
+hk_midlevels,hk/97128,Silver Fortune Plaza,Hong Kong,18.0,False,dtm5_to_30m,7,8.22,10.1,5.38,7.17,14,12.76,13.38,6.15,7.19,False,max_30m,10.1,False,False
+hk_midlevels,hk/97130,,Hong Kong,5.0,False,dtm5_to_30m,4,17.21,11.73,15.26,10.9,13,22.18,13.28,14.63,11.0,False,max_30m,11.73,False,False
+hk_midlevels,hk/97131,Yu Yuet Lai Building,Hong Kong,13.0,False,dtm5_to_30m,9,11.26,20.73,7.52,15.79,17,11.26,20.73,7.07,13.23,False,max_30m,20.73,False,False
+hk_midlevels,hk/97132,,Hong Kong,18.0,False,dtm5_to_30m,5,6.31,8.69,3.99,7.56,13,7.53,10.69,4.19,7.49,False,max_30m,8.69,False,False
+hk_midlevels,hk/97133,,Hong Kong,6.0,False,dtm5_to_30m,5,4.95,8.34,3.57,7.11,12,7.53,9.18,4.14,7.22,False,max_30m,8.34,False,False
+hk_midlevels,hk/97134,,Hong Kong,5.0,False,dtm5_to_30m,6,29.15,17.61,26.47,14.77,12,34.73,17.61,27.84,13.93,False,max_30m,17.61,False,False
+hk_midlevels,hk/97165,,Hong Kong,6.0,False,dtm5_to_30m,6,6.31,8.69,4.27,7.35,11,7.53,9.18,4.51,7.17,False,max_30m,8.69,False,False
+hk_midlevels,hk/97166,,Hong Kong,6.0,False,dtm5_to_30m,4,4.95,8.34,4.05,7.43,10,6.31,10.69,4.27,7.39,False,max_30m,8.34,False,False
+hk_midlevels,hk/97167,Yee Lin Mansion,Hong Kong,7.0,False,dtm5_to_30m,9,23.44,18.37,12.83,10.72,14,23.44,18.37,12.48,11.44,False,max_30m,18.37,False,False
+hk_midlevels,hk/97168,,Hong Kong,6.0,False,dtm5_to_30m,5,20.18,16.53,12.23,14.12,11,35.09,16.55,16.38,13.86,False,max_30m,16.53,False,False
+hk_midlevels,hk/97169,NIKKEN HEIGHTS,Hong Kong,,False,dtm5_to_30m,3,33.27,16.55,26.42,15.49,10,35.09,16.55,24.43,13.83,False,max_30m,16.55,False,False
+hk_midlevels,hk/97170,,Hong Kong,,False,dtm5_to_30m,5,16.86,14.92,9.05,13.53,11,35.09,16.53,14.26,13.58,False,max_30m,14.92,False,False
+hk_midlevels,hk/97335,WAH SEN COURT,Hong Kong,,False,dtm5_to_30m,4,14.72,24.68,13.91,23.59,11,24.12,26.02,14.95,21.58,False,max_30m,24.68,False,False
+hk_midlevels,hk/97349,39 CONDUIT ROAD,Hong Kong,34.0,True,dtm5_to_30m,4,20.87,40.8,19.26,27.6,12,27.25,43.89,20.42,28.37,False,max_30m,40.8,True,True
+hk_midlevels,hk/97378,BELLA VISTA,Hong Kong,,False,dtm5_to_30m,5,29.29,16.55,27.95,13.21,13,33.27,16.55,27.36,12.76,False,max_30m,16.55,False,False
+hk_midlevels,hk/97390,,Hong Kong,6.0,False,dtm5_to_30m,4,17.21,11.73,14.79,11.4,13,17.21,13.48,12.22,11.76,False,max_30m,11.73,False,False
+hk_midlevels,hk/97395,,Hong Kong,6.0,False,dtm5_to_30m,6,14.83,13.48,11.23,11.75,11,17.21,13.82,10.28,12.02,False,max_30m,13.48,False,False
+hk_midlevels,hk/97397,,Hong Kong,6.0,False,dtm5_to_30m,5,6.31,8.69,4.74,7.68,11,7.53,9.18,4.51,7.17,False,max_30m,8.69,False,False
+hk_midlevels,hk/97398,Escapade,Hong Kong,6.0,False,dtm5_to_30m,5,17.21,11.73,13.88,11.32,13,17.21,13.48,11.83,11.52,False,max_30m,11.73,False,False
+hk_midlevels,hk/97399,,Hong Kong,6.0,False,dtm5_to_30m,5,14.15,13.82,6.77,12.94,11,16.86,14.92,8.85,12.84,False,max_30m,13.82,False,False
+hk_midlevels,hk/97438,,Hong Kong,6.0,False,dtm5_to_30m,3,10.44,16.27,5.86,12.06,10,10.44,20.73,5.33,12.71,False,max_30m,16.27,False,False
+hk_midlevels,hk/97439,Sunrise House,Hong Kong,22.0,True,dtm5_to_30m,7,22.18,12.43,17.23,10.64,15,22.18,13.28,16.22,10.71,False,max_30m,12.43,False,False
+hk_midlevels,hk/97441,CARBLE GARDEN,Hong Kong,,False,dtm5_to_30m,4,30.28,17.28,28.4,15.46,10,30.28,17.61,26.11,13.9,False,max_30m,17.28,False,False
+hk_midlevels,hk/97442,,Hong Kong,,False,dtm5_to_30m,4,4.95,8.15,4.62,7.38,11,10.29,13.38,5.07,8.13,False,max_30m,8.15,False,False
+hk_midlevels,hk/97444,,Hong Kong,,False,dtm5_to_30m,4,17.67,15.36,12.85,9.29,12,22.95,17.22,12.31,10.38,False,max_30m,15.36,False,False
+hk_midlevels,hk/97445,,Hong Kong,6.0,False,dtm5_to_30m,4,22.18,10.61,17.91,9.75,13,22.18,12.43,16.85,10.44,False,max_30m,10.61,False,False
+hk_midlevels,hk/97446,,Hong Kong,6.0,False,dtm5_to_30m,6,16.86,14.92,8.45,13.27,14,35.09,16.53,13.06,13.25,False,max_30m,14.92,False,False
+hk_midlevels,hk/97447,Pacific House,Hong Kong,14.0,False,dtm5_to_30m,6,14.0,8.09,9.63,2.99,14,15.21,11.59,10.02,3.72,False,max_30m,8.09,False,False
+hk_midlevels,hk/97449,,Hong Kong,,False,dtm5_to_30m,6,30.28,17.28,26.99,13.38,12,30.28,17.28,24.97,13.03,False,max_30m,17.28,False,False
+hk_midlevels,hk/97450,,Hong Kong,6.0,False,dtm5_to_30m,4,17.21,11.73,14.79,11.4,12,17.21,13.48,11.83,11.71,False,max_30m,11.73,False,False
+hk_midlevels,hk/97453,Seymour Road 11 Substation,Hong Kong,,False,dtm5_to_30m,4,29.15,17.61,27.4,16.17,12,34.73,19.45,28.11,14.53,False,max_30m,17.61,False,False
+hk_midlevels,hk/97498,,Hong Kong,,False,dtm5_to_30m,4,4.95,8.15,4.62,7.38,12,10.29,13.38,5.12,7.98,False,max_30m,8.15,False,False
+hk_midlevels,hk/97499,Rife House,Hong Kong,6.0,False,dtm5_to_30m,5,14.0,10.1,10.46,5.44,10,14.0,15.55,9.68,6.71,False,max_30m,10.1,False,False
+hk_midlevels,hk/97617,GOLDEN PAVILION,Hong Kong,,False,dtm5_to_30m,3,29.13,16.55,22.06,16.0,10,33.27,16.55,20.38,14.4,False,max_30m,16.55,False,False
+hk_midlevels,hk/97848,,Hong Kong,,False,dtm5_to_30m,6,14.14,19.56,5.43,15.45,11,14.14,20.35,6.46,14.68,False,max_30m,19.56,False,False
+hk_midlevels,hk/97849,,Hong Kong,6.0,False,dtm5_to_30m,4,5.27,14.27,3.03,9.97,10,7.0,17.59,3.83,9.67,False,max_30m,14.27,False,False
+hk_midlevels,hk/97873,Robinson Heights Block 1,Hong Kong,29.0,True,dtm5_to_30m,7,29.56,25.52,24.28,18.88,15,29.56,26.54,24.75,15.48,False,max_30m,25.52,True,False
+hk_midlevels,hk/98074,,Hong Kong,6.0,False,dtm5_to_30m,5,5.77,12.33,3.07,8.68,10,14.13,13.81,4.39,9.28,False,max_30m,12.33,False,False
+hk_midlevels,hk/98131,,Hong Kong,,False,dtm5_to_30m,5,28.51,13.62,15.98,11.69,10,35.13,13.62,16.2,11.82,False,max_30m,13.62,False,False
+hk_midlevels,hk/98132,,Hong Kong,10.0,False,dtm5_to_30m,6,22.45,12.43,20.92,10.87,11,22.45,13.79,19.63,11.06,False,max_30m,12.43,False,False
+hk_midlevels,hk/98133,SHELLEY COURT,Hong Kong,,False,dtm5_to_30m,3,35.13,11.39,21.38,10.84,10,38.32,16.26,23.51,11.9,False,max_30m,11.39,False,False
+hk_midlevels,hk/98134,Knight On Wyndham,Hong Kong,11.0,False,dtm5_to_30m,4,6.95,17.59,4.3,12.97,10,10.44,20.47,5.62,13.08,False,max_30m,17.59,False,False
+hk_midlevels,hk/98135,Wilson House,Hong Kong,22.0,True,dtm5_to_30m,8,14.13,13.81,5.52,9.75,14,14.69,15.08,6.9,9.72,False,max_30m,13.81,False,False
+hk_midlevels,hk/98136,LE CAINE MANSION,Hong Kong,14.0,False,dtm5_to_30m,3,21.97,11.49,21.33,10.46,10,22.45,13.79,19.46,10.73,False,max_30m,11.49,False,False
+hk_midlevels,hk/98137,Shelley Court,Hong Kong,12.0,False,dtm5_to_30m,4,35.47,11.12,28.49,10.42,12,38.32,16.26,27.94,11.08,False,max_30m,11.12,False,False
+hk_midlevels,hk/98180,,Hong Kong,,False,dtm5_to_30m,4,28.51,12.26,18.17,11.2,12,35.47,14.01,21.73,11.49,False,max_30m,12.26,False,False
+hk_midlevels,hk/98185,BUXEY LODGE,Hong Kong,,False,dtm5_to_30m,4,10.84,42.6,6.56,29.36,9,25.55,44.19,9.78,30.5,False,max_30m,42.6,True,True
+hk_midlevels,hk/98191,LE CAINE MANSION,Hong Kong,14.0,False,dtm5_to_30m,4,21.97,11.49,20.49,10.47,9,22.45,13.79,19.74,10.54,False,max_30m,11.49,False,False
+hk_midlevels,hk/98195,LE CAINE MANSION,Hong Kong,14.0,False,dtm5_to_30m,4,21.97,13.79,19.03,11.27,10,22.45,13.79,18.75,10.88,False,max_30m,13.79,False,False
+hk_midlevels,hk/98196,Le Caine Mansion,Hong Kong,14.0,False,dtm5_to_30m,6,22.45,13.79,20.01,11.31,16,23.95,15.97,18.36,11.5,False,max_30m,13.79,False,False
+hk_midlevels,hk/98244,Shun Ho Tower,Hong Kong,22.0,True,dtm5_to_30m,6,17.04,19.99,12.51,15.92,13,17.04,19.99,11.6,12.87,False,max_30m,19.99,False,False
+hk_midlevels,hk/98358,,Hong Kong,6.0,False,dtm5_to_30m,5,12.76,15.55,8.29,9.78,10,14.0,15.55,8.87,8.79,False,max_30m,15.55,False,False
+hk_midlevels,hk/98359,Wellington Place,Hong Kong,16.0,False,dtm5_to_30m,6,10.29,13.38,6.14,9.34,13,14.37,15.55,6.87,9.82,False,max_30m,13.38,False,False
+hk_midlevels,hk/98360,,Hong Kong,7.0,False,dtm5_to_30m,5,22.18,13.28,16.86,11.46,11,22.18,13.28,16.78,11.15,False,max_30m,13.28,False,False
+hk_midlevels,hk/98361,Buxey Lodge Block A,Hong Kong,,False,dtm5_to_30m,7,11.11,39.18,6.83,26.92,16,27.29,44.19,10.75,28.7,False,max_30m,39.18,True,True
+hk_midlevels,hk/98417,,Hong Kong,,False,dtm5_to_30m,6,10.29,13.38,5.17,8.83,11,14.13,13.81,5.59,8.94,False,max_30m,13.38,False,False
+hk_midlevels,hk/98418,Alfred House,Hong Kong,6.0,False,dtm5_to_30m,6,14.0,11.59,10.13,6.47,10,14.0,15.55,9.68,6.71,False,max_30m,11.59,False,False
+hk_midlevels,hk/98419,,Hong Kong,6.0,False,dtm5_to_30m,6,17.21,13.28,14.95,11.83,10,22.18,13.42,14.54,11.45,False,max_30m,13.28,False,False
+hk_midlevels,hk/98720,Shelley Court,Hong Kong,12.0,False,dtm5_to_30m,5,35.13,12.26,19.3,11.18,10,38.32,16.26,23.51,11.9,False,max_30m,12.26,False,False
+hk_midlevels,hk/98724,Sea Bird House,Hong Kong,13.0,False,dtm5_to_30m,6,14.37,15.55,8.59,12.16,13,16.31,19.99,9.13,11.32,False,max_30m,15.55,False,False
+hk_midlevels,hk/98725,Rednaxela Terrace 1 Substation,Hong Kong,,False,dtm5_to_30m,4,35.13,12.6,24.8,11.28,11,38.32,16.26,23.55,12.95,False,max_30m,12.6,False,False
+hk_midlevels,hk/98726,,Hong Kong,6.0,False,dtm5_to_30m,5,21.97,10.62,19.38,9.64,12,22.45,13.79,18.33,10.36,False,max_30m,10.62,False,False
+hk_midlevels,hk/98727,SCENIC RISE,Hong Kong,,False,dtm5_to_30m,4,12.74,13.62,7.52,13.07,10,22.74,13.82,8.73,12.56,False,max_30m,13.62,False,False
+hk_midlevels,hk/98728,Caine Road 46 Substation,Hong Kong,,False,dtm5_to_30m,4,12.74,13.62,8.1,13.02,12,22.74,13.62,10.9,12.32,False,max_30m,13.62,False,False
+hk_midlevels,hk/98729,Manly Mansion,Hong Kong,10.0,False,dtm5_to_30m,7,8.2,19.56,4.5,13.0,14,15.09,20.35,7.22,12.63,False,max_30m,19.56,False,False
+hk_midlevels,hk/98730,Buxey Lodge Block B,Hong Kong,,False,dtm5_to_30m,7,10.84,42.6,7.01,25.06,18,25.55,44.19,10.29,26.38,False,max_30m,42.6,True,True
+hk_midlevels,hk/98731,SHELLEY COURT,Hong Kong,,False,dtm5_to_30m,3,35.13,11.39,21.38,10.84,10,38.32,16.26,23.51,11.9,False,max_30m,11.39,False,False
+hk_midlevels,hk/98732,,Hong Kong,6.0,False,dtm5_to_30m,4,3.44,12.19,2.03,8.12,10,7.0,17.59,3.98,10.26,False,max_30m,12.19,False,False
+hk_midlevels,hk/98733,JAZMIN CASA HSE,Hong Kong,5.0,False,dtm5_to_30m,5,4.77,12.19,2.58,8.58,9,7.0,14.27,3.66,9.44,False,max_30m,12.19,False,False
+hk_midlevels,hk/98749,Robinson Heights Block 2,Hong Kong,34.0,True,dtm5_to_30m,8,29.56,21.7,25.38,10.69,14,29.92,26.54,23.62,12.68,False,max_30m,21.7,False,False
+hk_midlevels,hk/98843,CHATER HALL,Hong Kong,,False,dtm5_to_30m,4,11.24,33.91,9.92,22.46,10,14.93,33.91,11.6,22.89,False,max_30m,33.91,True,True
+hk_midlevels,hk/98868,Alford House,Hong Kong,6.0,False,dtm5_to_30m,4,12.96,23.92,10.38,20.07,13,17.45,24.68,11.77,18.47,False,max_30m,23.92,False,False
+hk_midlevels,hk/98878,Ridley House,Hong Kong,6.0,False,dtm5_to_30m,7,15.85,22.07,9.9,17.3,14,16.66,23.92,11.08,17.81,False,max_30m,22.07,False,False
+hk_midlevels,hk/98879,,Hong Kong,6.0,False,dtm5_to_30m,5,12.46,23.86,11.13,16.56,12,15.85,25.03,11.29,17.14,False,max_30m,23.86,False,False
+hk_midlevels,hk/98880,Raimondi College,Hong Kong,11.0,False,dtm5_to_30m,11,29.92,30.77,22.59,20.38,20,29.92,32.71,20.59,19.64,False,max_30m,30.77,True,True
+hk_midlevels,hk/98881,Villa Elegance,Hong Kong,20.0,True,dtm5_to_30m,6,17.04,24.64,15.3,18.06,14,19.1,29.35,13.58,16.61,True,max_30m,24.64,False,False
+hk_midlevels,hk/100107,LADIES' RECREATION CLUB,Hong Kong,,False,dtm5_to_30m,3,19.88,29.24,17.17,24.01,10,19.88,29.24,15.91,21.79,False,max_30m,29.24,True,False
+hk_midlevels,hk/100275,Macdonell Rd.2 Substation,Hong Kong,,False,dtm5_to_30m,4,19.54,20.23,16.68,18.08,12,24.36,21.5,13.98,16.37,False,max_30m,20.23,False,False
+hk_midlevels,hk/100314,Garble Garden,Hong Kong,26.0,True,dtm5_to_30m,6,30.28,17.28,28.04,13.85,14,30.28,19.45,25.46,13.81,False,max_30m,17.28,False,False
+hk_midlevels,hk/100409,,Hong Kong,,False,dtm5_to_30m,4,13.24,28.96,11.56,20.24,11,26.27,30.44,15.81,22.89,False,max_30m,28.96,True,False
+hk_midlevels,hk/100956,,Hong Kong,,False,dtm5_to_30m,4,25.53,22.67,17.12,19.21,12,30.61,26.94,18.05,18.86,False,max_30m,22.67,False,False
+hk_midlevels,hk/101106,MacDonnell Rd. 6 Substation,Hong Kong,,False,dtm5_to_30m,4,24.36,18.22,13.9,13.35,10,25.03,20.8,13.14,13.62,False,max_30m,18.22,False,False
+hk_midlevels,hk/101247,Conduit Road 22 Substation,Hong Kong,,False,dtm5_to_30m,5,17.93,28.18,12.04,20.75,11,21.2,30.64,12.61,20.39,False,max_30m,28.18,True,False
+hk_midlevels,hk/101564,Kennedy Road Refuse Chamber,Hong Kong,,False,dtm5_to_30m,4,19.88,17.25,12.9,12.46,11,31.33,17.94,15.32,11.87,False,max_30m,17.25,False,False
+hk_midlevels,hk/101572,,Hong Kong,5.0,False,dtm5_to_30m,6,14.39,13.62,8.68,12.61,10,17.21,13.82,8.18,12.69,False,max_30m,13.62,False,False
+hk_midlevels,hk/102346,,Hong Kong,,False,dtm5_to_30m,4,5.67,4.7,5.0,3.0,9,10.32,21.16,6.77,9.7,True,max_30m,4.7,False,False
+hk_midlevels,hk/102620,WILLIAM MANSION,Hong Kong,,False,dtm5_to_30m,4,15.11,21.5,12.98,18.72,12,20.02,25.89,13.33,18.17,False,max_30m,21.5,False,False
+hk_midlevels,hk/104525,Fairmont Gardens,Hong Kong,20.0,True,dtm5_to_30m,11,26.23,40.8,21.02,24.18,22,26.23,41.21,20.42,25.19,False,max_30m,40.8,True,True
+hk_midlevels,hk/104854,,Hong Kong,,False,dtm5_to_30m,4,23.04,19.31,14.29,13.37,9,26.37,24.69,18.71,17.2,True,max_30m,19.31,False,False
+hk_midlevels,hk/104946,D Hall,Hong Kong,,False,dtm5_to_30m,11,21.95,20.47,11.51,11.15,17,21.95,20.73,11.48,12.05,False,max_30m,20.47,False,False
+hk_midlevels,hk/107081,Mountain View Court,Hong Kong,10.0,False,dtm5_to_30m,6,16.64,26.53,11.73,19.47,13,19.44,28.86,12.54,17.56,False,max_30m,26.53,True,False
+hk_midlevels,hk/107135,Bishop Lei International House,Hong Kong,27.0,True,dtm5_to_30m,8,29.92,26.54,26.56,18.44,13,29.92,30.72,24.22,18.5,False,max_30m,26.54,True,False
+hk_midlevels,hk/107341,California Tower,Hong Kong,25.0,True,dtm5_to_30m,7,4.34,8.34,2.51,6.88,13,10.44,16.27,4.06,9.07,False,max_30m,8.34,False,False
+hk_midlevels,hk/107342,The WOL,Hong Kong,6.0,False,dtm5_to_30m,4,10.26,9.27,8.29,8.73,11,11.26,17.56,7.69,10.13,False,max_30m,9.27,False,False
+hk_midlevels,hk/107343,Ho Lee Commercial Building,Hong Kong,22.0,True,dtm5_to_30m,7,5.27,14.27,2.8,8.41,15,10.44,20.47,4.5,10.31,False,max_30m,14.27,False,False
+hk_midlevels,hk/107446,St. Louis Mansion,Hong Kong,27.0,True,dtm5_to_30m,6,16.49,23.23,12.92,18.55,14,26.75,25.89,13.87,19.0,False,max_30m,23.23,False,False
+hk_midlevels,hk/107449,Park Rise,Hong Kong,25.0,True,dtm5_to_30m,4,26.75,23.23,16.88,20.52,12,31.33,23.23,18.62,16.78,False,max_30m,23.23,False,False
+hk_midlevels,hk/108921,,Hong Kong,,False,dtm5_to_30m,6,23.17,25.36,17.29,17.03,15,23.87,25.52,17.9,16.62,False,max_30m,25.36,True,False
+hk_midlevels,hk/108922,Roc Ye Court,Hong Kong,25.0,True,dtm5_to_30m,6,23.17,25.36,18.7,17.34,14,23.87,25.52,18.46,17.56,False,max_30m,25.36,True,False
+hk_midlevels,hk/108923,Raimondi College,Hong Kong,5.0,False,dtm5_to_30m,6,29.92,26.54,26.28,13.54,14,29.92,26.54,23.57,14.64,False,max_30m,26.54,True,False
+hk_midlevels,hk/109043,Hong Kong Zoological & Botanical Gardens Kiosk and Office ,Hong Kong,,False,dtm5_to_30m,5,14.72,18.19,12.63,11.28,10,14.78,18.19,12.47,11.67,False,max_30m,18.19,False,False
+hk_midlevels,hk/109119,Brewin Court,Hong Kong,6.0,False,dtm5_to_30m,6,30.46,25.53,26.56,24.23,16,31.16,26.41,24.85,23.05,False,max_30m,25.53,True,False
+hk_midlevels,hk/109124,,Hong Kong,,False,dtm5_to_30m,6,30.61,26.96,25.13,19.94,12,30.61,26.96,22.32,20.26,False,max_30m,26.96,True,False
+hk_midlevels,hk/109125,,Hong Kong,,False,dtm5_to_30m,6,28.19,19.09,23.35,16.56,13,30.61,26.96,20.71,18.71,False,max_30m,19.09,False,False
+hk_midlevels,hk/109126,,Hong Kong,3.0,False,dtm5_to_30m,8,29.55,27.82,24.13,22.42,13,29.88,27.82,25.11,23.22,False,max_30m,27.82,True,False
+hk_midlevels,hk/109129,Grenville House Block J,Hong Kong,12.0,False,dtm5_to_30m,8,31.32,36.21,28.59,25.14,13,31.32,40.18,28.41,25.85,False,max_30m,36.21,True,True
+hk_midlevels,hk/109130,Valverde,Hong Kong,30.0,True,dtm5_to_30m,7,17.65,23.81,14.37,20.47,15,19.35,24.96,15.19,18.78,False,max_30m,23.81,False,False
+hk_midlevels,hk/109145,New World Tower,Hong Kong,,True,dtm5_to_30m,15,19.39,19.99,13.42,7.54,26,22.65,22.81,13.07,9.1,False,max_30m,19.99,False,False
+hk_midlevels,hk/109146,1 Duddell Street,Hong Kong,25.0,True,dtm5_to_30m,7,18.4,22.98,14.16,10.37,15,19.46,25.0,14.96,12.6,False,max_30m,22.98,False,False
+hk_midlevels,hk/109178,Grenville House Block I,Hong Kong,12.0,False,dtm5_to_30m,8,31.32,36.21,29.03,24.84,14,31.32,36.21,27.98,24.59,False,max_30m,36.21,True,True
+hk_midlevels,hk/109179,Po Garden,Hong Kong,28.0,True,dtm5_to_30m,8,28.97,27.82,25.37,23.61,15,29.55,27.82,24.88,23.67,False,max_30m,27.82,True,False
+hk_midlevels,hk/109182,,Hong Kong,2.0,False,dtm5_to_30m,8,25.3,26.87,19.24,17.58,15,28.05,26.87,20.22,17.42,False,max_30m,26.87,True,False
+hk_midlevels,hk/109274,2 & 3 Garden Terrace Block 2,Hong Kong,37.0,True,dtm5_to_30m,7,14.21,29.35,11.84,17.95,15,14.31,29.35,11.64,17.02,False,max_30m,29.35,True,False
+hk_midlevels,hk/109278,Education and Exhibition Centre,Hong Kong,,False,dtm5_to_30m,6,13.82,17.45,12.27,14.18,11,13.82,17.45,11.92,14.25,False,max_30m,17.45,False,False
+hk_midlevels,hk/109279,CANOSSA HOSPITAL,Hong Kong,,False,dtm5_to_30m,16,26.87,32.71,13.41,15.68,28,26.87,32.71,15.04,15.74,False,max_30m,32.71,True,True
+hk_midlevels,hk/109282,Grenville House Block H,Hong Kong,12.0,False,dtm5_to_30m,5,31.32,26.46,28.66,20.66,14,31.32,36.21,28.79,26.17,False,max_30m,26.46,True,False
+hk_midlevels,hk/109328,Grenville House Block G,Hong Kong,14.0,False,dtm5_to_30m,6,31.32,26.66,28.44,21.66,14,31.32,36.21,28.27,26.38,False,max_30m,26.66,True,False
+hk_midlevels,hk/109335,Park Mansions,Hong Kong,24.0,True,dtm5_to_30m,8,26.75,23.23,19.67,19.12,13,26.75,23.23,18.5,17.32,False,max_30m,23.23,False,False
+hk_midlevels,hk/109453,,Hong Kong,8.0,False,dtm5_to_30m,4,19.1,20.39,16.93,15.44,13,21.66,24.64,14.96,12.62,True,max_30m,20.39,False,False
+hk_midlevels,hk/109454,Hollywood Heights,Hong Kong,20.0,True,dtm5_to_30m,8,19.1,24.64,15.11,13.59,16,19.1,29.35,14.03,13.36,False,max_30m,24.64,False,False
+hk_midlevels,hk/109455,Glenealy School,Hong Kong,5.0,False,dtm5_to_30m,11,12.92,29.71,9.46,20.35,18,17.66,30.21,11.03,20.59,False,max_30m,29.71,True,False
+hk_midlevels,hk/109507,Y.W.C.A. Headquarters,Hong Kong,14.0,False,dtm5_to_30m,6,25.03,20.23,20.99,10.99,14,25.03,20.23,15.93,12.78,False,max_30m,20.23,False,False
+hk_midlevels,hk/110000,Queen's Garden Block B,Hong Kong,32.0,True,dtm5_to_30m,7,12.44,29.13,9.87,19.1,14,14.48,29.71,10.68,21.49,False,max_30m,29.13,True,False
+hk_midlevels,hk/110059,Queen's Garden Block A,Hong Kong,32.0,True,dtm5_to_30m,6,12.44,29.13,10.75,20.38,14,14.48,29.13,11.14,18.57,False,max_30m,29.13,True,False
+hk_midlevels,hk/110094,St. John Tower,Hong Kong,30.0,True,dtm5_to_30m,7,24.36,20.23,15.17,14.78,13,25.03,21.5,14.01,14.64,False,max_30m,20.23,False,False
+hk_midlevels,hk/110159,Queen's Garden Block C,Hong Kong,32.0,True,dtm5_to_30m,7,12.76,29.71,9.89,22.09,14,15.95,29.71,11.67,19.84,False,max_30m,29.71,True,False
+hk_midlevels,hk/110160,Kam Yuen Mansion Block A,Hong Kong,7.0,False,dtm5_to_30m,6,12.57,20.15,11.55,15.14,12,14.21,20.15,12.09,12.89,True,max_30m,20.15,False,False
+hk_midlevels,hk/110161,Estoril Court Block 1,Hong Kong,43.0,True,dtm5_to_30m,8,7.07,24.77,4.34,16.75,15,9.83,24.77,4.99,17.65,False,max_30m,24.77,False,False
+hk_midlevels,hk/110215,Wilshire Park,Hong Kong,25.0,True,dtm5_to_30m,6,20.02,27.23,12.44,18.61,11,20.02,27.23,11.13,19.53,False,max_30m,27.23,True,False
+hk_midlevels,hk/110216,William Mansion,Hong Kong,22.0,True,dtm5_to_30m,8,15.11,25.89,12.07,19.63,12,20.02,27.23,12.67,19.19,False,max_30m,25.89,True,False
+hk_midlevels,hk/110217,Woodland Garden,Hong Kong,24.0,True,dtm5_to_30m,7,20.02,27.23,10.68,19.36,12,20.02,27.23,9.56,19.04,False,max_30m,27.23,True,False
+hk_midlevels,hk/110218,Silvercrest,Hong Kong,24.0,True,dtm5_to_30m,5,13.91,19.59,11.42,16.33,14,18.77,23.23,13.31,17.49,False,max_30m,19.59,False,False
+hk_midlevels,hk/110219,Dynasty Court Tower 3,Hong Kong,37.0,True,dtm5_to_30m,7,18.62,29.13,15.36,21.13,15,19.88,29.24,16.11,17.95,False,max_30m,29.13,True,False
+hk_midlevels,hk/110649,Kennedy Park at Central,Hong Kong,26.0,True,dtm5_to_30m,7,31.33,21.18,22.05,12.87,14,31.33,23.23,18.57,14.74,False,max_30m,21.18,False,False
+hk_midlevels,hk/110802,Garden Terrace Block 1,Hong Kong,36.0,True,dtm5_to_30m,6,14.21,29.35,12.2,19.07,13,17.04,29.35,12.75,17.68,False,max_30m,29.35,True,False
+hk_midlevels,hk/111990,,Hong Kong,11.0,False,dtm5_to_30m,7,15.12,25.36,11.66,20.98,15,18.52,31.54,13.55,20.74,False,max_30m,25.36,True,False
+hk_midlevels,hk/112067,MAY TOWER I,Hong Kong,,False,dtm5_to_30m,7,25.8,25.22,21.79,20.26,13,26.57,29.92,20.23,20.01,False,max_30m,25.22,True,False
+hk_midlevels,hk/112069,MAY TOWER II,Hong Kong,1.0,False,dtm5_to_30m,7,31.31,31.51,25.83,23.26,14,31.31,31.51,24.24,24.23,False,max_30m,31.51,True,True
+hk_midlevels,hk/113501,,Hong Kong,9.0,False,dtm5_to_30m,9,31.33,21.18,21.67,13.58,18,31.33,23.23,18.02,14.89,False,max_30m,21.18,False,False
+hk_midlevels,hk/113813,Hong Kong Sheng Kung Hui Welfare Council,Hong Kong,4.0,False,dtm5_to_30m,7,14.69,13.81,9.74,11.39,13,14.69,16.08,9.39,11.84,False,max_30m,13.81,False,False
+hk_midlevels,hk/114741,E Hall,Hong Kong,,False,dtm5_to_30m,6,17.97,19.56,12.37,13.78,13,21.97,19.56,11.97,13.0,False,max_30m,19.56,False,False
+hk_midlevels,hk/116363,Dr Sun Yat-sen Museum,Hong Kong,5.0,False,dtm5_to_30m,7,27.22,15.9,23.24,13.02,15,29.03,16.12,22.66,12.98,False,max_30m,15.9,False,False
+hk_midlevels,hk/118223,F Hall,Hong Kong,,False,dtm5_to_30m,6,22.18,9.23,17.4,8.93,16,22.18,11.19,15.92,9.54,False,max_30m,9.23,False,False
+hk_midlevels,hk/118582,,Hong Kong,6.0,False,dtm5_to_30m,6,20.54,15.97,15.37,13.04,12,22.45,19.56,15.85,13.18,False,max_30m,15.97,False,False
+hk_midlevels,hk/121469,,Hong Kong,,False,dtm5_to_30m,4,18.77,15.55,13.42,15.01,10,30.73,30.32,16.78,18.11,True,max_30m,15.55,False,False
+hk_midlevels,hk/122338,,Hong Kong,,False,dtm5_to_30m,4,35.47,11.12,33.04,8.86,13,36.2,15.5,29.51,10.95,False,max_30m,11.12,False,False
+hk_midlevels,hk/122343,MARTIN HSE,Hong Kong,,False,dtm5_to_30m,4,8.66,23.77,7.41,19.0,9,15.85,23.77,9.79,17.83,False,max_30m,23.77,False,False
+hk_midlevels,hk/122344,MARTIN HSE,Hong Kong,,False,dtm5_to_30m,4,15.85,23.77,12.15,19.72,12,15.85,27.93,10.68,18.74,False,max_30m,23.77,False,False
+hk_midlevels,hk/123067,,Hong Kong,5.0,False,dtm5_to_30m,4,12.77,13.97,11.17,11.92,10,16.49,15.57,12.22,12.32,False,max_30m,13.97,False,False
+hk_midlevels,hk/123075,,Hong Kong,6.0,False,dtm5_to_30m,5,28.56,14.64,25.43,12.47,11,29.03,15.63,22.67,13.06,False,max_30m,14.64,False,False
+hk_midlevels,hk/123076,,Hong Kong,4.0,False,dtm5_to_30m,5,17.42,10.64,13.09,8.28,11,17.61,11.13,12.87,8.45,False,max_30m,10.64,False,False
+hk_midlevels,hk/123103,Wo On Building,Hong Kong,12.0,False,dtm5_to_30m,7,11.26,17.56,8.85,11.06,14,11.26,17.56,8.83,11.69,False,max_30m,17.56,False,False
+hk_midlevels,hk/123108,GARFIELD MANSION,Hong Kong,,False,dtm5_to_30m,4,26.14,17.44,25.0,14.22,9,26.14,20.58,22.83,14.41,False,max_30m,17.44,False,False
+hk_midlevels,hk/123109,Castle Villa,Hong Kong,5.0,False,dtm5_to_30m,6,29.03,13.72,26.09,11.78,13,29.29,15.9,25.61,12.27,False,max_30m,13.72,False,False
+hk_midlevels,hk/123110,,Hong Kong,4.0,False,dtm5_to_30m,4,9.61,16.37,8.51,11.61,12,11.26,17.56,9.18,11.17,False,max_30m,16.37,False,False
+hk_midlevels,hk/123111,,Hong Kong,4.0,False,dtm5_to_30m,4,27.22,13.66,24.84,11.58,11,29.29,13.72,25.39,12.51,False,max_30m,13.66,False,False
+hk_midlevels,hk/123112,,Hong Kong,7.0,False,dtm5_to_30m,6,10.27,8.69,7.06,6.04,11,10.54,9.27,7.21,6.26,False,max_30m,8.69,False,False
+hk_midlevels,hk/123113,,Hong Kong,6.0,False,dtm5_to_30m,5,17.43,12.25,13.3,11.28,11,17.61,12.29,14.33,10.86,False,max_30m,12.25,False,False
+hk_midlevels,hk/123115,Ho Fook Building,Hong Kong,6.0,False,dtm5_to_30m,6,17.61,11.13,15.86,10.02,11,17.61,12.25,14.27,10.31,False,max_30m,11.13,False,False
+hk_midlevels,hk/123116,,Hong Kong,,False,dtm5_to_30m,4,10.83,17.42,8.83,12.9,10,11.26,17.56,8.78,12.66,False,max_30m,17.42,False,False
+hk_midlevels,hk/123118,,Hong Kong,,False,dtm5_to_30m,4,9.66,15.07,7.96,10.64,9,10.83,17.42,8.11,11.22,False,max_30m,15.07,False,False
+hk_midlevels,hk/123142,Seymour Terrace 5 Substation,Hong Kong,,False,dtm5_to_30m,6,30.28,16.8,25.32,14.32,10,30.28,17.28,24.47,13.63,False,max_30m,16.8,False,False
+hk_midlevels,hk/123144,The Elgin,Hong Kong,20.0,True,dtm5_to_30m,4,14.83,11.32,12.87,11.01,13,17.21,13.48,11.52,11.35,False,max_30m,11.32,False,False
+hk_midlevels,hk/123267,,Hong Kong,6.0,False,dtm5_to_30m,6,16.49,13.97,12.17,11.71,10,16.49,15.57,12.22,12.32,False,max_30m,13.97,False,False
+hk_midlevels,hk/123278,,Hong Kong,6.0,False,dtm5_to_30m,4,16.49,12.29,15.41,10.54,10,17.61,13.97,14.6,10.62,False,max_30m,12.29,False,False
+hk_midlevels,hk/123279,,Hong Kong,,False,dtm5_to_30m,4,13.04,15.57,10.78,13.3,9,14.08,15.63,11.21,13.0,False,max_30m,15.57,False,False
+hk_midlevels,hk/123281,,Hong Kong,5.0,False,dtm5_to_30m,5,25.45,23.88,21.01,20.71,10,25.45,27.63,20.55,20.88,False,max_30m,23.88,False,False
+hk_midlevels,hk/123282,Ohel Leah Synagogue,Hong Kong,,False,dtm5_to_30m,6,41.53,24.23,34.92,17.06,16,41.53,30.33,29.58,15.25,False,max_30m,24.23,False,False
+hk_midlevels,hk/123283,,Hong Kong,4.0,False,dtm5_to_30m,5,16.49,12.29,12.44,11.26,10,16.49,14.15,12.12,11.83,False,max_30m,12.29,False,False
+hk_midlevels,hk/123306,Century Square,Hong Kong,19.0,False,dtm5_to_30m,8,10.26,8.69,5.74,5.27,14,12.45,8.69,6.23,5.43,False,max_30m,8.69,False,False
+hk_midlevels,hk/123312,,Hong Kong,6.0,False,dtm5_to_30m,4,17.43,11.13,17.23,10.9,11,19.1,12.25,14.65,10.4,False,max_30m,11.13,False,False
+hk_midlevels,hk/123313,,Hong Kong,,False,dtm5_to_30m,4,22.18,41.21,20.78,32.83,9,26.23,41.21,22.33,29.08,False,max_30m,41.21,True,True
+hk_midlevels,hk/123434,,Hong Kong,4.0,False,dtm5_to_30m,5,23.28,27.95,16.92,20.02,12,25.22,30.64,16.1,20.27,False,max_30m,27.95,True,False
+hk_midlevels,hk/123440,,Hong Kong,,False,dtm5_to_30m,7,14.69,20.81,9.88,14.6,15,14.69,23.92,10.19,15.58,False,max_30m,20.81,False,False
+hk_midlevels,hk/123442,CORDIAL MANSION,Hong Kong,25.0,True,dtm5_to_30m,4,11.34,21.68,9.3,19.16,9,12.06,21.68,9.06,17.97,False,max_30m,21.68,False,False
+hk_midlevels,hk/123492,Wellington Plaza,Hong Kong,11.0,False,dtm5_to_30m,6,10.54,16.37,8.97,10.5,11,10.54,16.37,8.88,9.81,False,max_30m,16.37,False,False
+hk_midlevels,hk/123493,Hing Wai Building,Hong Kong,20.0,True,dtm5_to_30m,4,12.45,3.65,6.32,2.96,14,18.64,6.33,9.08,3.55,False,max_30m,3.65,False,False
+hk_midlevels,hk/123494,Yuen Yick Building,Hong Kong,14.0,False,dtm5_to_30m,5,10.54,8.52,9.5,7.01,11,10.54,9.27,9.05,6.86,False,max_30m,8.52,False,False
+hk_midlevels,hk/123495,Shalom,Hong Kong,6.0,False,dtm5_to_30m,5,17.61,12.29,15.2,10.22,11,17.61,12.29,14.66,10.39,False,max_30m,12.29,False,False
+hk_midlevels,hk/123496,,Hong Kong,6.0,False,dtm5_to_30m,6,14.08,15.57,11.51,12.87,12,25.03,15.63,12.67,12.81,False,max_30m,15.57,False,False
+hk_midlevels,hk/123517,,Hong Kong,6.0,False,dtm5_to_30m,6,16.49,12.29,12.03,11.38,11,17.43,12.29,13.08,11.25,False,max_30m,12.29,False,False
+hk_midlevels,hk/123519,,Hong Kong,6.0,False,dtm5_to_30m,4,17.43,11.13,15.58,10.91,11,17.61,12.25,13.73,10.34,False,max_30m,11.13,False,False
+hk_midlevels,hk/123520,,Hong Kong,6.0,False,dtm5_to_30m,5,25.03,16.53,18.32,14.18,10,29.13,16.55,20.09,13.43,False,max_30m,16.53,False,False
+hk_midlevels,hk/123521,,Hong Kong,6.0,False,dtm5_to_30m,4,12.93,11.53,11.56,10.87,12,16.49,12.29,12.31,11.25,False,max_30m,11.53,False,False
+hk_midlevels,hk/123554,Winner Building Block B,Hong Kong,12.0,False,dtm5_to_30m,7,11.26,17.56,8.35,11.97,14,11.26,20.73,8.14,12.57,False,max_30m,17.56,False,False
+hk_midlevels,hk/123561,Ideal House,Hong Kong,9.0,False,dtm5_to_30m,6,14.08,13.93,8.86,12.65,12,24.33,16.53,12.67,12.78,False,max_30m,13.93,False,False
+hk_midlevels,hk/123562,,Hong Kong,6.0,False,dtm5_to_30m,6,14.83,11.75,12.03,11.0,12,14.83,13.93,11.17,11.39,False,max_30m,11.75,False,False
+hk_midlevels,hk/123563,Midland Court,Hong Kong,24.0,True,dtm5_to_30m,4,20.18,16.53,11.75,14.8,13,33.27,16.55,16.17,13.91,False,max_30m,16.53,False,False
+hk_midlevels,hk/123584,Central 8,Hong Kong,25.0,True,dtm5_to_30m,4,22.17,24.21,21.55,19.99,12,30.44,24.21,21.53,16.04,False,max_30m,24.21,False,False
+hk_midlevels,hk/123625,Winning Centre,Hong Kong,23.0,True,dtm5_to_30m,6,7.0,16.84,5.68,12.68,14,10.85,21.68,7.08,14.16,False,max_30m,16.84,False,False
+hk_midlevels,hk/123627,Fook Shing Court,Hong Kong,14.0,False,dtm5_to_30m,4,7.0,17.59,5.98,13.97,12,10.66,21.68,6.87,14.14,False,max_30m,17.59,False,False
+hk_midlevels,hk/123629,,Hong Kong,,False,dtm5_to_30m,5,30.44,13.62,20.36,11.16,12,34.26,14.01,18.22,11.67,False,max_30m,13.62,False,False
+hk_midlevels,hk/123631,,Hong Kong,,False,dtm5_to_30m,4,34.26,14.01,21.58,11.98,10,34.86,14.01,21.9,11.59,False,max_30m,14.01,False,False
+hk_midlevels,hk/123632,Fringe Club,Hong Kong,,False,dtm5_to_30m,7,14.69,15.08,10.09,11.6,16,16.31,19.99,8.53,11.37,False,max_30m,15.08,False,False
+hk_midlevels,hk/123633,FAIRVIEW HEIGHT,Hong Kong,,False,dtm5_to_30m,4,36.2,19.41,30.35,15.0,10,38.32,19.45,30.67,14.11,False,max_30m,19.41,False,False
+hk_midlevels,hk/123634,,Hong Kong,,False,dtm5_to_30m,4,34.86,14.01,32.74,10.0,9,35.47,15.5,29.57,11.0,False,max_30m,14.01,False,False
+hk_midlevels,hk/123635,,Hong Kong,,False,dtm5_to_30m,4,30.44,12.31,23.64,10.54,13,34.26,20.07,19.23,12.52,False,max_30m,12.31,False,False
+hk_midlevels,hk/123636,Rich Court,Hong Kong,20.0,True,dtm5_to_30m,6,36.2,19.41,31.7,12.44,10,38.32,19.45,31.88,13.86,False,max_30m,19.41,False,False
+hk_midlevels,hk/123637,Win Hing House,Hong Kong,6.0,False,dtm5_to_30m,6,10.85,16.84,7.6,11.78,12,14.69,16.84,7.99,12.47,False,max_30m,16.84,False,False
+hk_midlevels,hk/123639,,Hong Kong,8.0,False,dtm5_to_30m,6,25.92,16.6,21.93,12.65,10,33.34,17.34,22.51,11.69,False,max_30m,16.6,False,False
+hk_midlevels,hk/123641,,Hong Kong,8.0,False,dtm5_to_30m,6,26.0,17.34,23.21,14.27,11,33.34,17.34,22.09,11.61,False,max_30m,17.34,False,False
+hk_midlevels,hk/123642,,Hong Kong,6.0,False,dtm5_to_30m,4,25.92,16.6,23.01,13.33,12,34.86,17.34,23.87,12.13,False,max_30m,16.6,False,False
+hk_midlevels,hk/123645,Glenealy 7 Substation,Hong Kong,,False,dtm5_to_30m,4,12.0,16.06,9.23,14.01,11,13.73,23.86,10.23,15.77,False,max_30m,16.06,False,False
+hk_midlevels,hk/123648,Vicarage,Hong Kong,,False,dtm5_to_30m,5,13.98,18.42,10.43,14.4,12,13.98,23.92,10.38,16.57,False,max_30m,18.42,False,False
+hk_midlevels,hk/123649,CLIFFVIEW MANSIONS,Hong Kong,26.0,True,dtm5_to_30m,8,9.68,37.31,6.33,26.29,17,15.51,39.57,7.86,26.38,False,max_30m,37.31,True,True
+hk_midlevels,hk/123762,Robinson Mansion,Hong Kong,4.0,False,dtm5_to_30m,8,21.17,16.35,11.2,8.2,14,30.96,18.13,15.32,10.0,False,max_30m,16.35,False,False
+hk_midlevels,hk/123768,Duke Wellington House,Hong Kong,12.0,False,dtm5_to_30m,6,5.7,8.34,4.43,7.36,14,10.29,13.38,5.4,7.82,False,max_30m,8.34,False,False
+hk_midlevels,hk/123771,Hong Kong Baptist Church,Hong Kong,12.0,False,dtm5_to_30m,7,16.86,14.92,8.42,13.3,15,33.27,16.53,11.61,13.26,False,max_30m,14.92,False,False
+hk_midlevels,hk/123772,,Hong Kong,6.0,False,dtm5_to_30m,4,33.27,16.55,24.86,15.75,12,35.09,16.55,22.38,13.78,False,max_30m,16.55,False,False
+hk_midlevels,hk/123840,,Hong Kong,,False,dtm5_to_30m,4,34.26,14.01,28.0,11.28,9,34.26,20.07,22.7,13.0,False,max_30m,14.01,False,False
+hk_midlevels,hk/123841,CORDIAL MANSION,Hong Kong,25.0,True,dtm5_to_30m,4,11.34,21.68,9.48,19.24,9,13.86,21.68,9.26,18.19,False,max_30m,21.68,False,False
+hk_midlevels,hk/123842,The Bishop's House,Hong Kong,,False,dtm5_to_30m,8,16.31,19.99,10.56,14.3,15,16.31,21.58,9.35,14.05,False,max_30m,19.99,False,False
+hk_midlevels,hk/123843,,Hong Kong,,False,dtm5_to_30m,4,34.26,14.01,28.22,11.99,12,34.86,20.07,22.69,12.47,False,max_30m,14.01,False,False
+hk_midlevels,hk/123844,Flourish Court,Hong Kong,42.0,True,dtm5_to_30m,7,23.28,24.39,15.98,18.62,14,25.76,27.95,16.78,19.28,False,max_30m,24.39,False,False
+hk_midlevels,hk/123845,,Hong Kong,,False,dtm5_to_30m,5,34.86,14.01,29.55,11.53,10,34.86,20.07,27.0,12.31,False,max_30m,14.01,False,False
+hk_midlevels,hk/124688,MARTIN HSE,Hong Kong,,False,dtm5_to_30m,5,15.56,27.93,9.02,20.8,9,15.85,27.93,9.05,19.31,False,max_30m,27.93,True,False
+hk_midlevels,hk/124703,,Hong Kong,5.0,False,dtm5_to_30m,5,25.72,16.6,20.83,12.57,11,25.92,19.73,20.54,12.41,False,max_30m,16.6,False,False
+hk_midlevels,hk/124704,,Hong Kong,,False,dtm5_to_30m,3,21.5,16.51,20.21,14.06,9,26.0,18.07,18.72,15.06,False,max_30m,16.51,False,False
+hk_midlevels,hk/124760,Vimark House,Hong Kong,6.0,False,dtm5_to_30m,5,11.26,17.56,9.78,15.12,11,11.26,20.73,8.93,13.67,False,max_30m,17.56,False,False
+hk_midlevels,hk/124761,,Hong Kong,6.0,False,dtm5_to_30m,4,12.93,11.53,11.56,10.87,11,16.49,12.29,12.27,11.21,False,max_30m,11.53,False,False
+hk_midlevels,hk/124762,Yip Fung Building,Hong Kong,11.0,False,dtm5_to_30m,8,6.69,7.65,4.36,5.28,18,12.45,8.69,6.07,5.38,False,max_30m,7.65,False,False
+hk_midlevels,hk/124763,,Hong Kong,6.0,False,dtm5_to_30m,4,17.43,11.13,17.23,10.9,12,20.48,12.25,15.14,10.3,False,max_30m,11.13,False,False
+hk_midlevels,hk/124764,,Hong Kong,5.0,False,dtm5_to_30m,5,27.22,13.66,24.74,11.94,10,27.23,16.8,25.05,13.02,False,max_30m,13.66,False,False
+hk_midlevels,hk/124765,,Hong Kong,6.0,False,dtm5_to_30m,4,17.43,12.25,13.95,11.27,12,20.48,12.25,14.9,10.62,False,max_30m,12.25,False,False
+hk_midlevels,hk/124766,,Hong Kong,,False,dtm5_to_30m,4,23.19,34.8,21.56,33.57,13,28.86,37.41,23.17,32.64,False,max_30m,34.8,True,True
+hk_midlevels,hk/124767,,Hong Kong,,False,dtm5_to_30m,3,22.8,37.41,21.37,34.72,10,26.23,41.21,22.57,30.47,False,max_30m,37.41,True,True
+hk_midlevels,hk/124768,,Hong Kong,6.0,False,dtm5_to_30m,4,12.93,11.53,11.56,10.87,12,16.49,12.29,12.31,11.25,False,max_30m,11.53,False,False
+hk_midlevels,hk/124909,,Hong Kong,7.0,False,dtm5_to_30m,5,12.46,23.86,11.13,16.56,12,13.81,23.99,10.9,17.05,False,max_30m,23.86,False,False
+hk_midlevels,hk/124910,BOTANICAL COURT,Hong Kong,,False,dtm5_to_30m,4,13.73,18.38,12.11,14.65,10,13.73,19.27,11.2,15.12,False,max_30m,18.38,False,False
+hk_midlevels,hk/124911,,Hong Kong,6.0,False,dtm5_to_30m,4,21.2,16.6,18.83,12.35,12,26.0,22.76,18.49,14.07,False,max_30m,16.6,False,False
+hk_midlevels,hk/124921,Manning House,Hong Kong,14.0,False,dtm5_to_30m,9,16.47,5.14,9.3,3.61,18,18.64,7.38,9.27,3.74,False,max_30m,5.14,False,False
+hk_midlevels,hk/124929,Woodland House,Hong Kong,6.0,False,dtm5_to_30m,5,25.95,15.88,20.47,14.2,13,26.14,20.58,20.34,14.09,False,max_30m,15.88,False,False
+hk_midlevels,hk/124931,,Hong Kong,6.0,False,dtm5_to_30m,6,17.61,10.64,13.84,8.29,10,17.61,11.13,13.43,8.62,False,max_30m,10.64,False,False
+hk_midlevels,hk/124956,,Hong Kong,6.0,False,dtm5_to_30m,5,25.03,15.57,14.81,12.81,10,25.03,15.63,14.61,13.64,False,max_30m,15.57,False,False
+hk_midlevels,hk/124958,,Hong Kong,6.0,False,dtm5_to_30m,4,16.49,12.29,14.6,10.69,10,17.61,12.29,15.25,10.34,False,max_30m,12.29,False,False
+hk_midlevels,hk/124965,,Hong Kong,,False,dtm5_to_30m,6,14.08,15.57,11.51,12.87,10,25.03,15.63,12.59,12.97,False,max_30m,15.57,False,False
+hk_midlevels,hk/124966,,Hong Kong,,False,dtm5_to_30m,3,37.7,30.33,32.59,23.06,10,41.53,30.33,31.74,20.36,False,max_30m,30.33,True,True
+hk_midlevels,hk/124969,,Hong Kong,4.0,False,dtm5_to_30m,6,16.88,12.25,12.34,11.07,12,20.48,12.29,13.86,10.94,False,max_30m,12.25,False,False
+hk_midlevels,hk/124970,,Hong Kong,5.0,False,dtm5_to_30m,4,27.22,13.66,24.84,11.58,12,29.29,16.8,25.73,13.02,False,max_30m,13.66,False,False
+hk_midlevels,hk/124971,,Hong Kong,6.0,False,dtm5_to_30m,4,17.43,11.13,17.23,10.9,12,20.48,12.25,15.14,10.3,False,max_30m,11.13,False,False
+hk_midlevels,hk/124972,,Hong Kong,6.0,False,dtm5_to_30m,5,12.01,11.75,10.96,10.81,12,14.83,13.93,11.62,11.63,False,max_30m,11.75,False,False
+hk_midlevels,hk/124974,Robinson Road Public Toilet,Hong Kong,1.0,False,dtm5_to_30m,4,20.8,21.87,16.79,18.86,10,24.64,21.87,15.66,17.88,False,max_30m,21.87,False,False
+hk_midlevels,hk/124975,,Hong Kong,6.0,False,dtm5_to_30m,4,33.27,16.55,24.86,15.75,12,35.09,16.55,22.38,13.78,False,max_30m,16.55,False,False
+hk_midlevels,hk/124976,GARFIELD MANSION,Hong Kong,,False,dtm5_to_30m,3,26.95,14.75,24.97,13.92,10,27.23,16.8,23.77,12.75,False,max_30m,14.75,False,False
+hk_midlevels,hk/125094,,Hong Kong,4.0,False,dtm5_to_30m,5,34.26,15.5,24.11,13.5,11,34.86,20.07,24.99,14.39,False,max_30m,15.5,False,False
+hk_midlevels,hk/125096,St. Paul's Church (Episcopal),Hong Kong,,False,dtm5_to_30m,8,14.69,18.42,10.42,12.52,15,14.69,23.92,9.96,14.44,False,max_30m,18.42,False,False
+hk_midlevels,hk/125097,,Hong Kong,4.0,False,dtm5_to_30m,4,23.28,27.95,17.59,20.8,12,25.22,27.95,16.1,19.38,False,max_30m,27.95,True,False
+hk_midlevels,hk/125099,,Hong Kong,,False,dtm5_to_30m,6,34.26,20.07,25.92,13.44,14,34.86,20.07,23.38,13.29,False,max_30m,20.07,False,False
+hk_midlevels,hk/125100,,Hong Kong,5.0,False,dtm5_to_30m,6,35.47,17.34,31.14,10.62,11,36.2,18.39,29.41,12.08,False,max_30m,17.34,False,False
+hk_midlevels,hk/125101,Caine Building,Hong Kong,28.0,True,dtm5_to_30m,7,28.62,14.44,19.17,10.46,12,28.62,18.86,18.4,11.22,False,max_30m,14.44,False,False
+hk_midlevels,hk/125145,,Hong Kong,5.0,False,dtm5_to_30m,6,17.42,10.81,12.62,8.7,11,17.61,11.13,12.87,8.45,False,max_30m,10.81,False,False
+hk_midlevels,hk/125180,,Hong Kong,6.0,False,dtm5_to_30m,4,9.61,16.37,8.51,11.61,12,11.26,17.56,9.18,11.17,False,max_30m,16.37,False,False
+hk_midlevels,hk/125181,,Hong Kong,5.0,False,dtm5_to_30m,4,25.03,15.57,19.12,14.0,13,28.56,16.53,17.23,13.2,False,max_30m,15.57,False,False
+hk_midlevels,hk/125183,,Hong Kong,6.0,False,dtm5_to_30m,5,28.56,15.57,23.53,12.66,13,29.13,16.55,22.98,13.6,False,max_30m,15.57,False,False
+hk_midlevels,hk/125184,,Hong Kong,4.0,False,dtm5_to_30m,4,16.49,12.29,14.6,10.69,10,17.61,12.29,15.25,10.34,False,max_30m,12.29,False,False
+hk_midlevels,hk/125185,,Hong Kong,5.0,False,dtm5_to_30m,6,25.03,15.63,14.0,13.28,11,25.03,15.63,14.72,13.13,False,max_30m,15.63,False,False
+hk_midlevels,hk/125186,,Hong Kong,6.0,False,dtm5_to_30m,6,25.03,15.57,16.4,13.01,11,28.56,15.63,15.88,13.11,False,max_30m,15.57,False,False
+hk_midlevels,hk/125187,,Hong Kong,5.0,False,dtm5_to_30m,4,25.03,15.57,19.12,14.0,11,28.56,16.53,17.41,12.84,False,max_30m,15.57,False,False
+hk_midlevels,hk/125188,,Hong Kong,6.0,False,dtm5_to_30m,5,17.61,11.13,15.59,9.81,13,17.61,12.25,14.5,9.73,False,max_30m,11.13,False,False
+hk_midlevels,hk/125328,,Hong Kong,6.0,False,dtm5_to_30m,5,34.86,17.34,29.17,11.03,11,35.47,17.34,28.7,11.79,False,max_30m,17.34,False,False
+hk_midlevels,hk/125330,,Hong Kong,,False,dtm5_to_30m,5,34.86,14.01,31.34,10.1,10,35.47,15.5,29.66,11.13,False,max_30m,14.01,False,False
+hk_midlevels,hk/125331,,Hong Kong,,False,dtm5_to_30m,3,14.69,12.05,11.39,11.13,10,14.69,18.42,9.74,12.08,False,max_30m,12.05,False,False
+hk_midlevels,hk/125333,CLIFFVIEW MANSIONS,Hong Kong,13.0,False,dtm5_to_30m,7,11.22,21.7,8.02,16.59,15,16.14,37.31,8.81,20.71,False,max_30m,21.7,False,False
+hk_midlevels,hk/125334,Caine Road 15 Substation,Hong Kong,25.0,True,dtm5_to_30m,3,11.34,21.68,10.49,19.9,10,15.63,21.68,10.75,17.17,False,max_30m,21.68,False,False
+hk_midlevels,hk/125335,,Hong Kong,6.0,False,dtm5_to_30m,5,34.86,17.34,30.27,10.85,10,36.2,17.34,29.83,11.45,False,max_30m,17.34,False,False
+hk_midlevels,hk/125418,Eurasia Building,Hong Kong,6.0,False,dtm5_to_30m,5,10.27,6.33,7.04,4.68,11,12.45,8.69,7.2,5.16,False,max_30m,6.33,False,False
+hk_midlevels,hk/125552,,Hong Kong,6.0,False,dtm5_to_30m,5,34.86,14.01,30.82,10.36,10,35.47,15.5,28.55,11.29,False,max_30m,14.01,False,False
+hk_midlevels,hk/125554,,Hong Kong,,False,dtm5_to_30m,5,34.86,15.5,29.53,12.54,9,34.86,20.07,27.28,12.75,False,max_30m,15.5,False,False
+hk_midlevels,hk/126316,,Hong Kong,6.0,False,dtm5_to_30m,5,25.03,15.57,17.67,13.26,13,28.56,16.53,17.23,13.2,False,max_30m,15.57,False,False
+hk_midlevels,hk/130232,Cathedral of The Immaculate Conception Catholic Diocese of Hong Kong,Hong Kong,,False,dtm5_to_30m,12,29.92,18.38,17.22,10.16,22,29.92,26.54,18.41,12.14,False,max_30m,18.38,False,False
+hk_midlevels,hk/133085,,Hong Kong,,False,dtm5_to_30m,4,24.16,21.78,18.7,16.46,11,26.37,25.65,19.59,18.44,True,max_30m,21.78,False,False
+hk_midlevels,hk/134332,Cathedral Office,Hong Kong,10.0,False,dtm5_to_30m,8,13.73,19.17,12.04,14.24,13,25.51,19.27,12.93,13.5,False,max_30m,19.17,False,False
+hk_midlevels,hk/135977,Albany No. 2 Fresh Water Pumping Station,Hong Kong,,False,dtm5_to_30m,4,5.48,22.51,2.97,16.79,12,11.76,27.89,5.22,16.87,False,max_30m,22.51,False,False
+hk_midlevels,hk/135979,Estoril Court Block 2,Hong Kong,41.0,True,dtm5_to_30m,8,9.83,27.23,8.03,21.52,17,17.81,27.23,10.12,20.6,False,max_30m,27.23,True,False
+hk_midlevels,hk/135980,Dynasty Court Tower 4,Hong Kong,41.0,True,dtm5_to_30m,7,19.34,27.73,17.53,14.14,14,19.88,29.24,17.32,15.95,False,max_30m,27.73,True,False
+hk_midlevels,hk/135981,Estoril Court Block 3,Hong Kong,39.0,True,dtm5_to_30m,7,14.77,27.23,10.27,18.37,17,26.92,27.23,13.07,18.53,False,max_30m,27.23,True,False
+hk_midlevels,hk/136219,Dynasty Court Tower 5,Hong Kong,45.0,True,dtm5_to_30m,7,19.25,24.62,17.85,14.13,14,21.8,29.24,17.55,17.49,False,max_30m,24.62,False,False
+hk_midlevels,hk/136220,Albany No.3 Pumping Station,Hong Kong,,False,dtm5_to_30m,7,12.16,25.69,5.87,18.73,12,12.16,25.69,5.62,18.53,False,max_30m,25.69,True,False
+hk_midlevels,hk/136222,LADIES' RECREATION CLUB,Hong Kong,6.0,False,dtm5_to_30m,8,23.94,29.24,20.0,18.82,15,25.84,29.24,18.97,18.04,False,max_30m,29.24,True,False
+hk_midlevels,hk/136814,Mother's Choice,Hong Kong,,False,dtm5_to_30m,7,30.73,31.18,24.62,23.06,14,31.32,31.18,22.12,21.48,True,max_30m,31.18,True,True
+hk_midlevels,hk/141215,Vantage Park Block 1,Hong Kong,30.0,True,dtm5_to_30m,7,21.5,28.18,16.67,17.08,14,26.0,30.64,15.26,19.77,False,max_30m,28.18,True,False
+hk_midlevels,hk/142690,May Tower I,Hong Kong,27.0,True,dtm5_to_30m,7,25.8,22.03,22.22,19.51,15,28.41,29.92,20.91,20.86,False,max_30m,22.03,False,False
+hk_midlevels,hk/142692,,Hong Kong,,False,dtm5_to_30m,3,28.47,36.54,27.97,31.66,9,28.47,36.96,26.95,29.63,False,max_30m,36.54,True,True
+hk_midlevels,hk/142697,Century Tower I,Hong Kong,33.0,True,dtm5_to_30m,7,27.84,30.27,26.58,26.48,15,29.55,32.02,27.03,27.86,False,max_30m,30.27,True,True
+hk_midlevels,hk/142699,,Hong Kong,,False,dtm5_to_30m,5,17.65,23.24,15.23,18.5,10,19.35,24.96,15.48,19.22,False,max_30m,23.24,False,False
+hk_midlevels,hk/142894,,Hong Kong,,False,dtm5_to_30m,4,27.84,31.49,27.18,26.82,9,28.47,36.54,26.76,28.21,False,max_30m,31.49,True,True
+hk_midlevels,hk/142943,,Hong Kong,,False,dtm5_to_30m,4,19.35,28.3,14.56,23.05,9,28.42,37.88,19.01,25.94,False,max_30m,28.3,True,False
+hk_midlevels,hk/144838,,Hong Kong,5.0,False,dtm5_to_30m,11,14.98,39.49,8.87,23.42,20,15.8,43.46,9.05,23.87,False,max_30m,39.49,True,True
+hk_midlevels,hk/145405,,Hong Kong,,False,dtm5_to_30m,4,25.03,11.18,19.38,8.78,12,25.03,21.58,15.41,12.52,False,max_30m,11.18,False,False
+hk_midlevels,hk/155843,THE MORGAN,Hong Kong,23.0,True,dtm5_to_30m,8,14.98,29.35,10.02,19.88,17,14.98,39.49,8.35,20.96,False,max_30m,29.35,True,False
+hk_midlevels,hk/157097,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,3,26.87,16.82,22.82,14.05,9,26.87,26.37,19.7,16.06,False,max_30m,16.82,False,False
+hk_midlevels,hk/158209,,Hong Kong,,False,dtm5_to_30m,3,25.03,11.18,17.73,8.97,10,25.03,21.58,14.02,14.15,False,max_30m,11.18,False,False
+hk_midlevels,hk/158447,,Hong Kong,,False,dtm5_to_30m,4,34.23,25.54,27.93,20.67,12,49.56,36.12,32.45,26.32,False,max_30m,25.54,True,False
+hk_midlevels,hk/158451,,Hong Kong,,False,dtm5_to_30m,4,32.15,30.74,30.15,29.97,12,36.52,32.96,26.81,25.97,True,max_30m,30.74,True,True
+hk_midlevels,hk/160389,ROBINSON GARDEN APARTMENTS,Hong Kong,,False,dtm5_to_30m,13,20.28,35.51,12.78,21.87,29,22.66,35.51,12.52,21.09,False,max_30m,35.51,True,True
+hk_midlevels,hk/161505,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,4,11.9,16.74,10.79,12.02,10,13.82,17.45,11.02,13.03,False,max_30m,16.74,False,False
+hk_midlevels,hk/161640,CAINE MANSION,Hong Kong,,False,dtm5_to_30m,4,29.03,13.72,27.85,11.5,12,29.29,16.55,27.18,12.54,False,max_30m,13.72,False,False
+hk_midlevels,hk/161641,,Hong Kong,5.0,False,dtm5_to_30m,10,29.29,13.72,26.47,11.76,20,29.64,16.8,26.15,12.74,False,max_30m,13.72,False,False
+hk_midlevels,hk/161727,No.1 Robinson Road,Hong Kong,,True,dtm5_to_30m,7,17.04,29.35,13.19,20.42,13,17.04,29.35,12.72,19.25,False,max_30m,29.35,True,False
+hk_midlevels,hk/161902,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,4,11.9,16.74,10.79,12.02,11,13.82,17.45,11.21,12.98,False,max_30m,16.74,False,False
+hk_midlevels,hk/161912,,Hong Kong,,False,dtm5_to_30m,4,19.88,17.25,12.9,12.46,12,31.33,17.94,15.13,12.05,False,max_30m,17.25,False,False
+hk_midlevels,hk/161913,,Hong Kong,,False,dtm5_to_30m,4,15.12,21.5,11.85,13.72,9,17.04,24.64,12.91,16.01,False,max_30m,21.5,False,False
+hk_midlevels,hk/161915,,Hong Kong,,False,dtm5_to_30m,4,28.01,24.72,21.61,21.29,10,30.73,24.72,19.03,20.13,True,max_30m,24.72,False,False
+hk_midlevels,hk/161920,VICTORIA PEAK GARDEN,Hong Kong,,False,dtm5_to_30m,4,8.05,8.66,6.64,6.38,12,26.41,20.5,11.9,10.26,True,max_30m,8.66,False,False
+hk_midlevels,hk/161923,,Hong Kong,,False,dtm5_to_30m,6,16.22,19.21,9.61,13.44,12,16.22,21.5,9.0,12.61,False,max_30m,19.21,False,False
+hk_midlevels,hk/161963,,Hong Kong,5.0,False,dtm5_to_30m,12,14.21,29.35,11.03,18.8,23,14.31,29.35,10.33,16.58,False,max_30m,29.35,True,False
+hk_midlevels,hk/162317,Castle One by V,Hong Kong,24.0,True,dtm5_to_30m,7,29.29,13.72,27.08,12.14,13,29.64,16.55,26.89,12.2,False,max_30m,13.72,False,False
+hk_midlevels,hk/162566,Altamira,Hong Kong,19.0,False,dtm5_to_30m,8,31.92,38.66,24.81,31.81,16,34.81,40.23,26.15,32.46,False,max_30m,38.66,True,True
+hk_midlevels,hk/162849,W PLACE,Hong Kong,,False,dtm5_to_30m,4,9.81,19.56,7.58,15.81,9,10.04,21.68,7.28,15.64,False,max_30m,19.56,False,False
+hk_midlevels,hk/168039,WAI YAN COURT,Hong Kong,1.0,False,dtm5_to_30m,5,22.95,17.22,17.93,13.21,13,25.0,17.22,17.3,10.49,False,max_30m,17.22,False,False
+hk_midlevels,hk/168183,Victoria Peak Station HK Telecom Radio Station,Hong Kong,,False,dtm5_to_30m,6,25.22,23.61,15.33,15.06,13,29.53,26.89,16.69,16.11,True,max_30m,23.61,False,False
+hk_midlevels,hk/169371,THE ICON,Hong Kong,4.0,False,dtm5_to_30m,8,16.96,20.79,9.56,13.93,16,26.89,20.79,9.89,13.7,False,max_30m,20.79,False,False
+hk_midlevels,hk/171534,,Hong Kong,,False,dtm5_to_30m,4,19.1,20.39,16.93,15.44,13,21.66,24.64,14.96,12.62,True,max_30m,20.39,False,False
+hk_midlevels,hk/172467,VALVERDE,Hong Kong,,False,dtm5_to_30m,4,17.15,23.81,12.38,20.08,9,17.65,23.81,13.76,19.27,False,max_30m,23.81,False,False
+hk_midlevels,hk/172942,,Hong Kong,8.0,False,dtm5_to_30m,14,18.94,35.04,14.71,20.18,21,21.81,35.04,15.96,20.3,False,max_30m,35.04,True,True
+hk_midlevels,hk/173549,Cimbria Court,Hong Kong,15.0,False,dtm5_to_30m,7,17.93,30.64,12.26,22.28,13,18.93,30.64,12.38,21.79,False,max_30m,30.64,True,True
+hk_midlevels,hk/173565,Ivory Court,Hong Kong,8.0,False,dtm5_to_30m,7,15.51,30.64,11.46,24.79,17,18.93,30.64,11.5,22.06,False,max_30m,30.64,True,True
+hk_midlevels,hk/173800,Lily Court Tower II,Hong Kong,24.0,True,dtm5_to_30m,5,25.72,15.5,20.67,12.8,11,25.92,20.07,20.8,14.07,False,max_30m,15.5,False,False
+hk_midlevels,hk/173801,The Grand Panorama Block 2,Hong Kong,39.0,True,dtm5_to_30m,7,23.26,25.36,21.26,18.31,16,28.22,25.52,21.65,16.09,False,max_30m,25.36,True,False
+hk_midlevels,hk/173802,Lily Court Tower I,Hong Kong,25.0,True,dtm5_to_30m,4,21.18,19.73,18.44,14.41,12,25.72,24.21,19.56,14.79,False,max_30m,19.73,False,False
+hk_midlevels,hk/173803,,Hong Kong,31.0,True,dtm5_to_30m,7,21.2,22.76,17.13,13.77,16,26.0,25.47,16.64,15.33,False,max_30m,22.76,False,False
+hk_midlevels,hk/173804,Panorama Block 1,Hong Kong,10.0,False,dtm5_to_30m,7,9.51,39.95,7.55,31.65,14,19.7,39.95,9.35,33.42,False,max_30m,39.95,True,True
+hk_midlevels,hk/173805,East Sun Mansion,Hong Kong,20.0,True,dtm5_to_30m,4,21.2,18.07,16.67,13.49,12,26.0,28.18,16.58,16.94,False,max_30m,18.07,False,False
+hk_midlevels,hk/174017,Yukon Court,Hong Kong,27.0,True,dtm5_to_30m,7,13.36,35.51,10.91,21.66,14,20.28,35.51,12.54,17.9,False,max_30m,35.51,True,True
+hk_midlevels,hk/174022,Botanic Terrace Block A,Hong Kong,13.0,False,dtm5_to_30m,7,16.25,28.86,11.13,21.0,15,16.91,35.79,11.11,23.61,False,max_30m,28.86,True,False
+hk_midlevels,hk/174024,Golden Court,Hong Kong,12.0,False,dtm5_to_30m,5,22.17,24.21,16.26,16.27,12,23.17,25.36,17.42,15.97,False,max_30m,24.21,False,False
+hk_midlevels,hk/174025,Panorama Block 2,Hong Kong,10.0,False,dtm5_to_30m,6,16.57,39.95,10.19,32.77,13,22.33,39.95,11.66,32.67,False,max_30m,39.95,True,True
+hk_midlevels,hk/174026,Emerald Court,Hong Kong,10.0,False,dtm5_to_30m,5,16.64,25.47,11.89,18.38,14,19.44,28.86,12.5,18.02,False,max_30m,25.47,True,False
+hk_midlevels,hk/174027,Panorama Block 3,Hong Kong,10.0,False,dtm5_to_30m,6,18.47,37.34,13.05,30.87,13,22.33,39.95,12.78,32.24,False,max_30m,37.34,True,True
+hk_midlevels,hk/174028,Olympian Mansion,Hong Kong,15.0,False,dtm5_to_30m,7,13.68,35.79,11.06,25.28,16,18.47,35.79,12.13,26.4,False,max_30m,35.79,True,True
+hk_midlevels,hk/174234,Botanic Terrace Block B,Hong Kong,12.0,False,dtm5_to_30m,8,17.64,35.79,13.28,26.6,16,19.36,35.79,12.62,25.4,False,max_30m,35.79,True,True
+hk_midlevels,hk/174236,Chater Hall,Hong Kong,,False,dtm5_to_30m,9,19.36,33.91,12.64,19.53,22,24.31,35.51,14.29,24.03,False,max_30m,33.91,True,True
+hk_midlevels,hk/174475,Conduit 18,Hong Kong,18.0,False,dtm5_to_30m,6,14.7,25.47,11.24,19.6,14,18.37,26.53,12.15,18.33,False,max_30m,25.47,True,False
+hk_midlevels,hk/175231,Soho 38,Hong Kong,30.0,True,dtm5_to_30m,6,36.2,17.34,31.36,11.11,12,36.2,19.41,29.39,12.68,False,max_30m,17.34,False,False
+hk_midlevels,hk/180392,Mount Austin Road 18 Substation,Hong Kong,,False,dtm5_to_30m,3,28.26,30.47,19.68,20.73,10,38.75,40.35,20.13,22.46,False,max_30m,30.47,True,True
+hk_midlevels,hk/181983,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,4,13.07,14.11,11.72,10.35,12,18.5,20.37,12.19,11.88,False,max_30m,14.11,False,False
+hk_midlevels,hk/182038,,Hong Kong,,False,dtm5_to_30m,4,23.04,19.31,14.73,13.92,12,26.37,24.69,17.28,16.21,True,max_30m,19.31,False,False
+hk_midlevels,hk/186645,Gladdon,Hong Kong,,False,dtm5_to_30m,8,27.84,36.96,26.21,29.9,16,28.47,40.18,26.73,31.08,True,max_30m,36.96,True,True
+hk_midlevels,hk/212205,STAUNTON BUILDING,Hong Kong,6.0,False,dtm5_to_30m,6,16.49,12.29,13.43,11.43,12,17.61,12.29,13.76,10.78,False,max_30m,12.29,False,False
+hk_midlevels,hk/212206,,Hong Kong,19.0,False,dtm5_to_30m,6,16.49,12.29,13.97,11.33,11,16.49,13.97,13.08,11.27,False,max_30m,12.29,False,False
+hk_midlevels,hk/212207,,Hong Kong,4.0,False,dtm5_to_30m,7,16.49,13.97,13.53,11.71,14,16.49,14.15,12.38,11.42,False,max_30m,13.97,False,False
+hk_midlevels,hk/212656,ASIARICH COURT,Hong Kong,3.0,False,dtm5_to_30m,4,17.61,12.25,15.6,10.57,11,17.61,12.29,15.21,10.69,False,max_30m,12.25,False,False
+hk_midlevels,hk/212998,,Hong Kong,,False,dtm5_to_30m,4,16.22,19.21,12.65,17.21,12,16.93,21.5,11.11,13.32,False,max_30m,19.21,False,False
+hk_midlevels,hk/213340,TREASURE VIEW,Hong Kong,3.0,False,dtm5_to_30m,4,16.49,12.29,14.2,11.66,12,17.61,12.29,13.76,10.78,False,max_30m,12.29,False,False
+hk_midlevels,hk/213357,Lan Kwai Fong Public Toilet,Hong Kong,1.0,False,dtm5_to_30m,5,4.95,8.15,4.09,7.05,11,10.29,13.38,4.83,8.26,False,max_30m,8.15,False,False
+hk_midlevels,hk/213358,THE CENTRIUM,Hong Kong,,False,dtm5_to_30m,10,9.81,20.73,7.55,16.06,18,13.86,21.68,8.25,14.98,False,max_30m,20.73,False,False
+hk_midlevels,hk/213464,,Hong Kong,3.0,False,dtm5_to_30m,5,25.84,26.87,21.88,18.25,13,28.05,26.87,20.79,16.63,False,max_30m,26.87,True,False
+hk_midlevels,hk/213465,HOLLYWOOD HEIGHTS,Hong Kong,2.0,False,dtm5_to_30m,10,19.1,24.64,14.66,12.86,19,21.66,29.35,14.34,13.01,False,max_30m,24.64,False,False
+hk_midlevels,hk/213511,,Hong Kong,6.0,False,dtm5_to_30m,7,21.66,14.28,16.72,11.61,16,23.48,20.39,15.06,11.34,False,max_30m,14.28,False,False
+hk_midlevels,hk/213512,LADIES' RECREATION CLUB,Hong Kong,,False,dtm5_to_30m,9,28.19,20.73,21.53,16.05,17,29.92,29.24,21.13,18.87,False,max_30m,20.73,False,False
+hk_midlevels,hk/213680,,Hong Kong,5.0,False,dtm5_to_30m,18,17.43,29.71,11.09,21.51,31,18.62,29.71,11.92,18.51,False,max_30m,29.71,True,False
+hk_midlevels,hk/213688,,Hong Kong,3.0,False,dtm5_to_30m,11,21.8,25.58,16.91,15.56,22,25.84,26.87,17.65,17.75,False,max_30m,25.58,True,False
+hk_midlevels,hk/213689,ST. LOUIS MANSION,Hong Kong,5.0,False,dtm5_to_30m,7,16.49,23.23,12.52,18.69,16,26.75,25.89,13.74,18.37,False,max_30m,23.23,False,False
+hk_midlevels,hk/213691,HOOVER COURT,Hong Kong,4.0,False,dtm5_to_30m,5,20.02,20.54,14.38,14.09,13,26.75,23.23,16.88,16.15,False,max_30m,20.54,False,False
+hk_midlevels,hk/213692,HOOVER COURT,Hong Kong,4.0,False,dtm5_to_30m,5,26.48,20.54,15.57,14.77,11,31.33,23.23,19.04,13.37,False,max_30m,20.54,False,False
+hk_midlevels,hk/213924,THE ALBANY,Hong Kong,5.0,False,dtm5_to_30m,13,26.87,16.82,16.19,10.4,22,26.87,26.37,15.85,12.55,False,max_30m,16.82,False,False
+hk_midlevels,hk/213928,,Hong Kong,3.0,False,dtm5_to_30m,9,25.84,25.58,20.04,15.23,18,28.05,29.24,19.44,16.65,False,max_30m,25.58,True,False
+hk_midlevels,hk/213972,REGAL CREST,Hong Kong,5.0,False,dtm5_to_30m,10,28.88,26.54,20.84,19.14,20,29.56,26.54,19.27,18.28,False,max_30m,26.54,True,False
+hk_midlevels,hk/214050,,Hong Kong,1.0,False,dtm5_to_30m,7,9.66,16.37,8.24,11.42,15,11.26,17.56,8.63,11.1,False,max_30m,16.37,False,False
+hk_midlevels,hk/214052,WOODLANDS COURT,Hong Kong,,False,dtm5_to_30m,6,27.22,13.66,24.24,12.51,13,29.03,15.9,23.92,13.03,False,max_30m,13.66,False,False
+hk_midlevels,hk/214053,WOODLAND COURT,Hong Kong,,False,dtm5_to_30m,6,27.22,15.88,24.12,12.88,16,29.03,17.44,23.7,13.25,False,max_30m,15.88,False,False
+hk_midlevels,hk/214072,Winner Building Block A,Hong Kong,12.0,False,dtm5_to_30m,6,11.26,17.56,6.85,12.01,13,11.26,20.73,6.83,12.31,False,max_30m,17.56,False,False
+hk_midlevels,hk/214084,Winner Building Block A,Hong Kong,12.0,False,dtm5_to_30m,6,10.44,16.27,5.29,10.02,13,11.26,20.73,5.68,11.79,False,max_30m,16.27,False,False
+hk_midlevels,hk/214514,,Hong Kong,24.0,True,dtm5_to_30m,5,10.44,16.27,5.29,9.17,10,11.26,17.56,5.62,9.97,False,max_30m,16.27,False,False
+hk_midlevels,hk/216090,,Hong Kong,4.0,False,dtm5_to_30m,5,10.44,16.27,5.29,9.17,10,11.26,17.56,5.62,9.97,False,max_30m,16.27,False,False
+hk_midlevels,hk/216278,C & W Staff Quarters,Hong Kong,1.0,False,dtm5_to_30m,5,12.61,13.74,7.17,8.9,11,18.96,16.37,10.15,10.5,True,max_30m,13.74,False,False
+hk_midlevels,hk/216873,OVOLO,Hong Kong,4.0,False,dtm5_to_30m,5,10.04,21.68,8.01,18.4,12,13.86,21.68,8.66,15.64,False,max_30m,21.68,False,False
+hk_midlevels,hk/216874,FLORAL TOWER,Hong Kong,,False,dtm5_to_30m,5,22.17,24.21,19.95,18.29,10,22.64,24.21,20.09,17.37,False,max_30m,24.21,False,False
+hk_midlevels,hk/216875,ARTS BUILDING,Hong Kong,1.0,False,dtm5_to_30m,7,25.92,16.6,21.2,11.85,14,34.86,17.34,22.73,11.88,False,max_30m,16.6,False,False
+hk_midlevels,hk/218662,GOLDEN PAVILION,Hong Kong,2.0,False,dtm5_to_30m,6,29.13,16.55,20.86,14.87,10,33.27,16.55,20.38,14.4,False,max_30m,16.55,False,False
+hk_midlevels,hk/218880,PRINCE'S COURT,Hong Kong,,False,dtm5_to_30m,5,35.09,14.92,14.47,13.26,11,35.13,16.53,19.49,13.22,False,max_30m,14.92,False,False
+hk_midlevels,hk/218881,THE MOOD@SOHO,Hong Kong,,False,dtm5_to_30m,7,21.97,13.79,17.83,10.7,13,22.45,15.97,17.37,11.2,False,max_30m,13.79,False,False
+hk_midlevels,hk/218884,DAISY COURT,Hong Kong,2.0,False,dtm5_to_30m,6,38.32,16.26,34.49,10.93,12,38.32,19.41,31.43,11.52,False,max_30m,16.26,False,False
+hk_midlevels,hk/219101,GLENEALY TOWER,Hong Kong,5.0,False,dtm5_to_30m,6,13.98,16.84,9.75,12.95,14,14.69,18.42,8.92,13.27,False,max_30m,16.84,False,False
+hk_midlevels,hk/219109,PALATIAL CREST,Hong Kong,6.0,False,dtm5_to_30m,5,38.32,19.45,32.73,15.47,11,38.32,19.45,31.48,13.51,False,max_30m,19.45,False,False
+hk_midlevels,hk/219110,SHERWOOD COURT,Hong Kong,1.0,False,dtm5_to_30m,6,34.86,15.5,26.97,11.19,13,35.47,17.34,27.46,12.23,False,max_30m,15.5,False,False
+hk_midlevels,hk/219111,SHIU KING COURT,Hong Kong,2.0,False,dtm5_to_30m,6,10.04,21.68,7.62,15.78,14,13.86,21.68,8.32,15.96,False,max_30m,21.68,False,False
+hk_midlevels,hk/219113,THE MOOD@LKF,Hong Kong,,False,dtm5_to_30m,6,14.69,12.33,7.41,10.28,12,14.69,13.81,7.91,10.37,False,max_30m,12.33,False,False
+hk_midlevels,hk/219790,LOSION VILLA,Hong Kong,2.0,False,dtm5_to_30m,6,33.34,17.34,27.21,11.94,11,34.86,17.34,25.32,12.21,False,max_30m,17.34,False,False
+hk_midlevels,hk/219792,FLOURISH COURT,Hong Kong,6.0,False,dtm5_to_30m,6,23.28,27.95,16.03,20.68,14,25.76,27.95,16.42,18.6,False,max_30m,27.95,True,False
+hk_midlevels,hk/219803,KA YEE COURT,Hong Kong,,False,dtm5_to_30m,6,35.47,12.44,30.64,9.72,12,36.2,17.34,29.97,11.55,False,max_30m,12.44,False,False
+hk_midlevels,hk/222401,THE APEX,Hong Kong,,False,dtm5_to_30m,3,28.52,31.23,18.0,24.12,10,41.4,39.39,20.66,23.0,False,max_30m,31.23,True,True
+hk_midlevels,hk/222403,HAYSTACK,Hong Kong,,False,dtm5_to_30m,4,12.59,8.88,9.47,6.23,12,16.22,19.21,11.32,10.76,False,max_30m,8.88,False,False
+hk_midlevels,hk/222448,,Hong Kong,,False,dtm5_to_30m,3,22.66,21.09,16.89,17.47,10,22.66,21.09,14.97,15.96,True,max_30m,21.09,False,False
+hk_midlevels,hk/222490,Branksome Crest,Hong Kong,36.0,True,dtm5_to_30m,8,26.19,32.02,24.53,29.05,14,31.19,33.03,25.8,29.08,False,max_30m,32.02,True,True
+hk_midlevels,hk/222533,,Hong Kong,2.0,False,dtm5_to_30m,7,35.89,31.62,31.57,26.84,14,49.56,44.62,34.49,29.64,False,max_30m,31.62,True,True
+hk_midlevels,hk/222905,,Hong Kong,,False,dtm5_to_30m,4,26.75,23.23,21.05,18.43,12,31.33,23.23,19.29,15.67,False,max_30m,23.23,False,False
+hk_midlevels,hk/222991,,Hong Kong,,False,dtm5_to_30m,4,19.1,14.24,15.64,11.68,12,21.66,20.39,14.57,11.09,True,max_30m,14.24,False,False
+hk_midlevels,hk/223333,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,5,14.28,17.46,11.29,13.27,11,14.68,19.72,10.99,13.63,True,max_30m,17.46,False,False
+hk_midlevels,hk/223367,,Hong Kong,,False,dtm5_to_30m,3,30.89,35.76,28.16,31.31,9,32.68,36.84,22.39,26.54,False,max_30m,35.76,True,True
+hk_midlevels,hk/223908,Overthorpe Block G,Hong Kong,3.0,False,dtm5_to_30m,4,32.54,29.47,23.6,21.83,12,40.72,38.85,26.45,25.15,True,max_30m,29.47,True,False
+hk_midlevels,hk/223980,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,3,13.82,17.45,12.56,16.08,8,13.82,17.45,11.79,14.89,False,max_30m,17.45,False,False
+hk_midlevels,hk/224277,Overthorpe Block C,Hong Kong,3.0,False,dtm5_to_30m,4,22.05,18.08,17.55,13.48,11,31.48,31.22,18.65,17.11,True,max_30m,18.08,False,False
+hk_midlevels,hk/224281,LADIES' RECREATION CLUB,Hong Kong,,False,dtm5_to_30m,11,25.84,29.24,19.02,19.31,19,28.05,29.24,18.44,19.53,False,max_30m,29.24,True,False
+hk_midlevels,hk/224282,,Hong Kong,,False,dtm5_to_30m,4,35.43,35.35,27.52,31.5,10,39.42,38.28,30.42,33.44,False,max_30m,35.35,True,True
+hk_midlevels,hk/224293,Overthorpe Block A,Hong Kong,3.0,False,dtm5_to_30m,4,19.0,18.15,15.33,12.15,11,22.1,25.77,17.5,16.42,False,max_30m,18.15,False,False
+hk_midlevels,hk/224347,,Hong Kong,,False,dtm5_to_30m,4,15.23,11.09,12.91,8.7,12,15.23,21.54,12.0,11.75,False,max_30m,11.09,False,False
+hk_midlevels,hk/224353,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,8,21.75,19.72,12.18,13.23,16,21.75,20.23,12.26,12.31,False,max_30m,19.72,False,False
+hk_midlevels,hk/224378,MOTHER'S CHOICE,Hong Kong,,False,dtm5_to_30m,3,30.73,30.32,28.96,27.39,10,31.32,31.18,24.97,23.07,True,max_30m,30.32,True,True
+hk_midlevels,hk/224749,HAYSTACK,Hong Kong,,False,dtm5_to_30m,4,12.59,8.88,9.47,6.23,9,16.22,19.21,10.86,9.49,False,max_30m,8.88,False,False
+hk_midlevels,hk/224807,,Hong Kong,,False,dtm5_to_30m,4,14.28,17.08,11.67,12.45,12,22.66,21.09,14.75,15.72,True,max_30m,17.08,False,False
+hk_midlevels,hk/224809,,Hong Kong,,False,dtm5_to_30m,4,14.28,17.08,11.67,12.45,12,25.22,23.61,15.64,16.1,True,max_30m,17.08,False,False
+hk_midlevels,hk/224810,KAM YUEN MANSION,Hong Kong,,False,dtm5_to_30m,4,12.53,20.15,11.25,15.34,12,14.21,20.15,11.95,13.04,False,max_30m,20.15,False,False
+hk_midlevels,hk/224820,,Hong Kong,,False,dtm5_to_30m,4,25.03,11.18,19.38,8.78,10,25.03,18.22,16.69,10.79,False,max_30m,11.18,False,False
+hk_midlevels,hk/225139,South Mansion,Hong Kong,7.0,False,dtm5_to_30m,7,25.03,20.54,15.94,12.79,14,26.75,21.58,16.29,14.39,False,max_30m,20.54,False,False
+hk_midlevels,hk/225210,CANOSSA HOSPITAL,Hong Kong,,False,dtm5_to_30m,4,13.25,12.52,9.11,10.55,10,21.66,12.82,13.27,9.83,False,max_30m,12.52,False,False
+hk_midlevels,hk/225228,,Hong Kong,,False,dtm5_to_30m,4,30.49,34.58,19.93,27.5,9,35.39,40.24,20.76,28.87,False,max_30m,34.58,True,True
+hk_midlevels,hk/225616,Overthorpe Block L,Hong Kong,2.0,False,dtm5_to_30m,5,28.71,28.88,21.49,22.54,11,30.14,28.88,21.37,21.58,False,max_30m,28.88,True,False
+hk_midlevels,hk/225702,Overthorpe Block I,Hong Kong,2.0,False,dtm5_to_30m,5,36.19,33.44,26.11,25.99,10,40.72,38.85,28.68,27.98,False,max_30m,33.44,True,True
+hk_midlevels,hk/226080,,Hong Kong,,False,dtm5_to_30m,3,21.49,30.4,16.99,29.59,10,23.52,35.79,17.76,28.44,False,max_30m,30.4,True,True
+hk_midlevels,hk/226091,,Hong Kong,,False,dtm5_to_30m,4,14.48,29.13,13.12,25.36,12,17.43,29.13,13.06,21.3,False,max_30m,29.13,True,False
+hk_midlevels,hk/226144,,Hong Kong,,False,dtm5_to_30m,4,35.43,35.35,27.52,31.5,12,39.42,38.28,28.69,33.76,False,max_30m,35.35,True,True
+hk_midlevels,hk/226159,,Hong Kong,,False,dtm5_to_30m,7,27.68,27.53,20.3,19.29,15,39.16,36.9,21.35,21.14,True,max_30m,27.53,True,False
+hk_midlevels,hk/226564,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,6,14.28,17.46,11.35,12.97,13,14.68,19.72,10.71,13.36,False,max_30m,17.46,False,False
+hk_midlevels,hk/227009,,Hong Kong,,False,dtm5_to_30m,3,14.77,19.59,11.94,16.27,9,18.77,20.73,12.77,16.21,False,max_30m,19.59,False,False
+hk_midlevels,hk/227074,,Hong Kong,,False,dtm5_to_30m,3,36.19,33.44,30.75,28.98,10,40.72,38.85,28.68,27.98,True,max_30m,33.44,True,True
+hk_midlevels,hk/227095,,Hong Kong,,False,dtm5_to_30m,4,4.35,13.24,2.45,10.28,12,14.23,27.89,5.18,16.42,False,max_30m,13.24,False,False
+hk_midlevels,hk/227096,Overthorpe Block J,Hong Kong,2.0,False,dtm5_to_30m,6,32.54,29.47,23.09,23.39,13,36.19,33.44,23.9,22.76,True,max_30m,29.47,True,False
+hk_midlevels,hk/227100,,Hong Kong,,False,dtm5_to_30m,4,17.09,14.61,14.25,11.59,9,20.57,18.0,16.81,14.35,False,max_30m,14.61,False,False
+hk_midlevels,hk/227448,THE APEX,Hong Kong,5.0,False,dtm5_to_30m,6,28.52,31.23,18.38,22.42,15,41.4,40.35,20.64,21.98,False,max_30m,31.23,True,True
+hk_midlevels,hk/227453,CENTURY TOWER I,Hong Kong,,False,dtm5_to_30m,4,27.84,26.95,26.82,24.74,10,27.84,32.0,26.62,27.37,False,max_30m,26.95,True,False
+hk_midlevels,hk/227465,,Hong Kong,,False,dtm5_to_30m,3,37.51,35.24,21.95,20.64,10,41.73,42.15,26.94,26.62,False,max_30m,35.24,True,True
+hk_midlevels,hk/227487,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,6,14.68,19.72,10.68,13.11,14,21.75,20.23,12.38,12.38,False,max_30m,19.72,False,False
+hk_midlevels,hk/227513,,Hong Kong,,False,dtm5_to_30m,4,11.13,10.53,7.22,6.69,11,26.37,20.36,11.7,10.92,True,max_30m,10.53,False,False
+hk_midlevels,hk/227519,,Hong Kong,,False,dtm5_to_30m,5,19.26,17.15,15.25,12.7,10,20.57,18.0,15.98,13.56,False,max_30m,17.15,False,False
+hk_midlevels,hk/227528,,Hong Kong,,False,dtm5_to_30m,4,25.53,22.67,17.12,19.21,9,30.61,26.94,17.84,17.07,False,max_30m,22.67,False,False
+hk_midlevels,hk/227916,Overthorpe Block H,Hong Kong,3.0,False,dtm5_to_30m,4,32.54,29.47,23.6,21.83,11,42.93,42.21,29.86,29.45,True,max_30m,29.47,True,False
+hk_midlevels,hk/227917,,Hong Kong,,False,dtm5_to_30m,5,36.19,33.44,26.11,25.99,10,38.67,37.85,26.98,26.66,False,max_30m,33.44,True,True
+hk_midlevels,hk/227921,,Hong Kong,,False,dtm5_to_30m,4,38.67,37.85,32.73,31.2,10,42.93,42.21,30.76,29.62,False,max_30m,37.85,True,True
+hk_midlevels,hk/228289,BOTANICAL COURT,Hong Kong,2.0,False,dtm5_to_30m,4,13.73,19.27,11.44,15.43,10,13.73,19.27,10.43,15.58,False,max_30m,19.27,False,False
+hk_midlevels,hk/228325,,Hong Kong,,False,dtm5_to_30m,4,52.75,31.95,41.62,26.78,11,52.75,36.13,38.83,31.44,False,max_30m,31.95,True,True
+hk_midlevels,hk/228342,PEAK GARDENS,Hong Kong,,False,dtm5_to_30m,7,18.64,18.06,15.31,14.8,14,28.94,28.7,17.31,16.88,False,max_30m,18.06,False,False
+hk_midlevels,hk/228494,BEL MOUNT GARDEN,Hong Kong,5.0,False,dtm5_to_30m,4,12.06,19.27,10.53,17.69,12,13.73,21.68,10.39,15.9,False,max_30m,19.27,False,False
+hk_midlevels,hk/228826,CHATER HALL,Hong Kong,,False,dtm5_to_30m,4,11.24,33.91,9.92,22.46,11,14.93,33.91,11.69,22.65,False,max_30m,33.91,True,True
+hk_midlevels,hk/229136,THE APEX,Hong Kong,,False,dtm5_to_30m,4,28.52,31.23,20.56,25.71,11,41.4,40.35,22.18,24.55,False,max_30m,31.23,True,True
+hk_midlevels,hk/229137,,Hong Kong,,False,dtm5_to_30m,4,19.28,23.24,18.11,17.66,9,19.28,23.24,16.75,15.72,False,max_30m,23.24,False,False
+hk_midlevels,hk/229171,VICTORIA PEAK GARDEN,Hong Kong,,False,dtm5_to_30m,4,16.6,15.63,15.61,15.16,10,19.75,19.62,16.25,15.67,True,max_30m,15.63,False,False
+hk_midlevels,hk/229172,,Hong Kong,4.0,False,dtm5_to_30m,7,27.68,27.53,21.35,20.57,14,39.16,36.9,22.38,21.66,True,max_30m,27.53,True,False
+hk_midlevels,hk/229173,LADIES' RECREATION CLUB,Hong Kong,,False,dtm5_to_30m,3,23.94,29.24,20.68,19.11,10,23.94,29.24,18.15,19.82,False,max_30m,29.24,True,False
+hk_midlevels,hk/229174,,Hong Kong,,False,dtm5_to_30m,4,18.94,20.57,17.71,16.56,10,27.64,25.12,18.28,17.92,True,max_30m,20.57,False,False
+hk_midlevels,hk/229176,,Hong Kong,,False,dtm5_to_30m,4,9.11,25.69,6.21,17.07,10,15.45,25.69,7.28,17.88,False,max_30m,25.69,True,False
+hk_midlevels,hk/229531,KAM YUEN MANSION,Hong Kong,,False,dtm5_to_30m,8,13.7,21.54,11.1,14.48,17,15.23,21.54,11.25,13.39,False,max_30m,21.54,False,False
+hk_midlevels,hk/229563,,Hong Kong,,False,dtm5_to_30m,6,38.67,37.85,28.2,27.97,10,40.72,38.85,28.68,27.98,True,max_30m,37.85,True,True
+hk_midlevels,hk/229604,Single Inspectors' Quarters,Hong Kong,,False,dtm5_to_30m,4,9.66,15.07,7.84,11.05,11,10.83,17.42,8.19,11.78,False,max_30m,15.07,False,False
+hk_midlevels,hk/229751,SILVERCREST,Hong Kong,6.0,False,dtm5_to_30m,4,13.91,19.59,11.04,16.08,11,18.77,23.23,12.99,16.93,False,max_30m,19.59,False,False
+hk_midlevels,hk/229753,WOODLAND GARDEN,Hong Kong,3.0,False,dtm5_to_30m,7,20.02,27.23,10.68,19.36,15,25.03,27.23,11.77,17.08,False,max_30m,27.23,True,False
+hk_midlevels,hk/230181,,Hong Kong,8.0,False,dtm5_to_30m,22,25.17,37.87,18.48,19.44,31,27.84,37.87,18.47,20.93,False,max_30m,37.87,True,True
+hk_midlevels,hk/230182,,Hong Kong,5.0,False,dtm5_to_30m,28,26.92,27.23,8.97,17.98,44,30.73,30.32,10.74,18.2,False,max_30m,27.23,True,False
+hk_midlevels,hk/230750,Tycoon Court Block A,Hong Kong,32.0,True,dtm5_to_30m,6,11.43,31.61,9.87,20.24,14,16.64,35.51,10.78,19.51,False,max_30m,31.61,True,True
+hk_midlevels,hk/230751,Tycoon Court Block B,Hong Kong,32.0,True,dtm5_to_30m,6,16.64,31.61,10.38,23.4,11,16.64,31.61,10.77,19.36,False,max_30m,31.61,True,True
+hk_midlevels,hk/231290,The Icon,Hong Kong,17.0,False,dtm5_to_30m,6,16.96,20.79,8.71,15.47,14,21.44,20.79,8.71,13.87,False,max_30m,20.79,False,False
+hk_midlevels,hk/231408,B Hall,Hong Kong,,False,dtm5_to_30m,7,19.1,11.19,11.83,9.11,11,21.95,11.19,12.83,9.36,False,max_30m,11.19,False,False
+hk_midlevels,hk/231744,18 ON LAN ST,Hong Kong,3.0,False,dtm5_to_30m,6,17.04,15.55,10.71,10.93,13,17.04,19.99,11.31,9.65,False,max_30m,15.55,False,False
+hk_midlevels,hk/231749,ASIA PACIFIC CENTRE,Hong Kong,2.0,False,dtm5_to_30m,7,14.0,10.1,10.05,5.37,14,14.0,15.55,8.86,6.47,False,max_30m,10.1,False,False
+hk_midlevels,hk/231799,GOLDEN COURT,Hong Kong,2.0,False,dtm5_to_30m,7,23.17,25.36,17.95,18.06,13,23.17,25.36,16.78,15.5,False,max_30m,25.36,True,False
+hk_midlevels,hk/231927,PO GARDEN,Hong Kong,,False,dtm5_to_30m,4,26.8,24.51,22.99,22.61,8,28.31,25.53,22.1,23.24,False,max_30m,24.51,False,False
+hk_midlevels,hk/231944,KAILEY TOWER,Hong Kong,3.0,False,dtm5_to_30m,6,10.54,7.79,9.76,5.56,13,13.66,9.27,8.59,6.14,False,max_30m,7.79,False,False
+hk_midlevels,hk/232056,,Hong Kong,,False,dtm5_to_30m,5,20.85,12.73,18.24,10.61,13,24.55,13.42,18.25,10.55,False,max_30m,12.73,False,False
+hk_midlevels,hk/232057,,Hong Kong,,False,dtm5_to_30m,6,24.55,12.73,19.29,10.24,11,24.55,13.42,17.99,10.24,False,max_30m,12.73,False,False
+hk_midlevels,hk/232070,SEYMOUR PLACE,Hong Kong,5.0,False,dtm5_to_30m,7,30.28,19.45,28.3,15.06,17,38.32,19.45,27.79,14.27,False,max_30m,19.45,False,False
+hk_midlevels,hk/232071,HADDON COURT,Hong Kong,,False,dtm5_to_30m,8,28.12,36.4,22.61,29.1,17,28.12,36.4,20.56,28.6,False,max_30m,36.4,True,True
+hk_midlevels,hk/232168,JING TAI GARDEN MANSION,Hong Kong,,False,dtm5_to_30m,8,19.44,26.53,13.48,12.72,16,19.44,31.61,13.41,15.41,False,max_30m,26.53,True,False
+hk_midlevels,hk/232180,ROC YE COURT,Hong Kong,3.0,False,dtm5_to_30m,7,23.87,25.52,19.44,18.51,14,23.87,25.52,18.46,17.56,False,max_30m,25.52,True,False
+hk_midlevels,hk/232240,,Hong Kong,6.0,False,dtm5_to_30m,8,30.88,20.72,20.36,11.8,19,41.53,30.33,21.17,16.75,False,max_30m,20.72,False,False
+hk_midlevels,hk/232241,GOLDWIN HEIGHTS,Hong Kong,4.0,False,dtm5_to_30m,13,28.11,17.44,22.64,13.14,24,30.28,22.12,22.57,13.65,False,max_30m,17.44,False,False
+hk_midlevels,hk/232245,VILLA SERENE,Hong Kong,4.0,False,dtm5_to_30m,5,17.61,12.25,16.41,10.63,11,20.48,12.25,15.33,10.34,False,max_30m,12.25,False,False
+hk_midlevels,hk/232260,,Hong Kong,5.0,False,dtm5_to_30m,14,30.28,21.38,16.09,14.14,25,30.28,24.39,17.13,15.17,False,max_30m,21.38,False,False
+hk_midlevels,hk/232263,WINSOME PARK,Hong Kong,5.0,False,dtm5_to_30m,7,5.16,20.35,3.33,12.76,14,14.14,20.79,6.58,13.87,False,max_30m,20.35,False,False
+hk_midlevels,hk/232264,LKF TOWER,Hong Kong,6.0,False,dtm5_to_30m,7,7.0,17.59,4.96,12.06,14,14.69,20.47,5.98,11.82,False,max_30m,17.59,False,False
+hk_midlevels,hk/232265,SCENIC RISE,Hong Kong,2.0,False,dtm5_to_30m,8,25.44,13.62,11.36,12.28,15,30.44,13.82,13.54,12.13,False,max_30m,13.62,False,False
+hk_midlevels,hk/232266,,Hong Kong,5.0,False,dtm5_to_30m,8,34.73,15.02,28.62,12.57,14,35.09,17.61,28.57,13.5,False,max_30m,15.02,False,False
+hk_midlevels,hk/232267,ROBINSON MANSION,Hong Kong,,False,dtm5_to_30m,6,22.95,17.22,14.2,10.0,13,30.96,17.34,17.34,9.58,False,max_30m,17.22,False,False
+hk_midlevels,hk/232268,ON HING BUILDING,Hong Kong,3.0,False,dtm5_to_30m,7,17.04,19.99,11.16,12.98,16,17.04,19.99,10.87,11.61,False,max_30m,19.99,False,False
+hk_midlevels,hk/232386,,Hong Kong,,False,dtm5_to_30m,4,22.4,26.81,15.52,16.37,13,32.99,39.65,15.79,18.57,False,max_30m,26.81,True,False
+hk_midlevels,hk/232396,BRANKSOME CREST,Hong Kong,11.0,False,dtm5_to_30m,10,26.45,33.03,24.57,28.9,17,31.19,33.03,25.75,28.38,False,max_30m,33.03,True,True
+hk_midlevels,hk/232468,EXCELSIOR COURT,Hong Kong,6.0,False,dtm5_to_30m,10,30.96,20.31,20.13,10.47,18,37.7,24.23,18.15,12.7,False,max_30m,20.31,False,False
+hk_midlevels,hk/232478,KING'S COURT,Hong Kong,1.0,False,dtm5_to_30m,7,26.95,15.36,18.99,11.86,15,30.28,17.22,19.58,11.06,False,max_30m,15.36,False,False
+hk_midlevels,hk/232479,ROBINSON CREST,Hong Kong,5.0,False,dtm5_to_30m,8,22.95,17.22,10.79,9.02,14,22.95,18.81,10.97,10.51,False,max_30m,17.22,False,False
+hk_midlevels,hk/232480,PAREKH HOUSE,Hong Kong,,False,dtm5_to_30m,5,11.26,17.56,9.93,15.36,10,11.26,20.73,9.08,13.81,False,max_30m,17.56,False,False
+hk_midlevels,hk/232481,CAMBRIDGE VILLA,Hong Kong,,False,dtm5_to_30m,4,22.18,10.62,21.89,9.47,12,22.45,12.43,19.59,10.21,False,max_30m,10.62,False,False
+hk_midlevels,hk/232521,,Hong Kong,11.0,False,dtm5_to_30m,7,16.8,23.81,12.4,19.45,14,25.16,29.02,15.09,19.63,False,max_30m,23.81,False,False
+hk_midlevels,hk/232655,,Hong Kong,1.0,False,dtm5_to_30m,10,26.23,41.21,21.76,26.07,21,29.78,42.55,21.69,27.29,False,max_30m,41.21,True,True
+hk_midlevels,hk/232656,BELLA VISTA,Hong Kong,2.0,False,dtm5_to_30m,6,29.64,16.55,28.31,12.5,15,34.73,16.55,27.25,13.07,False,max_30m,16.55,False,False
+hk_midlevels,hk/232665,WINWAY BUILDING,Hong Kong,4.0,False,dtm5_to_30m,7,10.54,9.27,8.49,8.0,15,11.26,17.56,8.25,9.16,False,max_30m,9.27,False,False
+hk_midlevels,hk/232667,TIM PO COURT,Hong Kong,,False,dtm5_to_30m,4,22.18,12.43,19.27,10.72,13,22.45,13.28,18.77,10.88,False,max_30m,12.43,False,False
+hk_midlevels,hk/232675,CAMEO COURT,Hong Kong,1.0,False,dtm5_to_30m,7,14.39,13.93,9.36,11.99,16,20.18,16.53,10.97,12.52,False,max_30m,13.93,False,False
+hk_midlevels,hk/232765,GRENVILLE HOUSE,Hong Kong,,False,dtm5_to_30m,7,31.32,30.32,29.82,24.02,17,31.32,32.8,27.33,23.8,True,max_30m,30.32,True,True
+hk_midlevels,hk/232823,,Hong Kong,7.0,False,dtm5_to_30m,11,25.45,32.01,21.15,23.51,21,27.43,32.01,20.96,23.49,False,max_30m,32.01,True,True
+hk_midlevels,hk/232827,,Hong Kong,,False,dtm5_to_30m,5,25.45,23.88,21.01,20.71,10,25.45,27.63,21.23,21.43,False,max_30m,23.88,False,False
+hk_midlevels,hk/232828,HONOR VILLA,Hong Kong,4.0,False,dtm5_to_30m,4,14.08,15.57,12.25,12.84,12,25.03,15.63,13.09,12.96,False,max_30m,15.57,False,False
+hk_midlevels,hk/232833,,Hong Kong,,False,dtm5_to_30m,6,9.66,16.37,8.7,12.16,12,11.26,17.56,9.23,11.98,False,max_30m,16.37,False,False
+hk_midlevels,hk/232835,MEDALLION HEIGHTS,Hong Kong,,False,dtm5_to_30m,9,24.12,25.87,17.41,23.04,19,24.44,33.81,17.22,23.63,False,max_30m,25.87,True,False
+hk_midlevels,hk/232943,MAY TOWER I,Hong Kong,,False,dtm5_to_30m,5,28.41,25.08,24.36,21.15,14,31.31,31.51,22.08,21.91,False,max_30m,25.08,True,False
+hk_midlevels,hk/233034,,Hong Kong,,False,dtm5_to_30m,6,25.45,24.41,21.7,21.33,14,27.43,30.58,22.02,22.6,False,max_30m,24.41,False,False
+hk_midlevels,hk/233035,MILLION CITY,Hong Kong,2.0,False,dtm5_to_30m,7,16.49,12.29,12.45,11.22,14,16.49,14.15,12.04,11.71,False,max_30m,12.29,False,False
+hk_midlevels,hk/233077,PO GARDEN,Hong Kong,,False,dtm5_to_30m,8,30.46,27.82,27.12,25.13,16,30.46,27.82,26.07,24.4,True,max_30m,27.82,True,False
+hk_midlevels,hk/233170,OLYMPIAN MANSION,Hong Kong,,False,dtm5_to_30m,8,13.28,27.39,10.68,21.93,16,16.91,35.79,11.63,24.34,False,max_30m,27.39,True,False
+hk_midlevels,hk/233171,PEARL GARDENS,Hong Kong,3.0,False,dtm5_to_30m,13,27.61,37.81,17.32,33.36,19,27.61,40.06,17.91,32.51,False,max_30m,37.81,True,True
+hk_midlevels,hk/233188,,Hong Kong,,False,dtm5_to_30m,8,16.25,28.86,10.9,21.8,15,16.91,35.79,11.11,23.61,False,max_30m,28.86,True,False
+hk_midlevels,hk/233189,,Hong Kong,4.0,False,dtm5_to_30m,8,17.64,35.79,13.28,26.6,17,21.2,35.79,13.12,25.55,False,max_30m,35.79,True,True
+hk_midlevels,hk/233333,THE MAYFAIR,Hong Kong,6.0,False,dtm5_to_30m,11,28.47,42.55,27.55,36.83,21,29.06,42.55,27.36,35.11,False,max_30m,42.55,True,True
+hk_midlevels,hk/233376,YUKON COURT,Hong Kong,3.0,False,dtm5_to_30m,8,13.36,35.51,11.19,22.47,17,20.28,35.51,12.3,18.72,False,max_30m,35.51,True,True
+hk_midlevels,hk/233401,GARFIELD MANSION,Hong Kong,2.0,False,dtm5_to_30m,9,27.22,15.88,24.44,12.89,17,27.23,17.44,23.07,13.33,False,max_30m,15.88,False,False
+hk_midlevels,hk/233402,HONOR VILLA,Hong Kong,4.0,False,dtm5_to_30m,7,24.33,16.53,14.5,13.69,14,29.13,16.55,15.56,13.28,False,max_30m,16.53,False,False
+hk_midlevels,hk/233437,BREWIN COURT,Hong Kong,,False,dtm5_to_30m,8,30.46,25.53,25.59,23.91,17,31.16,26.41,24.25,23.08,True,max_30m,25.53,True,False
+hk_midlevels,hk/233454,,Hong Kong,12.0,False,dtm5_to_30m,13,20.06,23.24,16.46,17.93,24,23.12,32.09,15.06,19.8,False,max_30m,23.24,False,False
+hk_midlevels,hk/233575,CAINE MANSION,Hong Kong,4.0,False,dtm5_to_30m,9,33.27,16.55,27.51,13.38,18,33.27,16.55,24.87,12.92,False,max_30m,16.55,False,False
+hk_midlevels,hk/233580,SOMPTUEUX CENTRAL,Hong Kong,4.0,False,dtm5_to_30m,6,10.54,16.37,9.14,10.27,13,11.26,17.56,8.9,9.44,False,max_30m,16.37,False,False
+hk_midlevels,hk/233826,VALVERDE,Hong Kong,6.0,False,dtm5_to_30m,10,25.16,26.8,16.04,21.41,19,30.89,35.76,17.1,21.8,False,max_30m,26.8,True,False
+hk_midlevels,hk/233828,PO GARDEN,Hong Kong,5.0,False,dtm5_to_30m,10,28.97,27.82,24.72,23.32,21,30.46,27.82,23.93,23.52,False,max_30m,27.82,True,False
+hk_midlevels,hk/233871,PO GARDEN,Hong Kong,,False,dtm5_to_30m,4,28.31,25.53,25.22,24.15,10,28.31,25.53,22.26,23.08,False,max_30m,25.53,True,False
+hk_midlevels,hk/233879,HONG KONG Y.W.C.A HEADQUARTERS,Hong Kong,7.0,False,dtm5_to_30m,4,25.03,13.28,18.19,8.74,12,25.03,20.23,16.9,13.12,False,max_30m,13.28,False,False
+hk_midlevels,hk/234038,VALIANT PARK,Hong Kong,6.0,False,dtm5_to_30m,11,16.97,19.56,8.15,11.13,22,23.44,23.1,10.32,12.07,False,max_30m,19.56,False,False
+hk_midlevels,hk/234041,PO YUE YUK BUILDING,Hong Kong,5.0,False,dtm5_to_30m,5,30.28,13.0,17.38,9.54,14,30.28,20.79,15.26,12.77,False,max_30m,13.0,False,False
+hk_midlevels,hk/234072,,Hong Kong,,False,dtm5_to_30m,6,24.55,12.35,19.48,9.54,13,30.44,15.97,19.26,10.84,False,max_30m,12.35,False,False
+hk_midlevels,hk/234149,WILSHIRE PARK,Hong Kong,3.0,False,dtm5_to_30m,7,20.02,27.23,12.0,19.65,14,25.03,27.23,12.15,18.13,False,max_30m,27.23,True,False
+hk_midlevels,hk/234262,,Hong Kong,7.0,False,dtm5_to_30m,11,20.8,21.87,13.76,15.42,18,24.64,22.53,13.65,16.2,False,max_30m,21.87,False,False
+hk_midlevels,hk/234263,PALATIAL CREST,Hong Kong,6.0,False,dtm5_to_30m,7,38.32,19.45,33.75,14.79,15,38.32,19.45,31.8,14.11,False,max_30m,19.45,False,False
+hk_midlevels,hk/234264,CONWAY MANSION,Hong Kong,,False,dtm5_to_30m,5,11.56,32.71,7.64,19.09,13,14.98,39.09,7.47,23.8,False,max_30m,32.71,True,True
+hk_midlevels,hk/234265,CONWAY MANSION,Hong Kong,,False,dtm5_to_30m,6,14.98,32.71,9.66,21.05,11,14.98,39.49,7.25,24.12,False,max_30m,32.71,True,True
+hk_midlevels,hk/234267,WISE MANSION,Hong Kong,,False,dtm5_to_30m,10,36.2,18.39,25.75,13.2,18,36.2,19.41,25.31,13.41,False,max_30m,18.39,False,False
+hk_midlevels,hk/234268,SOHO 38,Hong Kong,3.0,False,dtm5_to_30m,8,36.2,17.34,31.44,10.93,14,36.2,19.41,30.15,12.65,False,max_30m,17.34,False,False
+hk_midlevels,hk/234269,LKF 29,Hong Kong,3.0,False,dtm5_to_30m,6,14.69,13.81,7.03,10.33,13,14.69,13.81,6.46,9.59,False,max_30m,13.81,False,False
+hk_midlevels,hk/234271,ARBUTHNOT HSE,Hong Kong,5.0,False,dtm5_to_30m,6,10.04,21.68,7.31,16.78,11,11.34,21.68,8.28,15.86,False,max_30m,21.68,False,False
+hk_midlevels,hk/234273,,Hong Kong,,False,dtm5_to_30m,4,8.49,9.46,5.79,6.53,12,17.72,15.71,9.23,8.58,True,max_30m,9.46,False,False
+hk_midlevels,hk/234300,,Hong Kong,,False,dtm5_to_30m,6,22.17,24.21,21.15,13.59,10,23.26,25.36,21.34,15.73,False,max_30m,24.21,False,False
+hk_midlevels,hk/234583,,Hong Kong,4.0,False,dtm5_to_30m,7,26.75,23.23,17.37,16.94,16,31.33,23.23,18.28,15.86,False,max_30m,23.23,False,False
+hk_midlevels,hk/234692,,Hong Kong,7.0,False,dtm5_to_30m,19,41.53,18.38,24.94,12.74,32,41.53,24.23,23.38,12.98,False,max_30m,18.38,False,False
+hk_midlevels,hk/234703,,Hong Kong,5.0,False,dtm5_to_30m,12,16.64,31.61,10.49,18.97,23,19.44,35.51,12.12,17.76,False,max_30m,31.61,True,True
+hk_midlevels,hk/234704,BISHOP LEI INTERNATIONAL HOUSE,Hong Kong,,False,dtm5_to_30m,9,29.92,26.54,26.26,19.23,17,29.92,30.72,23.46,17.2,False,max_30m,26.54,True,False
+hk_midlevels,hk/234733,CODA PLAZA,Hong Kong,4.0,False,dtm5_to_30m,6,26.48,16.37,15.19,11.56,12,26.48,18.15,16.55,12.72,False,max_30m,16.37,False,False
+hk_midlevels,hk/234891,FLORAL TOWER,Hong Kong,1.0,False,dtm5_to_30m,7,34.26,20.07,23.23,15.33,16,34.86,24.21,23.28,14.43,False,max_30m,20.07,False,False
+hk_midlevels,hk/234892,,Hong Kong,2.0,False,dtm5_to_30m,5,30.28,16.8,25.08,13.89,13,30.28,17.28,22.62,12.4,False,max_30m,16.8,False,False
+hk_midlevels,hk/234990,,Hong Kong,,False,dtm5_to_30m,5,28.71,28.88,22.55,23.38,13,30.14,28.88,21.04,21.18,False,max_30m,28.88,True,False
+hk_midlevels,hk/235100,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,5,15.85,25.03,13.82,17.58,10,17.45,25.03,14.0,18.01,True,max_30m,25.03,True,False
+hk_midlevels,hk/235101,,Hong Kong,,False,dtm5_to_30m,4,11.18,31.61,9.45,22.3,12,13.36,35.51,10.53,19.98,False,max_30m,31.61,True,True
+hk_midlevels,hk/235103,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,4,16.62,22.57,14.65,19.74,11,24.0,24.64,15.46,18.18,False,max_30m,22.57,False,False
+hk_midlevels,hk/235257,C & W Staff Quarters,Hong Kong,2.0,False,dtm5_to_30m,7,18.96,13.06,8.05,8.04,15,33.72,28.98,13.15,12.15,False,max_30m,13.06,False,False
+hk_midlevels,hk/235258,VICTORIA PEAK GARDEN,Hong Kong,,False,dtm5_to_30m,4,19.83,15.28,12.36,10.65,10,23.25,19.92,12.06,9.92,True,max_30m,15.28,False,False
+hk_midlevels,hk/235322,ST. JOHN TOWER,Hong Kong,3.0,False,dtm5_to_30m,9,24.36,20.23,14.32,14.89,20,25.03,21.5,12.62,14.77,False,max_30m,20.23,False,False
+hk_midlevels,hk/235323,HONG KONG Y.W.C.A HEADQUARTERS,Hong Kong,7.0,False,dtm5_to_30m,7,25.03,15.81,19.24,9.96,15,25.03,20.23,15.68,12.51,False,max_30m,15.81,False,False
+hk_midlevels,hk/235341,Police Headquarters Block,Hong Kong,,False,dtm5_to_30m,11,17.42,11.12,9.61,9.3,19,17.42,17.42,10.09,9.91,False,max_30m,11.12,False,False
+hk_midlevels,hk/235655,Peak No. 2 Fresh Water Pumping Station,Hong Kong,,False,dtm5_to_30m,4,13.08,14.74,11.12,10.16,11,20.57,18.0,12.87,11.77,True,max_30m,14.74,False,False
+hk_midlevels,hk/235725,PARK RISE,Hong Kong,,False,dtm5_to_30m,5,26.75,23.23,18.53,20.24,14,31.33,23.23,18.37,16.39,False,max_30m,23.23,False,False
+hk_midlevels,hk/235731,SILVERCREST,Hong Kong,6.0,False,dtm5_to_30m,5,16.49,23.23,12.69,17.06,13,19.47,23.23,13.86,18.02,False,max_30m,23.23,False,False
+hk_midlevels,hk/235850,FAIRVIEW HEIGHT,Hong Kong,2.0,False,dtm5_to_30m,9,36.2,19.45,26.67,15.65,19,38.32,24.39,25.49,15.27,False,max_30m,19.45,False,False
+hk_midlevels,hk/235851,SHIU KING COURT,Hong Kong,2.0,False,dtm5_to_30m,4,10.04,21.68,8.28,18.61,13,13.86,21.68,8.7,16.26,False,max_30m,21.68,False,False
+hk_midlevels,hk/236057,WYNDHAM PLACE,Hong Kong,6.0,False,dtm5_to_30m,6,10.66,16.84,6.89,12.41,16,14.69,21.68,7.76,13.52,False,max_30m,16.84,False,False
+hk_midlevels,hk/236059,DRAGON COURT,Hong Kong,2.0,False,dtm5_to_30m,7,23.95,12.73,20.36,11.56,12,23.95,13.79,19.79,11.23,False,max_30m,12.73,False,False
+hk_midlevels,hk/236060,RYAN MANSION,Hong Kong,,False,dtm5_to_30m,6,38.32,19.41,33.88,12.09,13,38.32,19.45,31.39,13.22,False,max_30m,19.41,False,False
+hk_midlevels,hk/236061,PEACH BLOSSOM,Hong Kong,2.0,False,dtm5_to_30m,7,34.86,15.5,28.01,11.59,13,34.86,20.07,26.23,12.78,False,max_30m,15.5,False,False
+hk_midlevels,hk/236063,UNIVERSAL TRADE CENTRE,Hong Kong,6.0,False,dtm5_to_30m,8,15.63,21.68,11.79,16.59,16,17.97,21.68,10.72,15.8,False,max_30m,21.68,False,False
+hk_midlevels,hk/236064,CONWAY MANSION,Hong Kong,,False,dtm5_to_30m,9,14.14,21.7,6.77,17.58,17,14.98,32.71,7.91,18.44,False,max_30m,21.7,False,False
+hk_midlevels,hk/236107,,Hong Kong,,False,dtm5_to_30m,5,17.66,29.71,15.01,20.7,10,20.2,29.71,14.24,19.13,False,max_30m,29.71,True,False
+hk_midlevels,hk/236281,FLOURISH COURT,Hong Kong,6.0,False,dtm5_to_30m,7,25.76,24.39,18.27,17.84,12,28.72,24.39,18.93,18.21,False,max_30m,24.39,False,False
+hk_midlevels,hk/236282,CLIFFVIEW MANSIONS,Hong Kong,1.0,False,dtm5_to_30m,7,12.64,37.29,8.4,25.6,15,16.14,39.57,8.49,25.77,False,max_30m,37.29,True,True
+hk_midlevels,hk/236285,CLIFFVIEW MANSIONS,Hong Kong,1.0,False,dtm5_to_30m,9,11.56,39.09,6.92,23.62,17,11.56,39.57,7.13,25.44,False,max_30m,39.09,True,True
+hk_midlevels,hk/236286,LONG MANSION,Hong Kong,,False,dtm5_to_30m,6,23.95,14.44,18.56,11.44,15,28.62,18.86,18.65,11.58,False,max_30m,14.44,False,False
+hk_midlevels,hk/236287,,Hong Kong,,False,dtm5_to_30m,10,30.44,15.97,21.03,10.87,15,30.44,20.07,18.56,11.64,False,max_30m,15.97,False,False
+hk_midlevels,hk/236357,,Hong Kong,,False,dtm5_to_30m,4,23.19,34.8,21.56,33.57,10,28.86,37.41,23.18,34.03,False,max_30m,34.8,True,True
+hk_midlevels,hk/236489,MANDARIN COURT,Hong Kong,,False,dtm5_to_30m,9,10.85,21.68,7.77,15.12,14,13.98,21.68,9.18,14.7,False,max_30m,21.68,False,False
+hk_midlevels,hk/236490,BOTANICAL COURT,Hong Kong,2.0,False,dtm5_to_30m,6,13.73,19.27,9.97,15.01,12,13.73,23.86,10.66,16.21,False,max_30m,19.27,False,False
+hk_midlevels,hk/236598,AZURA,Hong Kong,4.0,False,dtm5_to_30m,9,31.57,22.12,25.29,13.69,21,38.07,22.12,24.05,14.42,False,max_30m,22.12,False,False
+hk_midlevels,hk/236678,,Hong Kong,,False,dtm5_to_30m,5,11.13,9.46,6.86,6.5,11,17.72,15.71,9.05,8.64,True,max_30m,9.46,False,False
+hk_midlevels,hk/236679,,Hong Kong,,False,dtm5_to_30m,5,23.4,20.89,12.01,11.96,10,28.77,25.08,15.65,14.62,True,max_30m,20.89,False,False
+hk_midlevels,hk/236772,ACTS REDNAXELA,Hong Kong,4.0,False,dtm5_to_30m,4,35.13,12.6,24.8,11.28,12,38.32,16.26,24.54,12.65,False,max_30m,12.6,False,False
+hk_midlevels,hk/236854,,Hong Kong,,False,dtm5_to_30m,7,15.95,29.71,14.0,19.9,14,20.2,29.71,15.38,16.06,False,max_30m,29.71,True,False
+hk_midlevels,hk/236890,,Hong Kong,,False,dtm5_to_30m,5,18.94,22.11,16.44,14.33,9,19.25,25.36,16.41,15.64,False,max_30m,22.11,False,False
+hk_midlevels,hk/236891,VILLA ELEGANCE,Hong Kong,3.0,False,dtm5_to_30m,8,17.04,24.64,14.35,16.22,17,19.1,29.35,13.66,15.85,True,max_30m,24.64,False,False
+hk_midlevels,hk/242117,Married Inspectors' Quarters,Hong Kong,,False,dtm5_to_30m,8,10.83,20.73,8.44,12.97,15,11.26,20.73,8.69,13.39,False,max_30m,20.73,False,False
+hk_midlevels,hk/243117,ACTS,Hong Kong,18.0,False,dtm5_to_30m,4,35.13,12.6,24.8,11.28,12,38.32,16.26,24.54,12.65,False,max_30m,12.6,False,False
+hk_midlevels,hk/243226,Garden Road Fresh Water Pumping Station,Hong Kong,,False,dtm5_to_30m,6,18.5,16.44,11.48,10.89,14,23.09,17.94,11.73,12.09,False,max_30m,16.44,False,False
+hk_midlevels,hk/243757,JC Contemporary,Hong Kong,8.0,False,dtm5_to_30m,8,21.95,11.19,15.61,9.67,16,22.18,11.19,14.73,9.87,False,max_30m,11.19,False,False
+hk_midlevels,hk/247626,,Hong Kong,,False,dtm5_to_30m,4,17.13,20.82,12.77,16.69,10,21.57,24.22,14.78,18.2,True,max_30m,20.82,False,False
+hk_midlevels,hk/247827,Robinson Road Refuse Collection Point,Hong Kong,1.0,False,dtm5_to_30m,6,26.95,32.01,23.22,27.49,12,30.38,32.01,23.55,23.69,False,max_30m,32.01,True,True
+hk_midlevels,hk/247832,Vogue Building,Hong Kong,12.0,False,dtm5_to_30m,6,11.26,17.56,9.66,14.15,11,11.26,17.56,8.92,12.97,False,max_30m,17.56,False,False
+hk_midlevels,hk/248027,Lan Fong House,Hong Kong,5.0,False,dtm5_to_30m,4,4.95,8.34,3.41,7.28,12,6.31,10.69,3.92,7.35,False,max_30m,8.34,False,False
+hk_midlevels,hk/248030,Yau Shun Building,Hong Kong,11.0,False,dtm5_to_30m,4,5.27,14.27,3.03,9.97,12,10.44,20.47,4.76,11.12,False,max_30m,14.27,False,False
+hk_midlevels,hk/248225,HONG KONG CENTRAL HOSPITAL,Hong Kong,1.0,False,dtm5_to_30m,7,9.62,27.93,6.49,18.67,15,16.84,30.64,9.25,18.75,False,max_30m,27.93,True,False
+hk_midlevels,hk/248292,MARTIN HSE,Hong Kong,,False,dtm5_to_30m,8,15.85,23.77,9.91,18.56,14,15.85,27.93,9.94,18.46,False,max_30m,23.77,False,False
+hk_midlevels,hk/248464,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,3,24.0,21.35,19.4,16.88,10,26.87,26.37,19.41,16.92,False,max_30m,21.35,False,False
+hk_midlevels,hk/248465,HONG KONG ZOOLOGICAL & BOTANICAL GARDENS,Hong Kong,,False,dtm5_to_30m,4,26.87,26.37,24.11,17.87,10,26.87,30.77,20.24,18.75,False,max_30m,26.37,True,False
+hk_midlevels,hk/248776,Tak Woo House,Hong Kong,21.0,True,dtm5_to_30m,5,7.53,9.18,5.08,8.06,14,11.26,17.56,6.29,8.67,False,max_30m,9.18,False,False
+hk_midlevels,hk/248777,The Plaza LKF,Hong Kong,15.0,False,dtm5_to_30m,4,7.53,9.18,5.11,8.16,13,11.26,17.56,6.17,8.94,False,max_30m,9.18,False,False
+hk_midlevels,hk/248778,,Hong Kong,7.0,False,dtm5_to_30m,4,7.53,9.18,5.11,8.16,13,11.26,17.56,6.17,8.94,False,max_30m,9.18,False,False
+hk_midlevels,hk/249234,,Hong Kong,,False,dtm5_to_30m,5,18.7,17.56,12.23,12.05,10,23.65,19.85,15.69,14.8,True,max_30m,17.56,False,False
+hk_midlevels,hk/249361,Police Radio Station,Hong Kong,,False,dtm5_to_30m,5,26.41,20.5,12.37,10.61,12,33.72,28.98,17.01,13.92,False,max_30m,20.5,False,False
+hk_midlevels,hk/249794,Ho Kin Building,Hong Kong,6.0,False,dtm5_to_30m,5,17.21,13.28,14.56,11.7,10,17.21,13.42,13.35,11.63,False,max_30m,13.28,False,False
+hk_midlevels,hk/251155,Central Magistracy,Hong Kong,,False,dtm5_to_30m,9,10.83,20.73,8.89,13.13,18,13.54,20.73,8.96,13.2,False,max_30m,20.73,False,False
+hk_midlevels,hk/251977,,Hong Kong,2.0,False,dtm5_to_30m,4,8.05,8.66,6.64,6.38,11,26.41,20.5,11.18,9.81,True,max_30m,8.66,False,False
+hk_midlevels,hk/252778,ELEGANT GARDEN,Hong Kong,4.0,False,dtm5_to_30m,7,14.23,31.56,10.67,24.59,17,18.47,37.34,11.63,25.93,False,max_30m,31.56,True,True
+hk_midlevels,hk/252779,Conduit Tower,Hong Kong,28.0,True,dtm5_to_30m,6,14.7,28.18,11.35,21.0,13,21.2,28.18,13.34,17.57,False,max_30m,28.18,True,False
+hk_midlevels,hk/252780,ELEGANT GARDEN,Hong Kong,,False,dtm5_to_30m,7,14.23,31.56,10.67,24.59,15,16.57,37.34,11.33,25.26,False,max_30m,31.56,True,True
+hk_midlevels,hk/252782,Jing Tai Garden,Hong Kong,24.0,True,dtm5_to_30m,6,19.44,26.53,14.28,13.15,14,19.44,31.61,12.62,15.64,False,max_30m,26.53,True,False
+hk_midlevels,hk/252783,CONDUIT TOWER,Hong Kong,6.0,False,dtm5_to_30m,9,21.2,28.18,13.96,17.7,14,21.2,28.18,13.89,17.5,False,max_30m,28.18,True,False
+hk_midlevels,hk/252784,CONDUIT 18,Hong Kong,4.0,False,dtm5_to_30m,8,14.7,25.47,11.28,19.0,15,21.2,26.53,12.75,18.11,False,max_30m,25.47,True,False
+hk_midlevels,hk/252785,CHATER HALL,Hong Kong,,False,dtm5_to_30m,4,16.25,28.86,11.72,20.91,10,19.36,31.61,12.72,22.62,False,max_30m,28.86,True,False
+hk_midlevels,hk/252786,EAST SUN MANSION,Hong Kong,3.0,False,dtm5_to_30m,10,26.0,28.18,16.63,17.87,15,26.0,28.18,16.55,17.01,False,max_30m,28.18,True,False
+hk_midlevels,hk/252787,,Hong Kong,,False,dtm5_to_30m,3,19.27,9.19,16.57,4.62,10,25.17,30.99,18.52,13.26,False,max_30m,9.19,False,False
+hk_midlevels,hk/253332,,Hong Kong,5.0,False,dtm5_to_30m,6,15.04,28.96,12.65,19.26,11,22.02,30.44,14.88,18.42,False,max_30m,28.96,True,False
+hk_midlevels,hk/253339,Scenic Heights Block 2,Hong Kong,25.0,True,dtm5_to_30m,8,25.45,32.01,21.59,23.19,16,27.43,32.01,22.99,24.74,False,max_30m,32.01,True,True
+hk_midlevels,hk/253532,Robinson Place Tower 1,Hong Kong,47.0,True,dtm5_to_30m,9,41.53,18.38,31.69,14.29,18,41.53,24.23,28.44,15.75,False,max_30m,18.38,False,False
+hk_midlevels,hk/253534,Vienna Court,Hong Kong,22.0,True,dtm5_to_30m,7,26.23,33.86,21.94,24.53,14,26.23,33.86,19.79,24.98,False,max_30m,33.86,True,True
+hk_midlevels,hk/253536,Venice Court,Hong Kong,23.0,True,dtm5_to_30m,9,24.18,32.87,20.35,26.12,16,26.23,34.88,20.72,26.12,False,max_30m,32.87,True,True
+hk_midlevels,hk/253537,,Hong Kong,5.0,False,dtm5_to_30m,4,25.45,24.41,22.91,22.9,13,27.43,30.58,22.35,22.79,False,max_30m,24.41,False,False
+hk_midlevels,hk/253538,Rome Court,Hong Kong,22.0,True,dtm5_to_30m,8,26.23,32.87,20.77,25.02,14,26.23,33.86,19.64,25.1,False,max_30m,32.87,True,True
+hk_midlevels,hk/253539,Chinachem Hollywood Centre,Hong Kong,21.0,True,dtm5_to_30m,7,9.9,11.42,7.75,8.21,14,10.93,15.07,8.35,8.75,False,max_30m,11.42,False,False
+hk_midlevels,hk/253540,,Hong Kong,5.0,False,dtm5_to_30m,5,25.45,23.88,21.01,20.71,10,25.45,27.63,21.4,20.72,False,max_30m,23.88,False,False
+hk_midlevels,hk/253544,Scenic Heights Block 1,Hong Kong,24.0,True,dtm5_to_30m,6,22.69,31.32,19.85,22.75,15,26.95,32.01,19.57,23.17,False,max_30m,31.32,True,True
+hk_midlevels,hk/253545,Somptueux Central,Hong Kong,20.0,True,dtm5_to_30m,5,10.54,12.27,9.05,9.05,12,10.54,16.37,8.71,8.76,False,max_30m,12.27,False,False
+hk_midlevels,hk/253745,,Hong Kong,,False,dtm5_to_30m,4,22.68,24.08,20.28,19.08,10,25.3,32.16,21.16,21.96,False,max_30m,24.08,False,False
+hk_midlevels,hk/253746,Paris Court,Hong Kong,20.0,True,dtm5_to_30m,7,25.07,31.95,21.11,27.24,16,25.22,34.88,20.89,27.86,False,max_30m,31.95,True,True
+hk_midlevels,hk/253747,King's Garden,Hong Kong,8.0,False,dtm5_to_30m,5,13.69,28.96,11.99,17.83,14,22.02,30.44,14.84,19.35,False,max_30m,28.96,True,False
+hk_midlevels,hk/253748,London Court,Hong Kong,20.0,True,dtm5_to_30m,7,25.22,32.08,21.57,28.53,14,26.27,34.88,21.3,28.36,False,max_30m,32.08,True,True
+hk_midlevels,hk/253749,Kiu Sen Court,Hong Kong,8.0,False,dtm5_to_30m,6,14.72,24.68,13.86,19.16,14,17.03,26.02,14.11,18.05,False,max_30m,24.68,False,False
+hk_midlevels,hk/253751,Harilela House,Hong Kong,8.0,False,dtm5_to_30m,6,9.66,15.07,8.01,10.6,10,9.9,16.37,8.27,10.45,False,max_30m,15.07,False,False
+hk_midlevels,hk/253753,HONOR VILLA,Hong Kong,,False,dtm5_to_30m,4,14.08,15.57,12.25,12.84,10,25.03,15.57,13.98,12.57,False,max_30m,15.57,False,False
+hk_midlevels,hk/253754,Wah Sen Court,Hong Kong,8.0,False,dtm5_to_30m,6,17.03,26.02,13.27,19.59,14,22.02,28.96,14.2,18.86,False,max_30m,26.02,True,False
+hk_midlevels,hk/253755,Treasure View Soho,Hong Kong,23.0,True,dtm5_to_30m,4,16.49,12.29,14.2,11.66,10,17.61,12.29,13.46,11.0,False,max_30m,12.29,False,False
+hk_midlevels,hk/253756,Villa Serene,Hong Kong,6.0,False,dtm5_to_30m,4,17.61,12.25,15.6,10.57,13,17.61,12.29,15.33,10.12,False,max_30m,12.25,False,False
+hk_midlevels,hk/253757,Winway Building,Hong Kong,20.0,True,dtm5_to_30m,7,10.54,9.27,8.49,8.0,14,11.26,17.56,8.67,9.22,False,max_30m,9.27,False,False
+hk_midlevels,hk/253758,Woodlands Court,Hong Kong,26.0,True,dtm5_to_30m,4,27.22,13.01,23.97,11.95,12,29.03,15.9,23.89,13.0,False,max_30m,13.01,False,False
+hk_midlevels,hk/253970,Million City,Hong Kong,24.0,True,dtm5_to_30m,5,16.49,12.29,13.02,11.22,13,16.49,13.97,12.4,11.52,False,max_30m,12.29,False,False
+hk_midlevels,hk/253971,Winsome House,Hong Kong,28.0,True,dtm5_to_30m,4,9.66,16.37,8.79,13.78,13,11.26,17.56,8.72,11.69,False,max_30m,16.37,False,False
+hk_midlevels,hk/253972,Peace Court,Hong Kong,4.0,False,dtm5_to_30m,6,21.91,30.44,13.8,22.83,11,26.27,30.44,16.19,22.04,False,max_30m,30.44,True,True
+hk_midlevels,hk/253973,Primrose Court,Hong Kong,29.0,True,dtm5_to_30m,7,22.69,31.32,17.48,22.64,13,25.03,32.01,16.75,21.87,False,max_30m,31.32,True,True
+hk_midlevels,hk/253974,Woodland Court,Hong Kong,26.0,True,dtm5_to_30m,6,27.22,15.88,24.12,12.88,14,27.22,17.44,23.08,13.36,False,max_30m,15.88,False,False
+hk_midlevels,hk/253975,Blessings Garden Phase I,Hong Kong,30.0,True,dtm5_to_30m,7,30.88,20.72,20.85,12.64,16,37.7,30.33,21.31,16.46,False,max_30m,20.72,False,False
+hk_midlevels,hk/253976,Garfield Mansion,Hong Kong,25.0,True,dtm5_to_30m,6,25.95,15.88,23.47,13.36,14,27.23,17.44,24.3,13.08,False,max_30m,15.88,False,False
+hk_midlevels,hk/253977,SKYVIEW CLIFF,Hong Kong,,False,dtm5_to_30m,5,16.55,24.65,14.55,20.88,9,16.55,24.65,14.78,19.63,False,max_30m,24.65,False,False
+hk_midlevels,hk/253979,Villa Serene,Hong Kong,25.0,True,dtm5_to_30m,5,17.61,12.25,16.41,10.63,10,20.48,12.25,15.84,10.3,False,max_30m,12.25,False,False
+hk_midlevels,hk/253980,Asiarich Court,Hong Kong,9.0,False,dtm5_to_30m,4,17.61,12.25,15.6,10.57,11,17.61,12.29,15.21,10.69,False,max_30m,12.25,False,False
+hk_midlevels,hk/253982,Robinson Place Tower 2,Hong Kong,47.0,True,dtm5_to_30m,8,30.4,17.22,21.21,12.99,17,38.07,17.34,22.35,11.76,False,max_30m,17.22,False,False
+hk_midlevels,hk/253983,Goldwin Heights,Hong Kong,41.0,True,dtm5_to_30m,8,26.14,17.44,21.97,11.99,16,28.11,17.44,22.82,12.82,False,max_30m,17.44,False,False
+hk_midlevels,hk/253984,Caine Mansion,Hong Kong,24.0,True,dtm5_to_30m,8,29.29,16.55,26.79,13.17,17,33.27,16.55,24.63,13.01,False,max_30m,16.55,False,False
+hk_midlevels,hk/254185,,Hong Kong,,False,dtm5_to_30m,4,30.96,17.34,24.25,14.59,9,38.07,17.34,21.52,11.42,False,max_30m,17.34,False,False
+hk_midlevels,hk/254187,Medallion Heights,Hong Kong,,False,dtm5_to_30m,9,24.12,25.87,17.41,23.04,16,24.12,29.2,17.46,23.56,False,max_30m,25.87,True,False
+hk_midlevels,hk/254188,,Hong Kong,,False,dtm5_to_30m,4,26.46,34.9,25.6,32.73,10,28.12,35.11,24.71,31.86,False,max_30m,34.9,True,True
+hk_midlevels,hk/254189,Bella Vista,Hong Kong,35.0,True,dtm5_to_30m,6,29.64,16.55,28.31,12.5,14,33.27,16.55,26.71,13.0,False,max_30m,16.55,False,False
+hk_midlevels,hk/254190,Parekh House,Hong Kong,16.0,False,dtm5_to_30m,5,11.26,17.56,9.93,15.36,10,11.26,20.73,9.08,13.81,False,max_30m,17.56,False,False
+hk_midlevels,hk/254191,Excelsior Court,Hong Kong,30.0,True,dtm5_to_30m,7,30.88,14.64,17.79,7.25,16,30.96,20.31,16.16,11.76,False,max_30m,14.64,False,False
+hk_midlevels,hk/254192,Golden Pavilion,Hong Kong,27.0,True,dtm5_to_30m,6,29.13,16.55,20.86,14.87,10,33.27,16.55,20.38,14.4,False,max_30m,16.55,False,False
+hk_midlevels,hk/254193,Blessings Garden Phase 2,Hong Kong,30.0,True,dtm5_to_30m,8,19.39,20.38,11.74,15.15,17,24.64,22.53,13.81,16.26,False,max_30m,20.38,False,False
+hk_midlevels,hk/254194,Cameo Court,Hong Kong,22.0,True,dtm5_to_30m,7,14.39,13.93,9.36,11.99,13,14.83,13.93,10.33,11.94,False,max_30m,13.93,False,False
+hk_midlevels,hk/254196,Haddon Court,Hong Kong,12.0,False,dtm5_to_30m,7,28.12,36.4,22.35,28.43,14,28.12,36.4,20.44,28.45,False,max_30m,36.4,True,True
+hk_midlevels,hk/254197,Kings Court,Hong Kong,23.0,True,dtm5_to_30m,6,26.95,15.36,19.91,12.78,11,30.28,17.22,20.51,12.58,False,max_30m,15.36,False,False
+hk_midlevels,hk/254401,PRINCE'S COURT,Hong Kong,7.0,False,dtm5_to_30m,5,35.09,14.92,14.47,13.26,10,35.13,16.53,17.97,13.13,False,max_30m,14.92,False,False
+hk_midlevels,hk/254402,Robinson Crest,Hong Kong,20.0,True,dtm5_to_30m,5,15.09,11.8,6.84,5.32,13,22.95,18.81,10.48,10.39,False,max_30m,11.8,False,False
+hk_midlevels,hk/254403,,Hong Kong,30.0,True,dtm5_to_30m,5,30.28,16.8,25.08,13.89,13,30.28,17.28,22.62,12.4,False,max_30m,16.8,False,False
+hk_midlevels,hk/254405,Valiant Park,Hong Kong,37.0,True,dtm5_to_30m,8,16.97,19.56,8.55,12.03,18,16.97,23.1,9.07,12.95,False,max_30m,19.56,False,False
+hk_midlevels,hk/254408,The Rednaxela,Hong Kong,31.0,True,dtm5_to_30m,6,35.13,15.02,27.87,12.38,14,38.32,17.61,25.13,12.89,False,max_30m,15.02,False,False
+hk_midlevels,hk/254409,Seymour Place,Hong Kong,28.0,True,dtm5_to_30m,7,30.28,19.45,28.3,15.06,13,38.32,19.45,29.09,15.15,False,max_30m,19.45,False,False
+hk_midlevels,hk/254410,Yin Yee Mansion,Hong Kong,9.0,False,dtm5_to_30m,7,21.44,15.36,11.63,9.67,15,30.28,20.79,11.98,12.77,False,max_30m,15.36,False,False
+hk_midlevels,hk/254411,Po Yue Yuk Building,Hong Kong,24.0,True,dtm5_to_30m,4,21.44,10.54,14.15,8.68,12,30.28,20.79,15.29,11.97,False,max_30m,10.54,False,False
+hk_midlevels,hk/254412,Tim Po Court,Hong Kong,22.0,True,dtm5_to_30m,4,22.18,12.43,19.27,10.72,13,22.45,13.28,18.77,10.88,False,max_30m,12.43,False,False
+hk_midlevels,hk/254413,The Centrium,Hong Kong,36.0,True,dtm5_to_30m,8,9.81,20.47,7.63,15.7,17,13.86,21.68,8.12,14.9,False,max_30m,20.47,False,False
+hk_midlevels,hk/254612,Palatial Crest,Hong Kong,33.0,True,dtm5_to_30m,8,38.32,19.45,32.2,15.46,16,38.32,19.45,30.92,14.32,False,max_30m,19.45,False,False
+hk_midlevels,hk/254613,Cambridge Villa,Hong Kong,12.0,False,dtm5_to_30m,4,22.18,10.62,21.89,9.47,12,22.45,12.43,19.59,10.21,False,max_30m,10.62,False,False
+hk_midlevels,hk/254615,Chancery House,Hong Kong,6.0,False,dtm5_to_30m,5,21.97,13.79,16.46,10.93,10,21.97,15.97,17.01,10.97,False,max_30m,13.79,False,False
+hk_midlevels,hk/254619,Winsome Park,Hong Kong,40.0,True,dtm5_to_30m,7,5.16,20.35,3.33,12.76,14,14.14,20.79,6.58,13.87,False,max_30m,20.35,False,False
+hk_midlevels,hk/254620,On Hing Building,Hong Kong,21.0,True,dtm5_to_30m,6,17.04,19.99,11.6,14.21,14,17.04,19.99,11.61,12.0,False,max_30m,19.99,False,False
+hk_midlevels,hk/254621,Scenic Rise,Hong Kong,36.0,True,dtm5_to_30m,7,25.44,13.62,10.86,12.57,13,30.44,13.62,14.89,11.98,False,max_30m,13.62,False,False
+hk_midlevels,hk/254622,The Mood Soho,Hong Kong,20.0,True,dtm5_to_30m,4,21.97,10.52,18.86,9.39,10,22.18,13.79,17.84,10.3,False,max_30m,10.52,False,False
+hk_midlevels,hk/254624,Elegant Terrace Tower 1,Hong Kong,35.0,True,dtm5_to_30m,6,26.89,20.79,15.6,13.44,14,26.89,21.38,12.41,14.08,False,max_30m,20.79,False,False
+hk_midlevels,hk/254799,,Hong Kong,,False,dtm5_to_30m,8,13.48,20.79,5.69,13.94,16,21.44,20.79,8.7,13.35,False,max_30m,20.79,False,False
+hk_midlevels,hk/254800,Scenecliff Tower II,Hong Kong,31.0,True,dtm5_to_30m,6,14.88,42.6,9.01,26.01,14,25.55,43.46,10.84,26.39,False,max_30m,42.6,True,True
+hk_midlevels,hk/254801,Onfem Tower,Hong Kong,22.0,True,dtm5_to_30m,6,14.69,13.81,7.03,10.33,11,14.69,13.81,7.15,9.72,False,max_30m,13.81,False,False
+hk_midlevels,hk/254803,Elegant Terrace Tower 2,Hong Kong,35.0,True,dtm5_to_30m,7,26.89,21.38,16.24,16.08,14,27.72,21.38,16.93,14.89,False,max_30m,21.38,False,False
+hk_midlevels,hk/254804,Scenecliff Tower I,Hong Kong,31.0,True,dtm5_to_30m,7,14.88,39.49,10.1,23.47,14,15.8,43.46,9.91,25.66,False,max_30m,39.49,True,True
+hk_midlevels,hk/254805,Ryan Mansion,Hong Kong,23.0,True,dtm5_to_30m,5,38.32,16.26,34.91,10.63,11,38.32,19.45,32.38,12.92,False,max_30m,16.26,False,False
+hk_midlevels,hk/254806,The Mood LKF,Hong Kong,14.0,False,dtm5_to_30m,4,14.69,12.33,8.97,11.02,11,14.69,13.81,7.36,10.29,False,max_30m,12.33,False,False
+hk_midlevels,hk/254997,SEYMOUR,Hong Kong,6.0,False,dtm5_to_30m,9,38.32,19.45,30.73,15.35,18,38.32,19.45,29.84,14.49,False,max_30m,19.45,False,False
+hk_midlevels,hk/255003,Orchid,Hong Kong,23.0,True,dtm5_to_30m,5,36.2,12.63,33.73,9.86,10,38.32,16.26,31.33,10.63,False,max_30m,12.63,False,False
+hk_midlevels,hk/255004,Universal Trade Centre,Hong Kong,26.0,True,dtm5_to_30m,7,15.63,21.68,11.59,17.23,15,17.97,21.68,10.77,16.3,False,max_30m,21.68,False,False
+hk_midlevels,hk/255005,Ovolo,Hong Kong,20.0,True,dtm5_to_30m,5,10.04,21.68,8.01,18.4,12,13.86,21.68,8.66,15.64,False,max_30m,21.68,False,False
+hk_midlevels,hk/255006,Dragon Court,Hong Kong,26.0,True,dtm5_to_30m,6,23.95,12.73,20.93,11.41,11,23.95,13.79,19.58,11.41,False,max_30m,12.73,False,False
+hk_midlevels,hk/255008,Conway Mansion Block A-B,Hong Kong,20.0,True,dtm5_to_30m,6,10.72,21.7,5.55,16.87,14,14.98,32.71,7.67,18.89,False,max_30m,21.7,False,False
+hk_midlevels,hk/255009,,Hong Kong,,False,dtm5_to_30m,7,22.45,12.73,19.73,9.75,14,28.62,15.97,20.18,10.43,False,max_30m,12.73,False,False
+hk_midlevels,hk/255011,,Hong Kong,,False,dtm5_to_30m,5,30.44,12.35,21.79,10.9,10,30.44,15.97,17.71,11.85,False,max_30m,12.35,False,False
+hk_midlevels,hk/255012,Fairview Height,Hong Kong,33.0,True,dtm5_to_30m,7,36.2,19.41,27.42,15.32,13,38.32,21.38,26.79,16.09,False,max_30m,19.41,False,False
+hk_midlevels,hk/255013,Shiu King Court,Hong Kong,21.0,True,dtm5_to_30m,5,10.04,21.68,7.75,16.98,14,13.86,21.68,8.32,15.96,False,max_30m,21.68,False,False
+hk_midlevels,hk/255016,The Grand Panorama Block 5,Hong Kong,36.0,True,dtm5_to_30m,7,30.44,20.07,22.6,12.27,13,34.26,24.21,22.81,13.21,False,max_30m,20.07,False,False
+hk_midlevels,hk/255017,Wyndham Place,Hong Kong,25.0,True,dtm5_to_30m,6,10.66,16.84,6.89,12.41,16,14.69,21.68,7.76,13.52,False,max_30m,16.84,False,False
+hk_midlevels,hk/255186,Arbuthnot House,Hong Kong,21.0,True,dtm5_to_30m,6,10.85,21.68,7.6,15.66,12,13.98,21.68,8.7,14.8,False,max_30m,21.68,False,False
+hk_midlevels,hk/255188,Wise Mansion,Hong Kong,10.0,False,dtm5_to_30m,9,33.34,18.39,24.59,13.26,18,36.2,19.41,25.31,13.41,False,max_30m,18.39,False,False
+hk_midlevels,hk/255189,Mandarin Court,Hong Kong,10.0,False,dtm5_to_30m,6,10.85,21.68,8.02,16.15,13,13.98,21.68,9.13,14.33,False,max_30m,21.68,False,False
+hk_midlevels,hk/255190,Ka Yee Court,Hong Kong,25.0,True,dtm5_to_30m,6,35.47,12.44,30.64,9.72,12,36.2,17.34,29.97,11.55,False,max_30m,12.44,False,False
+hk_midlevels,hk/255191,Glenealy Tower,Hong Kong,17.0,False,dtm5_to_30m,6,13.98,16.84,9.75,12.95,14,14.69,18.42,8.92,13.27,False,max_30m,16.84,False,False
+hk_midlevels,hk/255192,The Grand Panorama Block 1,Hong Kong,32.0,True,dtm5_to_30m,7,28.62,10.41,23.46,7.55,15,28.62,25.36,22.98,10.58,False,max_30m,10.41,False,False
+hk_midlevels,hk/255193,Greenville,Hong Kong,25.0,True,dtm5_to_30m,4,13.98,14.35,10.61,12.18,10,13.98,16.84,9.34,13.32,False,max_30m,14.35,False,False
+hk_midlevels,hk/255194,Fortune Court,Hong Kong,24.0,True,dtm5_to_30m,5,10.85,19.27,8.15,15.56,10,12.06,21.68,8.7,15.46,False,max_30m,19.27,False,False
+hk_midlevels,hk/255195,SHERWOOD COURT,Hong Kong,,False,dtm5_to_30m,4,34.86,15.5,27.28,12.02,9,34.86,16.6,26.19,12.38,False,max_30m,15.5,False,False
+hk_midlevels,hk/255196,Sherwood Court,Hong Kong,24.0,True,dtm5_to_30m,6,34.86,15.5,26.97,11.19,13,35.47,17.34,27.46,12.23,False,max_30m,15.5,False,False
+hk_midlevels,hk/255197,Peach Blossom,Hong Kong,24.0,True,dtm5_to_30m,4,34.86,15.5,29.37,12.41,13,34.86,20.07,26.23,12.78,False,max_30m,15.5,False,False
+hk_midlevels,hk/255199,Losion Villa,Hong Kong,24.0,True,dtm5_to_30m,6,33.34,17.34,27.21,11.94,10,34.86,17.34,26.02,12.66,False,max_30m,17.34,False,False
+hk_midlevels,hk/255200,The Grand Panorama Block 4,Hong Kong,36.0,True,dtm5_to_30m,7,30.44,24.21,22.89,13.88,14,30.44,24.21,21.2,13.02,False,max_30m,24.21,False,False
+hk_midlevels,hk/255369,,Hong Kong,2.0,False,dtm5_to_30m,20,26.23,34.88,21.13,26.52,33,26.27,37.41,19.69,26.27,False,max_30m,34.88,True,True
+hk_midlevels,hk/255370,,Hong Kong,,False,dtm5_to_30m,8,24.55,12.73,20.34,9.57,16,28.62,18.57,20.24,10.83,False,max_30m,12.73,False,False
+hk_midlevels,hk/255393,Floral Tower,Hong Kong,,True,dtm5_to_30m,6,25.72,20.07,21.39,15.55,15,34.86,24.21,23.43,14.29,False,max_30m,20.07,False,False
+hk_midlevels,hk/255394,The Grand Panorama Block 3,Hong Kong,39.0,True,dtm5_to_30m,7,23.17,25.36,21.06,19.17,16,24.55,25.36,20.64,15.48,False,max_30m,25.36,True,False
+hk_midlevels,hk/255395,,Hong Kong,,False,dtm5_to_30m,5,28.62,8.71,24.25,6.42,13,28.62,20.99,23.13,9.66,False,max_30m,8.71,False,False
+hk_midlevels,hk/255396,Robinson Heights Block 3,Hong Kong,29.0,True,dtm5_to_30m,8,28.62,10.18,25.16,6.42,14,28.62,20.99,21.6,9.25,False,max_30m,10.18,False,False
+hk_midlevels,hk/255397,Vantage Park Block 2,Hong Kong,30.0,True,dtm5_to_30m,7,21.5,28.18,15.82,19.84,16,26.0,30.64,16.46,20.11,False,max_30m,28.18,True,False
+hk_midlevels,hk/255398,,Hong Kong,,False,dtm5_to_30m,4,25.92,16.6,23.01,13.33,12,34.86,17.34,23.87,12.13,False,max_30m,16.6,False,False
+hk_midlevels,hk/255399,FLORAL TOWER,Hong Kong,,False,dtm5_to_30m,5,22.17,24.21,19.95,18.29,10,22.64,24.21,20.01,16.9,False,max_30m,24.21,False,False
+hk_midlevels,hk/255400,Arts Building,Hong Kong,23.0,True,dtm5_to_30m,6,25.92,16.6,21.68,12.55,11,26.0,17.34,21.39,12.84,False,max_30m,16.6,False,False
+hk_midlevels,hk/255401,,Hong Kong,,False,dtm5_to_30m,3,23.26,20.99,21.56,16.09,9,28.22,25.36,23.0,14.02,False,max_30m,20.99,False,False
+hk_midlevels,hk/255402,MARTIN HSE,Hong Kong,,False,dtm5_to_30m,3,15.56,23.77,10.91,20.0,9,15.85,27.93,10.45,18.61,False,max_30m,23.77,False,False
+hk_midlevels,hk/256224,,Hong Kong,,False,dtm5_to_30m,4,13.28,25.47,10.78,21.14,10,13.93,28.86,10.53,22.24,False,max_30m,25.47,True,False
+hk_midlevels,hk/256706,39 CONDUIT ROAD,Hong Kong,8.0,False,dtm5_to_30m,16,29.78,43.89,20.15,28.99,24,29.78,43.89,19.71,28.04,False,max_30m,43.89,True,True
+hk_midlevels,hk/257074,,Hong Kong,,False,dtm5_to_30m,17,22.02,30.44,14.73,19.35,28,26.27,30.44,16.18,19.53,False,max_30m,30.44,True,True
+hk_midlevels,hk/257076,,Hong Kong,1.0,False,dtm5_to_30m,9,26.23,25.08,21.08,20.47,21,26.23,40.8,19.97,23.63,False,max_30m,25.08,True,False
+hk_midlevels,hk/257078,YIN YEE MANSION,Hong Kong,,False,dtm5_to_30m,8,21.44,15.36,12.61,10.25,18,30.28,20.79,13.94,12.58,False,max_30m,15.36,False,False
+hk_midlevels,hk/257079,,Hong Kong,10.0,False,dtm5_to_30m,13,25.55,43.46,11.22,27.29,24,31.8,44.19,12.6,26.14,False,max_30m,43.46,True,True
+hk_midlevels,hk/257081,WINSOME PARK,Hong Kong,5.0,False,dtm5_to_30m,9,15.09,20.35,6.04,10.46,18,22.95,20.79,9.43,12.08,False,max_30m,20.35,False,False
+hk_midlevels,hk/257264,,Hong Kong,6.0,False,dtm5_to_30m,22,34.26,25.36,23.06,13.78,37,34.26,25.52,21.4,13.38,False,max_30m,25.36,True,False
+hk_midlevels,hk/257266,BEL MOUNT GARDEN,Hong Kong,5.0,False,dtm5_to_30m,5,12.06,19.27,9.07,16.3,13,13.73,21.68,10.14,16.3,False,max_30m,19.27,False,False
+hk_midlevels,hk/257666,,Hong Kong,8.0,False,dtm5_to_30m,6,19.47,15.36,16.61,11.59,12,25.0,17.22,16.75,10.1,False,max_30m,15.36,False,False
+hk_midlevels,hk/257959,,Hong Kong,5.0,False,dtm5_to_30m,8,31.92,38.66,24.81,31.81,17,34.81,40.23,26.24,32.54,False,max_30m,38.66,True,True
+hk_midlevels,hk/258650,,Hong Kong,,False,dtm5_to_30m,4,17.06,13.72,13.4,9.2,12,21.18,21.77,15.31,12.73,False,max_30m,13.72,False,False
+hk_midlevels,hk/259990,,Hong Kong,4.0,False,dtm5_to_30m,6,17.61,11.13,16.63,9.17,11,17.61,12.25,14.58,9.2,False,max_30m,11.13,False,False
+hk_midlevels,hk/261175,Married Sergeants' Quarters,Hong Kong,,False,dtm5_to_30m,5,10.83,17.42,8.48,12.35,13,11.26,20.73,8.48,12.75,False,max_30m,17.42,False,False
+hk_midlevels,hk/261402,,Hong Kong,,False,dtm5_to_30m,4,10.0,13.4,8.47,9.66,12,13.54,20.73,9.37,12.2,False,max_30m,13.4,False,False
+hk_midlevels,hk/261535,Maxluck Court,Hong Kong,26.0,True,dtm5_to_30m,4,22.64,20.07,21.66,17.82,9,34.26,24.21,24.07,15.98,False,max_30m,20.07,False,False
+hk_midlevels,hk/261700,Gate Lodge of the Former Mountain Lodge,Hong Kong,,False,dtm5_to_30m,4,17.32,17.37,12.66,12.64,12,18.0,17.68,11.93,11.46,True,max_30m,17.37,False,False
+hk_midlevels,hk/261963,Bauhinia House,Hong Kong,,False,dtm5_to_30m,4,13.86,19.56,11.56,15.98,12,17.97,21.68,11.19,15.36,False,max_30m,19.56,False,False
+hk_midlevels,hk/262012,,Hong Kong,28.0,True,dtm5_to_30m,6,26.75,23.23,15.85,17.74,13,31.33,23.23,18.32,16.4,False,max_30m,23.23,False,False
+hk_midlevels,hk/262373,Barrack Block,Hong Kong,,False,dtm5_to_30m,9,17.42,11.19,10.3,9.98,21,20.48,20.73,11.58,10.76,False,max_30m,11.19,False,False
+hk_midlevels,hk/262703,Robinson Garden Apartment,Hong Kong,11.0,False,dtm5_to_30m,6,18.92,35.51,13.65,21.88,14,21.24,35.51,13.94,20.57,False,max_30m,35.51,True,True
+hk_midlevels,hk/262704,Robinson Garden Apartment,Hong Kong,11.0,False,dtm5_to_30m,7,15.64,35.51,12.24,25.15,13,18.92,35.51,12.5,23.38,False,max_30m,35.51,True,True
+hk_midlevels,hk/262706,Ladies' Recreation Club,Hong Kong,5.0,False,dtm5_to_30m,6,15.22,16.74,12.99,15.38,17,19.88,29.24,13.52,17.85,True,max_30m,16.74,False,False
+hk_midlevels,hk/262712,,Hong Kong,,False,dtm5_to_30m,4,15.85,25.03,13.82,18.43,12,17.45,25.03,13.93,18.04,True,max_30m,25.03,True,False
+hk_midlevels,hk/262971,C Hall,Hong Kong,3.0,False,dtm5_to_30m,6,13.54,11.12,8.97,8.93,12,21.95,13.4,11.25,9.83,False,max_30m,11.12,False,False
+hk_midlevels,hk/262981,KENNEDY PARK AT CENTRAL,Hong Kong,1.0,False,dtm5_to_30m,9,31.33,21.18,21.1,13.36,16,31.33,23.23,18.87,13.58,False,max_30m,21.18,False,False
+hk_midlevels,hk/263179,CALIFORNIA TOWER,Hong Kong,2.0,False,dtm5_to_30m,7,4.34,8.34,2.51,6.88,16,10.44,16.27,4.42,9.22,False,max_30m,8.34,False,False
+hk_midlevels,hk/263750,BRANKSOME GRANDE,Hong Kong,1.0,False,dtm5_to_30m,12,26.45,33.04,21.82,26.58,24,29.95,34.19,22.66,27.25,False,max_30m,33.04,True,True
+hk_midlevels,hk/264544,Branksome Crest,Hong Kong,36.0,True,dtm5_to_30m,3,26.08,29.45,23.59,27.54,10,26.45,33.03,24.06,28.26,False,max_30m,29.45,True,False
+hk_midlevels,hk/264547,Century Tower II,Hong Kong,24.0,True,dtm5_to_30m,5,27.31,32.43,25.82,29.36,13,29.17,35.57,26.16,29.14,False,max_30m,32.43,True,True
+hk_midlevels,hk/264548,Branksome Grande,Hong Kong,24.0,True,dtm5_to_30m,11,26.45,33.04,21.5,26.08,22,29.95,34.19,22.26,27.59,False,max_30m,33.04,True,True
+hk_midlevels,hk/264732,Hill View,Hong Kong,9.0,False,dtm5_to_30m,7,26.75,23.23,17.58,19.79,16,31.33,23.23,18.92,16.71,False,max_30m,23.23,False,False
+hk_midlevels,hk/265033,PANORAMA,Hong Kong,,False,dtm5_to_30m,10,16.57,37.34,9.93,29.82,19,19.7,39.95,10.84,30.07,False,max_30m,37.34,True,True
+hk_midlevels,hk/265037,,Hong Kong,,False,dtm5_to_30m,10,32.68,29.47,23.55,22.53,16,38.67,37.85,24.63,23.77,True,max_30m,29.47,True,False
+hk_midlevels,hk/265220,CENTURY TOWER I,Hong Kong,,False,dtm5_to_30m,11,28.97,32.02,26.08,27.74,20,29.55,32.43,26.7,27.82,False,max_30m,32.02,True,True
+hk_midlevels,hk/265221,,Hong Kong,11.0,False,dtm5_to_30m,14,30.89,35.76,16.47,24.94,27,35.3,36.87,18.52,26.31,False,max_30m,35.76,True,True
+hk_midlevels,hk/265538,Robinson Garden Apartment,Hong Kong,11.0,False,dtm5_to_30m,5,20.28,16.15,16.0,12.51,14,22.66,35.51,15.88,18.61,False,max_30m,16.15,False,False
+hk_midlevels,hk/265539,LADIES' RECREATION CLUB,Hong Kong,,False,dtm5_to_30m,9,18.22,16.74,13.5,14.98,17,19.88,29.24,13.52,17.85,True,max_30m,16.74,False,False
+hk_midlevels,hk/265540,,Hong Kong,,False,dtm5_to_30m,4,14.72,18.19,10.25,12.23,12,14.78,19.11,10.7,11.87,False,max_30m,18.19,False,False
+hk_midlevels,hk/266172,,Hong Kong,,False,dtm5_to_30m,4,23.04,19.31,14.73,13.92,10,24.16,21.78,16.09,15.06,True,max_30m,19.31,False,False
+hk_midlevels,hk/266190,,Hong Kong,1.0,False,dtm5_to_30m,7,25.03,17.14,17.08,10.94,17,26.48,21.58,15.52,13.73,False,max_30m,17.14,False,False
+hk_midlevels,hk/266864,Superintendent's House,Hong Kong,,False,dtm5_to_30m,5,10.0,13.4,8.52,9.95,12,13.54,20.73,9.3,11.77,False,max_30m,13.4,False,False
+hk_midlevels,hk/266971,Armoury,Hong Kong,,False,dtm5_to_30m,7,17.42,11.19,12.1,10.07,12,17.61,11.19,12.62,10.01,False,max_30m,11.19,False,False
+hk_midlevels,hk/267379,,Hong Kong,22.0,True,dtm5_to_30m,5,12.74,13.62,7.54,12.93,10,17.21,13.82,8.18,12.69,False,max_30m,13.62,False,False
+hk_midlevels,hk/267667,,Hong Kong,3.0,False,dtm5_to_30m,6,34.26,20.07,25.23,16.26,14,34.86,24.21,24.62,14.25,False,max_30m,20.07,False,False
+hk_midlevels,hk/271116,,Hong Kong,25.0,True,dtm5_to_30m,6,34.26,20.07,25.23,16.26,12,34.86,24.21,25.0,14.54,False,max_30m,20.07,False,False
+hk_midlevels,hk/271774,Fook Kee Court,Hong Kong,23.0,True,dtm5_to_30m,4,22.17,24.21,21.55,19.99,12,30.44,24.21,21.53,16.04,False,max_30m,24.21,False,False
+hk_midlevels,hk/272278,PARK MANSIONS,Hong Kong,,False,dtm5_to_30m,4,18.09,23.23,15.35,19.42,12,26.75,23.23,15.97,18.52,False,max_30m,23.23,False,False
+hk_midlevels,hk/272360,A Hall,Hong Kong,,False,dtm5_to_30m,6,19.1,11.19,11.33,9.6,13,21.95,11.19,12.1,9.62,False,max_30m,11.19,False,False
+hk_midlevels,hk/273257,Fan Hing Building,Hong Kong,10.0,False,dtm5_to_30m,4,21.97,13.79,19.03,11.27,13,22.45,18.86,17.22,12.16,False,max_30m,13.79,False,False
+hk_midlevels,hk/274761,CAINE BUILDING,Hong Kong,,False,dtm5_to_30m,4,20.54,14.44,16.52,12.69,12,23.95,18.86,17.4,12.29,False,max_30m,14.44,False,False
+hk_midlevels,hk/274781,,Hong Kong,2.0,False,dtm5_to_30m,11,28.62,19.17,17.47,11.26,19,28.62,21.68,17.58,11.75,False,max_30m,19.17,False,False
+hk_midlevels,hk/275921,The Richmond,Hong Kong,26.0,True,dtm5_to_30m,6,30.28,15.36,22.07,12.93,11,30.28,16.8,21.07,12.23,False,max_30m,15.36,False,False
+hk_midlevels,hk/277675,Tung Yiu Commercial Building,Hong Kong,12.0,False,dtm5_to_30m,5,14.69,12.33,8.58,10.77,11,14.69,13.81,7.53,10.58,False,max_30m,12.33,False,False
+hk_midlevels,hk/280430,,Hong Kong,,False,dtm5_to_30m,4,14.28,17.08,11.67,12.45,11,22.66,21.09,14.26,15.4,True,max_30m,17.08,False,False
+hk_midlevels,hk/282950,Jamia Mosque,Hong Kong,,False,dtm5_to_30m,6,34.86,14.01,29.37,11.46,14,35.47,20.07,24.3,11.83,False,max_30m,14.01,False,False
+hk_midlevels,hk/287857,,Hong Kong,,False,dtm5_to_30m,3,49.56,30.54,35.46,22.44,10,55.24,40.91,35.41,26.75,False,max_30m,30.54,True,True
+hk_midlevels,hk/290514,,Hong Kong,,False,dtm5_to_30m,4,41.16,36.12,27.9,23.86,9,45.67,38.51,25.47,22.68,False,max_30m,36.12,True,True
+hk_midlevels,hk/290518,,Hong Kong,,False,dtm5_to_30m,4,23.04,19.31,14.73,13.92,12,29.53,26.89,17.97,16.75,True,max_30m,19.31,False,False
+hk_midlevels,hk/296404,GREENVILLE,Hong Kong,,False,dtm5_to_30m,5,13.98,15.86,10.62,12.92,11,13.98,18.42,9.1,13.78,False,max_30m,15.86,False,False
+hk_midlevels,hk/296405,Glenealy Mansion,Hong Kong,16.0,False,dtm5_to_30m,7,12.46,23.86,10.13,16.19,12,13.98,23.92,10.92,15.99,False,max_30m,23.86,False,False
+hk_midlevels,hk/296406,,Hong Kong,27.0,True,dtm5_to_30m,7,13.98,23.86,10.58,15.3,15,13.98,23.92,9.78,15.39,False,max_30m,23.86,False,False
+hk_midlevels,hk/297910,Carfield Commercial Building,Hong Kong,20.0,True,dtm5_to_30m,5,9.66,16.37,8.5,12.7,13,11.26,17.56,8.91,11.46,False,max_30m,16.37,False,False
+hk_midlevels,hk/300507,,Hong Kong,,False,dtm5_to_30m,4,36.21,34.66,31.28,28.62,9,38.79,37.07,32.16,29.66,False,max_30m,34.66,True,True
+hk_midlevels,hk/304770,,Hong Kong,1.0,False,dtm5_to_30m,29,25.17,29.71,15.67,17.75,41,25.17,30.99,15.54,18.71,False,max_30m,29.71,True,False
+hk_midlevels,hk/304771,NO.1 GARDEN TERRACE,Hong Kong,1.0,False,dtm5_to_30m,11,17.04,29.35,12.24,17.8,19,17.04,29.35,12.43,15.05,False,max_30m,29.35,True,False
+hk_midlevels,hk/306041,High Peak,Hong Kong,9.0,False,dtm5_to_30m,7,23.84,29.2,20.97,25.95,17,27.87,36.59,22.29,28.38,True,max_30m,29.2,True,False
+hk_midlevels,hk/306095,,Hong Kong,1.0,False,dtm5_to_30m,10,24.44,33.81,21.48,27.36,21,31.92,38.66,23.04,29.5,True,max_30m,33.81,True,True
+hk_midlevels,hk/306495,Caine Hill,Hong Kong,23.0,True,dtm5_to_30m,4,14.08,13.93,10.89,12.42,12,24.33,16.53,11.99,12.9,False,max_30m,13.93,False,False
+hk_midlevels,hk/307285,PEAK GARDENS,Hong Kong,,False,dtm5_to_30m,4,17.89,19.27,14.29,15.48,8,26.94,29.46,17.2,19.83,False,max_30m,19.27,False,False
+hk_midlevels,hk/307550,,Hong Kong,,False,dtm5_to_30m,4,31.17,31.62,28.91,26.35,11,38.79,37.07,31.48,27.61,False,max_30m,31.62,True,True
+hk_midlevels,hk/307601,May Tower II,Hong Kong,26.0,True,dtm5_to_30m,5,28.64,26.41,25.48,22.64,14,31.31,31.51,24.24,24.23,False,max_30m,26.41,True,False
+hk_midlevels,hk/308915,Wai Yan Court,Hong Kong,25.0,True,dtm5_to_30m,4,22.95,17.22,18.26,14.13,12,24.17,17.22,16.66,10.53,False,max_30m,17.22,False,False
+hk_midlevels,hk/308919,,Hong Kong,,False,dtm5_to_30m,3,10.44,16.27,5.86,12.06,9,10.44,20.73,5.71,13.49,False,max_30m,16.27,False,False
+hk_midlevels,hk/308925,,Hong Kong,,False,dtm5_to_30m,4,14.72,18.19,10.25,12.23,11,14.78,18.19,10.73,11.21,False,max_30m,18.19,False,False
+hk_midlevels,hk/309238,RAIMONDI COLLEGE,Hong Kong,11.0,False,dtm5_to_30m,4,29.92,18.22,23.08,10.82,12,29.92,30.77,21.31,17.48,False,max_30m,18.22,False,False
+hk_midlevels,hk/310846,,Hong Kong,4.0,False,dtm5_to_30m,6,20.18,16.53,12.3,13.0,13,24.33,16.53,12.05,12.81,False,max_30m,16.53,False,False
+hk_midlevels,hk/312066,Haystack,Hong Kong,,False,dtm5_to_30m,8,15.85,13.95,10.19,8.27,14,17.89,21.72,11.5,11.42,False,max_30m,13.95,False,False
+hk_midlevels,hk/312072,,Hong Kong,,False,dtm5_to_30m,4,15.85,12.45,10.56,6.73,10,17.89,13.95,10.91,9.23,False,max_30m,12.45,False,False
+hk_midlevels,hk/312575,,Hong Kong,4.0,False,dtm5_to_30m,6,12.07,20.81,7.86,14.75,11,15.85,23.77,8.68,15.74,False,max_30m,20.81,False,False
+hk_midlevels,hk/312576,,Hong Kong,,False,dtm5_to_30m,7,14.69,20.81,10.08,13.5,13,14.69,23.77,9.12,14.06,False,max_30m,20.81,False,False
+hk_midlevels,hk/313788,ELEGANT GARDEN,Hong Kong,,False,dtm5_to_30m,4,18.47,35.3,14.76,31.39,9,22.33,35.3,15.44,29.73,False,max_30m,35.3,True,True
+hk_midlevels,hk/317697,,Hong Kong,,False,dtm5_to_30m,9,37.97,39.88,28.69,35.34,19,38.4,40.25,30.61,36.16,False,max_30m,39.88,True,True
+hk_midlevels,hk/317698,,Hong Kong,11.0,False,dtm5_to_30m,8,37.97,39.88,27.61,35.14,12,37.97,39.88,28.41,35.48,False,max_30m,39.88,True,True
+hk_midlevels,hk/318117,The Unit Soho,Hong Kong,23.0,True,dtm5_to_30m,5,22.18,10.62,20.52,9.68,11,22.18,12.43,18.53,10.0,False,max_30m,10.62,False,False
+hk_midlevels,hk/318437,,Hong Kong,,False,dtm5_to_30m,4,27.84,31.49,26.83,27.15,9,28.56,36.54,26.81,27.67,False,max_30m,31.49,True,True
+hk_midlevels,hk/319261,Seymour,Hong Kong,50.0,True,dtm5_to_30m,8,38.32,19.45,30.18,15.7,15,38.32,19.45,29.88,14.11,False,max_30m,19.45,False,False
+hk_midlevels,hk/319262,SEYMOUR,Hong Kong,,False,dtm5_to_30m,8,38.32,17.61,31.7,13.99,16,38.32,19.45,28.75,14.34,False,max_30m,17.61,False,False
+hk_midlevels,hk/319563,Gramercy,Hong Kong,28.0,True,dtm5_to_30m,6,17.21,13.62,10.19,12.85,16,22.74,13.62,12.09,12.16,False,max_30m,13.62,False,False
+hk_midlevels,hk/322016,PEAK GARDENS,Hong Kong,,False,dtm5_to_30m,3,17.89,12.82,14.76,10.26,9,17.89,21.72,13.13,12.84,False,max_30m,12.82,False,False
+hk_midlevels,hk/322038,New Albany Fresh Water P/S Substation,Hong Kong,,False,dtm5_to_30m,4,6.01,22.74,4.12,18.35,10,14.62,25.69,7.07,19.81,False,max_30m,22.74,False,False
+hk_midlevels,hk/322046,MOTHER'S CHOICE,Hong Kong,,False,dtm5_to_30m,5,30.73,31.18,27.19,25.78,9,31.32,31.18,25.66,23.66,True,max_30m,31.18,True,True
+hk_midlevels,hk/322226,,Hong Kong,,False,dtm5_to_30m,4,31.48,31.22,22.5,20.81,11,40.72,38.85,25.3,22.99,True,max_30m,31.22,True,True
+hk_midlevels,hk/324575,,Hong Kong,2.0,False,dtm5_to_30m,5,22.18,10.62,20.52,9.68,12,22.45,12.43,18.85,10.18,False,max_30m,10.62,False,False
+hk_midlevels,hk/325805,Minicentral,Hong Kong,12.0,False,dtm5_to_30m,5,16.31,19.99,11.74,15.12,13,17.04,19.99,10.52,13.03,False,max_30m,19.99,False,False
+hk_midlevels,hk/327803,Townplace Soho,Hong Kong,27.0,True,dtm5_to_30m,9,28.62,19.17,16.92,11.96,15,28.62,21.68,17.37,12.23,False,max_30m,19.17,False,False
+hk_midlevels,hk/330358,JC Cube,Hong Kong,7.0,False,dtm5_to_30m,6,17.97,16.33,12.26,11.59,14,17.97,20.47,10.05,13.19,False,max_30m,16.33,False,False
+hk_midlevels,hk/337560,Imperial Court Block A,Hong Kong,7.0,False,dtm5_to_30m,6,21.91,30.44,16.37,20.46,12,25.07,30.44,16.31,19.46,False,max_30m,30.44,True,True
+hk_midlevels,hk/337690,Canassian Missions,Hong Kong,14.0,False,dtm5_to_30m,8,24.55,13.42,16.1,11.29,15,30.44,15.97,17.25,11.84,False,max_30m,13.42,False,False
+hk_midlevels,hk/337692,Sacred Heart Canossian College of Commerce,Hong Kong,12.0,False,dtm5_to_30m,8,22.45,13.42,16.11,12.34,17,23.95,13.42,17.95,11.14,False,max_30m,13.42,False,False
+hk_midlevels,hk/337697,Catholic Diocese Centre,Hong Kong,16.0,False,dtm5_to_30m,8,21.31,19.17,12.29,14.55,17,25.51,21.68,13.55,14.14,False,max_30m,19.17,False,False
+hk_midlevels,hk/337698,Parish Office Building,Hong Kong,5.0,False,dtm5_to_30m,4,25.51,12.1,17.1,9.02,14,28.62,19.17,18.28,10.85,False,max_30m,12.1,False,False
+hk_midlevels,hk/337701,Caritas House,Hong Kong,10.0,False,dtm5_to_30m,8,15.26,22.57,13.15,14.11,17,28.51,24.64,14.19,15.15,False,max_30m,22.57,False,False
+hk_midlevels,hk/337809,Elegant Garden Block B,Hong Kong,21.0,True,dtm5_to_30m,6,18.47,35.3,12.84,29.01,14,22.33,37.34,12.26,28.91,False,max_30m,35.3,True,True
+hk_midlevels,hk/337811,Caritas House,Hong Kong,11.0,False,dtm5_to_30m,8,21.57,24.64,14.74,15.11,18,29.92,30.77,17.67,15.93,False,max_30m,24.64,False,False
+hk_midlevels,hk/337812,Elegant Garden Block A,Hong Kong,21.0,True,dtm5_to_30m,6,18.47,35.3,13.07,27.56,11,18.47,37.34,12.04,27.12,False,max_30m,35.3,True,True
+hk_midlevels,hk/337814,Pearl Gardens Block E,Hong Kong,21.0,True,dtm5_to_30m,6,27.61,40.06,23.26,35.92,13,27.61,40.06,20.84,35.52,False,max_30m,40.06,True,True
+hk_midlevels,hk/337815,Pearl Gardens Block F,Hong Kong,20.0,True,dtm5_to_30m,6,27.61,40.06,22.36,36.98,11,35.52,40.06,22.75,36.26,False,max_30m,40.06,True,True
+hk_midlevels,hk/337817,Pearl Gardens Block C,Hong Kong,22.0,True,dtm5_to_30m,6,26.01,37.36,19.87,33.68,13,26.53,40.06,18.95,33.71,False,max_30m,37.36,True,True
+hk_midlevels,hk/337818,Pearl Gardens Block D,Hong Kong,20.0,True,dtm5_to_30m,4,22.67,37.36,21.35,34.42,13,27.61,40.06,20.95,34.63,False,max_30m,37.36,True,True
+hk_midlevels,hk/337819,Pearl Gardens Block B,Hong Kong,20.0,True,dtm5_to_30m,6,26.01,35.3,19.62,32.1,14,26.85,38.6,19.33,32.84,False,max_30m,35.3,True,True
+hk_midlevels,hk/337916,Pearl Gardens Block A,Hong Kong,21.0,True,dtm5_to_30m,7,26.01,35.79,17.14,32.05,14,26.85,38.6,18.95,32.54,False,max_30m,35.79,True,True
+hk_midlevels,hk/337920,Dynasty Court Tower 2,Hong Kong,46.0,True,dtm5_to_30m,7,20.2,29.07,16.44,14.57,14,20.91,30.21,15.21,20.34,False,max_30m,29.07,True,False
+hk_midlevels,hk/337921,Dynasty Court Tower 1,Hong Kong,41.0,True,dtm5_to_30m,8,17.51,29.71,12.65,19.09,13,20.2,29.71,13.59,17.43,False,max_30m,29.71,True,False
+hk_midlevels,hk/337922,,Hong Kong,2.0,False,dtm5_to_30m,6,35.04,25.74,28.12,21.43,14,49.56,36.12,31.69,26.47,False,max_30m,25.74,True,False
+hk_midlevels,hk/337923,,Hong Kong,2.0,False,dtm5_to_30m,6,35.04,29.78,26.77,23.65,15,49.56,31.62,30.19,26.24,False,max_30m,29.78,True,False
+hk_midlevels,hk/338349,,Hong Kong,20.0,True,dtm5_to_30m,8,31.33,21.18,21.49,13.03,15,31.33,23.23,19.11,14.44,False,max_30m,21.18,False,False
+hk_midlevels,hk/338364,,Hong Kong,,False,dtm5_to_30m,4,31.33,21.18,24.42,15.81,10,31.33,23.23,20.18,16.41,False,max_30m,21.18,False,False
+hk_midlevels,hk/341295,,Hong Kong,23.0,True,dtm5_to_30m,4,25.03,12.2,18.15,10.02,13,25.03,21.58,15.96,12.8,False,max_30m,12.2,False,False
+hk_midlevels,hk/341935,,Hong Kong,,False,dtm5_to_30m,6,28.51,13.62,17.11,11.48,13,34.26,14.01,16.54,12.16,False,max_30m,13.62,False,False
+hk_midlevels,hk/341936,,Hong Kong,,False,dtm5_to_30m,4,28.51,12.26,18.17,11.2,11,35.47,14.01,22.42,11.5,False,max_30m,12.26,False,False
+pg_tanjung_bungah,way/261052526,Sea Range Tower,Penang,12.0,False,fabdem,9,16.65,,13.27,,21,20.17,,12.8,,,max_30m,16.65,False,False
+pg_tanjung_bungah,way/261052846,Seaview Garden,Penang,17.0,False,fabdem,20,25.69,,19.51,,34,25.69,,17.04,,,max_30m,25.69,True,False
+pg_tanjung_bungah,way/265911881,Masjid Terapung Pulau Pinang,Penang,,False,fabdem,11,2.52,,1.57,,22,3.82,,1.69,,,max_30m,2.52,False,False
+pg_tanjung_bungah,way/265911884,,Penang,,False,fabdem,9,27.55,,19.01,,18,27.55,,17.58,,,max_30m,27.55,True,False
+pg_tanjung_bungah,way/265911885,Marina Tower,Penang,23.0,True,fabdem,12,25.42,,13.42,,21,25.42,,12.55,,,max_30m,25.42,True,False
+pg_tanjung_bungah,way/265911886,,Penang,22.0,True,fabdem,9,13.64,,10.0,,18,20.31,,10.82,,,max_30m,13.64,False,False
+pg_tanjung_bungah,way/265911887,Twin Towers Condominium,Penang,22.0,True,fabdem,12,16.93,,12.37,,19,16.93,,11.8,,,max_30m,16.93,False,False
+pg_tanjung_bungah,way/265911888,Mar Vista Block D,Penang,18.0,False,fabdem,10,17.12,,14.76,,15,17.12,,14.11,,,max_30m,17.12,False,False
+pg_tanjung_bungah,way/265911889,Mar Vista Block E,Penang,18.0,False,fabdem,7,16.9,,15.95,,17,17.12,,15.43,,,max_30m,16.9,False,False
+pg_tanjung_bungah,way/265911890,Mar Vista Block F,Penang,15.0,False,fabdem,8,17.71,,16.41,,19,17.71,,16.15,,,max_30m,17.71,False,False
+pg_tanjung_bungah,way/265911891,,Penang,27.0,True,fabdem,6,17.17,,9.78,,14,20.14,,11.16,,,max_30m,17.17,False,False
+pg_tanjung_bungah,way/265911892,,Penang,27.0,True,fabdem,8,10.31,,8.13,,15,13.05,,8.72,,,max_30m,10.31,False,False
+pg_tanjung_bungah,way/265911893,The Straits Regency,Penang,26.0,True,fabdem,11,28.81,,13.38,,20,28.97,,13.73,,,max_30m,28.81,True,False
+pg_tanjung_bungah,way/265911894,,Penang,20.0,True,fabdem,8,6.5,,3.98,,17,8.05,,4.02,,,max_30m,6.5,False,False
+pg_tanjung_bungah,way/265911895,,Penang,,False,fabdem,9,4.22,,3.04,,18,4.57,,2.76,,,max_30m,4.22,False,False
+pg_tanjung_bungah,way/265911896,,Penang,12.0,False,fabdem,11,5.43,,3.17,,18,5.43,,2.85,,,max_30m,5.43,False,False
+pg_tanjung_bungah,way/265911897,,Penang,,False,fabdem,12,5.43,,3.24,,22,5.43,,2.53,,,max_30m,5.43,False,False
+pg_tanjung_bungah,way/265911898,,Penang,12.0,False,fabdem,7,5.43,,3.3,,16,5.43,,2.82,,,max_30m,5.43,False,False
+pg_tanjung_bungah,way/265911899,,Penang,,False,fabdem,8,5.43,,3.17,,17,5.43,,3.3,,,max_30m,5.43,False,False
+pg_tanjung_bungah,way/265911900,,Penang,16.0,False,fabdem,18,7.36,,3.93,,30,7.36,,3.51,,,max_30m,7.36,False,False
+pg_tanjung_bungah,way/265911901,,Penang,16.0,False,fabdem,8,7.36,,5.0,,17,7.36,,4.39,,,max_30m,7.36,False,False
+pg_tanjung_bungah,way/265911905,,Penang,5.0,False,fabdem,19,9.64,,4.11,,30,9.82,,4.49,,,max_30m,9.64,False,False
+pg_tanjung_bungah,way/265911906,,Penang,21.0,True,fabdem,8,2.03,,0.97,,14,4.63,,1.51,,,max_30m,2.03,False,False
+pg_tanjung_bungah,way/265911907,,Penang,21.0,True,fabdem,8,11.01,,4.32,,16,15.13,,6.34,,,max_30m,11.01,False,False
+pg_tanjung_bungah,way/271050261,,Penang,,False,fabdem,12,9.64,,6.34,,22,9.64,,5.61,,,max_30m,9.64,False,False
+pg_tanjung_bungah,way/271050262,,Penang,,False,fabdem,10,9.64,,7.69,,19,9.64,,7.09,,,max_30m,9.64,False,False
+pg_tanjung_bungah,way/271050263,,Penang,,False,fabdem,9,7.84,,4.5,,20,7.84,,4.4,,,max_30m,7.84,False,False
+pg_tanjung_bungah,way/271050264,,Penang,16.0,False,fabdem,14,7.36,,4.1,,23,7.36,,3.66,,,max_30m,7.36,False,False
+pg_tanjung_bungah,way/271050265,,Penang,,False,fabdem,7,4.65,,2.96,,14,5.61,,3.06,,,max_30m,4.65,False,False
+pg_tanjung_bungah,way/271050266,,Penang,,False,fabdem,11,5.09,,2.95,,19,5.09,,3.15,,,max_30m,5.09,False,False
+pg_tanjung_bungah,way/271050268,,Penang,5.0,False,fabdem,12,15.51,,9.54,,19,22.47,,8.79,,,max_30m,15.51,False,False
+pg_tanjung_bungah,way/271050269,,Penang,5.0,False,fabdem,8,10.47,,6.76,,19,13.75,,6.96,,,max_30m,10.47,False,False
+pg_tanjung_bungah,way/271050270,Mar Vista Block C,Penang,18.0,False,fabdem,8,16.55,,15.23,,14,17.31,,15.32,,,max_30m,16.55,False,False
+pg_tanjung_bungah,way/271050271,Mar Vista Block B,Penang,18.0,False,fabdem,6,16.17,,13.28,,14,16.17,,13.24,,,max_30m,16.17,False,False
+pg_tanjung_bungah,way/271050272,Mar Vista Block A,Penang,18.0,False,fabdem,7,13.91,,11.39,,13,14.12,,11.63,,,max_30m,13.91,False,False
+pg_tanjung_bungah,way/271050273,Mar Vista Resort,Penang,18.0,False,fabdem,12,14.43,,11.86,,20,16.17,,11.64,,,max_30m,14.43,False,False
+pg_tanjung_bungah,way/271055726,,Penang,,False,fabdem,6,15.97,,11.57,,12,15.97,,11.27,,,max_30m,15.97,False,False
+pg_tanjung_bungah,way/271055727,,Penang,,False,fabdem,7,13.62,,9.14,,13,15.38,,9.06,,,max_30m,13.62,False,False
+pg_tanjung_bungah,way/271055728,Pusat Kegiatan Sukan Air,Penang,,False,fabdem,8,7.95,,5.28,,15,9.98,,6.38,,,max_30m,7.95,False,False
+pg_tanjung_bungah,way/271055729,,Penang,,False,fabdem,5,9.2,,5.6,,13,11.58,,6.52,,,max_30m,9.2,False,False
+pg_tanjung_bungah,way/271055731,,Penang,,False,fabdem,6,9.57,,4.94,,10,9.77,,5.82,,,max_30m,9.57,False,False
+pg_tanjung_bungah,way/275640039,,Penang,,False,fabdem,11,9.39,,4.65,,24,10.47,,5.31,,,max_30m,9.39,False,False
+pg_tanjung_bungah,way/275641902,,Penang,20.0,True,fabdem,10,15.2,,10.25,,15,20.04,,10.31,,,max_30m,15.2,False,False
+pg_tanjung_bungah,way/275641903,,Penang,,False,fabdem,17,15.78,,7.43,,34,30.02,,10.21,,,max_30m,15.78,False,False
+pg_tanjung_bungah,way/275641905,,Penang,,False,fabdem,21,13.64,,7.67,,33,13.64,,8.01,,,max_30m,13.64,False,False
+pg_tanjung_bungah,way/275641907,,Penang,,False,fabdem,11,10.44,,6.61,,20,31.56,,10.03,,,max_30m,10.44,False,False
+pg_tanjung_bungah,way/275641909,,Penang,,False,fabdem,18,21.92,,10.33,,25,35.33,,13.71,,,max_30m,21.92,False,False
+pg_tanjung_bungah,way/275641911,,Penang,,False,fabdem,13,10.66,,7.62,,21,14.67,,8.56,,,max_30m,10.66,False,False
+pg_tanjung_bungah,way/275641913,Surin Condominium,Penang,28.0,True,fabdem,26,25.1,,13.55,,41,32.42,,14.74,,,max_30m,25.1,True,False
+pg_tanjung_bungah,way/275641915,,Penang,,False,fabdem,6,9.44,,6.88,,10,11.75,,7.51,,,max_30m,9.44,False,False
+pg_tanjung_bungah,way/275641917,,Penang,,False,fabdem,14,13.01,,5.78,,21,13.01,,5.63,,,max_30m,13.01,False,False
+pg_tanjung_bungah,way/275641919,,Penang,,False,fabdem,19,16.07,,4.75,,30,17.59,,5.66,,,max_30m,16.07,False,False
+pg_tanjung_bungah,way/275641921,,Penang,,False,fabdem,31,23.49,,8.94,,43,29.16,,9.98,,,max_30m,23.49,False,False
+pg_tanjung_bungah,way/275641923,,Penang,,False,fabdem,17,5.82,,3.39,,27,5.82,,3.43,,,max_30m,5.82,False,False
+pg_tanjung_bungah,way/275641925,,Penang,,False,fabdem,32,5.07,,3.44,,44,6.94,,3.54,,,max_30m,5.07,False,False
+pg_tanjung_bungah,way/275641927,,Penang,,False,fabdem,9,5.75,,4.17,,19,5.82,,3.85,,,max_30m,5.75,False,False
+pg_tanjung_bungah,way/458050635,Shamrock Beach Villa 20,Penang,,False,fabdem,12,14.01,,9.48,,23,19.32,,10.93,,,max_30m,14.01,False,False
+pg_tanjung_bungah,way/458050636,,Penang,,False,fabdem,6,9.54,,7.92,,14,15.01,,9.37,,,max_30m,9.54,False,False
+pg_tanjung_bungah,way/458050637,Shamrock Beach Villa 9 (3 star Hotel),Penang,,False,fabdem,12,14.01,,11.13,,20,16.02,,10.97,,,max_30m,14.01,False,False
+pg_tanjung_bungah,way/458050638,Shamrock Boutique Villa (4star Hotel),Penang,,False,fabdem,9,14.03,,11.81,,16,16.16,,12.58,,,max_30m,14.03,False,False
+pg_tanjung_bungah,way/458050640,Rumah Teres,Penang,,False,fabdem,19,14.67,,10.72,,29,17.31,,10.91,,,max_30m,14.67,False,False
+pg_tanjung_bungah,way/458050641,Rumah Teres,Penang,,False,fabdem,18,17.31,,13.45,,32,17.31,,13.04,,,max_30m,17.31,False,False
+pg_tanjung_bungah,way/576639723,,Penang,,False,fabdem,7,3.49,,2.31,,13,4.22,,2.98,,,max_30m,3.49,False,False
+pg_tanjung_bungah,way/576639724,,Penang,,False,fabdem,7,5.82,,4.84,,15,5.82,,4.14,,,max_30m,5.82,False,False
+pg_tanjung_bungah,way/632100570,,Penang,,False,fabdem,6,42.19,,35.09,,13,42.19,,29.05,,,max_30m,42.19,True,True
+pg_tanjung_bungah,way/632100571,,Penang,,False,fabdem,6,33.75,,22.37,,12,38.8,,22.09,,,max_30m,33.75,True,True
+pg_tanjung_bungah,way/632100572,,Penang,,False,fabdem,6,38.8,,23.33,,14,40.84,,24.85,,,max_30m,38.8,True,True
+pg_tanjung_bungah,way/632100573,,Penang,,False,fabdem,24,38.54,,26.62,,40,38.82,,25.86,,,max_30m,38.54,True,True
+pg_tanjung_bungah,way/783094076,,Penang,,False,fabdem,21,5.49,,3.58,,31,5.75,,3.68,,,max_30m,5.49,False,False
+pg_tanjung_bungah,way/783094408,,Penang,,False,fabdem,10,5.53,,3.63,,16,5.53,,3.67,,,max_30m,5.53,False,False
+pg_tanjung_bungah,way/783094409,,Penang,,False,fabdem,11,12.73,,5.73,,17,16.07,,7.0,,,max_30m,12.73,False,False
+pg_tanjung_bungah,way/783094410,,Penang,,False,fabdem,9,9.44,,6.15,,15,13.01,,7.06,,,max_30m,9.44,False,False
+pg_tanjung_bungah,way/840719212,,Penang,,False,fabdem,11,10.86,,7.17,,19,32.94,,10.73,,,max_30m,10.86,False,False
+pg_tanjung_bungah,way/840719213,Shamrock Beach 21,Penang,,False,fabdem,10,14.01,,11.93,,20,16.16,,11.32,,,max_30m,14.01,False,False
+pg_tanjung_bungah,way/1151384423,Kim Sua Tua Pek Kong,Penang,,False,fabdem,4,15.37,,11.63,,9,21.2,,12.09,,,max_30m,15.37,False,False
+pg_tanjung_bungah,way/1365529509,,Penang,,False,fabdem,9,9.39,,4.27,,16,9.39,,4.6,,,max_30m,9.39,False,False
+pg_tanjung_bungah,way/1365529510,,Penang,,False,fabdem,7,13.25,,6.85,,13,16.42,,6.99,,,max_30m,13.25,False,False
+pg_tanjung_bungah,way/1452440313,Delite Guest House 03 @ Shamrock Beach,Penang,,False,fabdem,12,19.32,,10.91,,24,19.32,,11.32,,,max_30m,19.32,False,False
+pg_tanjung_bungah,way/1454263749,,Penang,,False,fabdem,5,8.05,,5.59,,13,9.39,,6.02,,,max_30m,8.05,False,False
+pg_tanjung_bungah,way/1454263785,,Penang,,False,fabdem,7,5.28,,3.5,,13,5.93,,4.08,,,max_30m,5.28,False,False
+pg_tanjung_bungah,way/1454263787,,Penang,,False,fabdem,7,8.05,,5.11,,13,8.05,,5.19,,,max_30m,8.05,False,False
+pg_paya_terubong,way/263774524,,Penang,7.0,False,fabdem,39,29.52,,16.71,,53,33.43,,16.54,,,max_30m,29.52,True,False
+pg_paya_terubong,way/263774532,,Penang,16.0,False,fabdem,8,11.58,,8.11,,21,12.56,,7.77,,,max_30m,11.58,False,False
+pg_paya_terubong,way/263774533,,Penang,21.0,True,fabdem,7,11.08,,9.13,,16,12.93,,8.19,,,max_30m,11.08,False,False
+pg_paya_terubong,way/263775784,,Penang,6.0,False,fabdem,8,1.3,,0.67,,16,6.02,,1.16,,,max_30m,1.3,False,False
+pg_paya_terubong,way/263775785,,Penang,6.0,False,fabdem,9,1.39,,0.71,,16,6.81,,1.52,,,max_30m,1.39,False,False
+pg_paya_terubong,way/263776372,Goldhill Complex,Penang,5.0,False,fabdem,9,4.49,,1.99,,18,5.38,,2.06,,,max_30m,4.49,False,False
+pg_paya_terubong,way/263776381,,Penang,13.0,False,fabdem,10,8.53,,5.37,,18,9.9,,5.57,,,max_30m,8.53,False,False
+pg_paya_terubong,way/263776385,Block 7,Penang,16.0,False,fabdem,10,12.72,,9.19,,23,17.6,,9.53,,,max_30m,12.72,False,False
+pg_paya_terubong,way/263776387,Block 3,Penang,10.0,False,fabdem,9,12.0,,7.74,,15,13.08,,8.73,,,max_30m,12.0,False,False
+pg_paya_terubong,way/263776466,,Penang,31.0,True,fabdem,8,12.04,,10.39,,15,18.05,,11.46,,,max_30m,12.04,False,False
+pg_paya_terubong,way/276665895,,Penang,,False,fabdem,9,32.84,,22.82,,11,32.84,,22.1,,,max_30m,32.84,True,True
+pg_paya_terubong,way/276665896,,Penang,,False,fabdem,6,7.63,,5.93,,14,9.83,,6.95,,,max_30m,7.63,False,False
+pg_paya_terubong,way/276665897,,Penang,,False,fabdem,10,9.04,,5.44,,21,13.47,,6.42,,,max_30m,9.04,False,False
+pg_paya_terubong,way/276665898,,Penang,,False,fabdem,4,7.63,,6.04,,9,9.83,,6.91,,,max_30m,7.63,False,False
+pg_paya_terubong,way/276665899,,Penang,,False,fabdem,15,9.04,,5.35,,21,13.13,,6.49,,,max_30m,9.04,False,False
+pg_paya_terubong,way/276665900,,Penang,,False,fabdem,12,12.58,,6.03,,26,13.13,,6.33,,,max_30m,12.58,False,False
+pg_paya_terubong,way/276665901,,Penang,,False,fabdem,11,12.58,,6.15,,18,12.58,,5.99,,,max_30m,12.58,False,False
+pg_paya_terubong,way/276665902,,Penang,,False,fabdem,10,12.58,,5.98,,22,12.58,,6.04,,,max_30m,12.58,False,False
+pg_paya_terubong,way/276665903,,Penang,,False,fabdem,10,12.56,,6.03,,20,12.58,,6.21,,,max_30m,12.56,False,False
+pg_paya_terubong,way/276665904,,Penang,,False,fabdem,4,5.08,,3.88,,12,8.04,,4.57,,,max_30m,5.08,False,False
+pg_paya_terubong,way/276665907,Surau Al Mutaqqin,Penang,,False,fabdem,6,2.79,,0.93,,12,9.49,,1.89,,,max_30m,2.79,False,False
+pg_paya_terubong,way/276665910,,Penang,,False,fabdem,12,14.4,,3.9,,21,28.48,,7.28,,,max_30m,14.4,False,False
+pg_paya_terubong,way/400735547,EcoWorld Gallery,Penang,,False,fabdem,11,36.38,,21.5,,20,38.48,,23.61,,,max_30m,36.38,True,True
+pg_paya_terubong,way/587444394,,Penang,23.0,True,fabdem,9,14.59,,6.12,,17,18.57,,7.16,,,max_30m,14.59,False,False
+pg_paya_terubong,way/587444407,Pasar & Kompleks Makanan Taman Terubong Jaya,Penang,3.0,False,fabdem,13,8.86,,6.2,,27,16.18,,7.21,,,max_30m,8.86,False,False
+pg_paya_terubong,way/587444408,Eco Terraces,Penang,33.0,True,fabdem,15,37.66,,26.79,,30,37.92,,27.64,,,max_30m,37.66,True,True
+pg_paya_terubong,way/587444414,,Penang,23.0,True,fabdem,11,27.58,,20.32,,20,29.79,,21.86,,,max_30m,27.58,True,False
+pg_paya_terubong,way/587444415,Grand View Height,Penang,21.0,True,fabdem,9,31.11,,26.67,,18,33.38,,26.42,,,max_30m,31.11,True,True
+pg_paya_terubong,way/647445757,,Penang,,False,fabdem,7,26.78,,13.88,,14,31.87,,16.6,,,max_30m,26.78,True,False
+pg_paya_terubong,way/679511164,Petronas,Penang,,False,fabdem,8,19.6,,13.19,,16,23.1,,12.45,,,max_30m,19.6,False,False
+pg_paya_terubong,way/679511166,,Penang,,False,fabdem,9,15.07,,6.41,,21,28.79,,8.54,,,max_30m,15.07,False,False
+pg_paya_terubong,way/679511168,,Penang,,False,fabdem,10,28.79,,10.39,,18,28.79,,10.06,,,max_30m,28.79,True,False
+pg_paya_terubong,way/679511169,,Penang,,False,fabdem,10,28.79,,19.46,,22,29.33,,16.73,,,max_30m,28.79,True,False
+pg_paya_terubong,way/679511172,,Penang,,False,fabdem,8,31.87,,21.8,,15,31.87,,23.81,,,max_30m,31.87,True,True
+pg_paya_terubong,way/679511173,,Penang,,False,fabdem,7,31.87,,27.38,,12,31.87,,27.32,,,max_30m,31.87,True,True
+pg_paya_terubong,way/816371114,,Penang,3.0,False,fabdem,20,11.08,,5.72,,32,12.93,,5.88,,,max_30m,11.08,False,False
+pg_paya_terubong,way/991902580,,Penang,,False,fabdem,7,15.08,,12.78,,14,15.68,,12.64,,,max_30m,15.08,False,False
+pg_paya_terubong,way/991902581,,Penang,,False,fabdem,7,22.4,,14.85,,14,24.49,,16.6,,,max_30m,22.4,False,False
+pg_paya_terubong,way/991902624,,Penang,,False,fabdem,6,1.16,,0.88,,13,2.75,,1.23,,,max_30m,1.16,False,False
+pg_paya_terubong,way/992097038,,Penang,10.0,False,fabdem,4,11.09,,9.55,,10,12.0,,7.71,,,max_30m,11.09,False,False
+pg_paya_terubong,way/1018461904,,Penang,21.0,True,fabdem,9,9.61,,6.31,,17,11.08,,6.47,,,max_30m,9.61,False,False
+pg_paya_terubong,way/1018461905,,Penang,21.0,True,fabdem,10,8.48,,3.49,,15,9.41,,4.01,,,max_30m,8.48,False,False
+pg_paya_terubong,way/1018461933,Blok 2,Penang,12.0,False,fabdem,9,28.53,,22.45,,18,28.53,,21.15,,,max_30m,28.53,True,False
+pg_paya_terubong,way/1018461935,Blok 4,Penang,8.0,False,fabdem,8,25.12,,20.04,,17,27.56,,17.57,,,max_30m,25.12,True,False
+pg_paya_terubong,way/1018461936,,Penang,12.0,False,fabdem,4,25.93,,21.73,,9,27.56,,20.73,,,max_30m,25.93,True,False
+pg_paya_terubong,way/1028942392,,Penang,2.0,False,fabdem,12,10.13,,3.56,,23,16.54,,5.1,,,max_30m,10.13,False,False
+pg_paya_terubong,way/1028942393,,Penang,2.0,False,fabdem,12,6.56,,2.4,,24,8.28,,4.01,,,max_30m,6.56,False,False
+pg_paya_terubong,way/1029932997,,Penang,23.0,True,fabdem,10,24.49,,20.27,,20,27.58,,20.35,,,max_30m,24.49,False,False
+pg_paya_terubong,way/1029933003,,Penang,31.0,True,fabdem,8,20.59,,13.82,,18,24.53,,14.1,,,max_30m,20.59,False,False
+pg_paya_terubong,way/1036821705,Mesra,Penang,,False,fabdem,5,19.6,,13.22,,12,23.1,,12.67,,,max_30m,19.6,False,False
+pg_paya_terubong,way/1204258035,,Penang,,False,fabdem,8,8.68,,6.08,,18,9.91,,5.29,,,max_30m,8.68,False,False
+pg_paya_terubong,relation/13313390,Blok 9,Penang,16.0,False,fabdem,11,13.62,,11.62,,20,15.77,,11.75,,,max_30m,13.62,False,False
+pg_paya_terubong,relation/13313392,Blok 18,Penang,16.0,False,fabdem,12,15.98,,10.68,,20,20.44,,11.15,,,max_30m,15.98,False,False
+pg_paya_terubong,relation/13313393,Blok 20,Penang,16.0,False,fabdem,11,16.97,,11.0,,21,19.79,,10.98,,,max_30m,16.97,False,False
+pg_paya_terubong,relation/13316278,Blok 11A,Penang,16.0,False,fabdem,11,8.14,,6.77,,20,10.16,,6.75,,,max_30m,8.14,False,False
+pg_paya_terubong,relation/13316279,Blok 11,Penang,16.0,False,fabdem,11,12.71,,8.43,,20,13.96,,9.12,,,max_30m,12.71,False,False
+pg_paya_terubong,relation/13316280,Blok 15,Penang,5.0,False,fabdem,12,13.96,,11.44,,19,13.96,,10.71,,,max_30m,13.96,False,False
+pg_paya_terubong,relation/13316281,Blok 17,Penang,5.0,False,fabdem,11,13.96,,8.87,,21,13.96,,8.76,,,max_30m,13.96,False,False
+pg_paya_terubong,relation/13316282,Blok 21,Penang,5.0,False,fabdem,11,12.47,,7.95,,19,13.96,,7.99,,,max_30m,12.47,False,False
+pg_paya_terubong,relation/13316283,Blok 19,Penang,5.0,False,fabdem,11,12.71,,9.34,,20,13.96,,9.36,,,max_30m,12.71,False,False
+pg_paya_terubong,relation/13316284,Blok 23,Penang,5.0,False,fabdem,10,5.52,,2.71,,21,5.52,,2.52,,,max_30m,5.52,False,False
+pg_paya_terubong,relation/13316285,Blok 25,Penang,5.0,False,fabdem,9,4.2,,2.74,,19,4.26,,2.67,,,max_30m,4.2,False,False
+pg_paya_terubong,relation/13316286,Blok 27,Penang,5.0,False,fabdem,10,3.88,,2.0,,21,6.13,,2.73,,,max_30m,3.88,False,False
+pg_paya_terubong,relation/13316287,Blok 29,Penang,5.0,False,fabdem,11,3.88,,1.8,,20,5.74,,2.58,,,max_30m,3.88,False,False
+pg_paya_terubong,relation/13316288,Blok 31,Penang,5.0,False,fabdem,10,6.13,,3.65,,21,6.33,,3.41,,,max_30m,6.13,False,False
+pg_paya_terubong,relation/13316289,Blok 33,Penang,5.0,False,fabdem,10,5.74,,3.94,,21,6.33,,4.26,,,max_30m,5.74,False,False
+pg_paya_terubong,relation/13316290,Blok 35,Penang,5.0,False,fabdem,11,9.04,,4.54,,22,14.99,,5.64,,,max_30m,9.04,False,False
+pg_paya_terubong,relation/13316291,Blok 37,Penang,5.0,False,fabdem,10,11.79,,5.66,,21,19.24,,7.55,,,max_30m,11.79,False,False
+pg_paya_terubong,relation/13316292,Blok 47,Penang,5.0,False,fabdem,16,13.47,,6.86,,25,16.24,,8.08,,,max_30m,13.47,False,False
+pg_paya_terubong,relation/13316293,,Penang,,False,fabdem,15,10.93,,6.42,,19,13.47,,6.6,,,max_30m,10.93,False,False
+pg_paya_terubong,relation/13316294,Blok 39,Penang,5.0,False,fabdem,10,13.2,,8.77,,26,24.77,,10.16,,,max_30m,13.2,False,False
+pg_paya_terubong,relation/13316295,Blok 41,Penang,5.0,False,fabdem,8,24.77,,16.26,,20,26.61,,15.66,,,max_30m,24.77,False,False
+pg_paya_terubong,relation/13316296,Block 5,Penang,10.0,False,fabdem,8,12.0,,9.61,,15,13.08,,8.54,,,max_30m,12.0,False,False
+pg_paya_terubong,relation/13637014,,Penang,26.0,True,fabdem,21,28.11,,15.52,,33,33.43,,16.16,,,max_30m,28.11,True,False
+pg_paya_terubong,relation/13637015,,Penang,26.0,True,fabdem,23,29.52,,16.47,,34,30.51,,16.14,,,max_30m,29.52,True,False

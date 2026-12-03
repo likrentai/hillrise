@@ -1,0 +1,4 @@
+box,ground_model,measure,buildings,high_rise,high_rise_ge25,share_ge25,high_rise_ge30,share_ge30,median_ground_slope_high_rise
+hk_midlevels,dtm5_to_30m,max_30m,1103,222,72,0.324,40,0.18,20.4
+pg_tanjung_bungah,fabdem,max_30m,81,11,3,0.273,0,0.0,15.2
+pg_paya_terubong,fabdem,max_30m,75,12,5,0.417,2,0.167,22.5

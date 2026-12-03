@@ -1,0 +1,5 @@
+ground,cells,mean_fabdem_minus_dtm_m,slope_correlation,mean_slope_fabdem,mean_slope_dtm
+all land,1749,4.9,0.75,22.7,24.0
+clean,858,-3.1,0.8,21.9,23.7
+left in,370,42.7,-0.01,15.7,15.3
+trees,146,-25.7,0.59,36.5,38.8

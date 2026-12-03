@@ -1,0 +1,53 @@
+id,name,storeys,status,source,note
+way/275641913,Surin Condominium,28,checked,penang-traveltips.com/condos/surin.htm; starproperty.my insight 2758 (2 blocks of 28),One OSM outline covers both towers and podium
+way/265911893,The Straits Regency,26,checked,penang-traveltips.com/the-straits-regency.htm; edgeprop.my condo 16364 (1 block of 26),
+way/265911887,Twin Towers Condominium,22,checked,"penang-traveltips.com/condos/twin-towers-tanjung-bungah.htm; starproperty.my insight 245 (2 blocks of 22, shared podium)",One OSM outline covers the northern tower only; the southern tower is way/265911886
+way/265911885,Marina Tower,23,checked,starproperty.my insight 236 (two 23-storey blocks and one 5-storey block); penang-traveltips says one 6 and one 23,Assumed to be a 23-storey block; which OSM outline is which block still to be confirmed on imagery
+way/271050272,Mar Vista Block A,18,max_only,"starproperty.my insight 242 (3 blocks of 18, 3 blocks of 3)",Block is 18 or 3 storeys; below 20 either way; confirm on imagery for the 3D scene
+way/271050271,Mar Vista Block B,18,max_only,starproperty.my insight 242,Block is 18 or 3 storeys; below 20 either way
+way/271050270,Mar Vista Block C,18,max_only,starproperty.my insight 242,Block is 18 or 3 storeys; below 20 either way
+way/265911888,Mar Vista Block D,18,max_only,starproperty.my insight 242,Block is 18 or 3 storeys; below 20 either way
+way/265911889,Mar Vista Block E,18,max_only,starproperty.my insight 242,Block is 18 or 3 storeys; below 20 either way
+way/271050273,Mar Vista Resort,18,max_only,starproperty.my insight 242,Block is 18 or 3 storeys; below 20 either way
+way/261052846,Seaview Garden,17,conflicting,starproperty.my insight 2754 and propertyguru condo 1628 say 17; penang-traveltips.com/condos/seaview-garden.htm says 21,One OSM outline may cover both blocks (5 and 17); check on imagery; at 21 it would count as high-rise
+way/587444408,Eco Terraces,33,checked,edgeprop.my 13 Jul 2019 handover article (one 33-storey building); The Star 12 Mar 2015 said 32 at launch,
+way/265911900,(Azuria Condominium),16,max_only,penang-traveltips.com/azuria-condominium.htm (16 each); edgeprop.my condo 8809 (10 to 16),Named from the OSM residential area it sits in; below 20 either way
+way/265911901,(Azuria Condominium),16,max_only,as above,
+way/271050264,(Azuria Condominium),16,max_only,as above,
+way/265911896,(Permai Ria Apartment),12,checked,starproperty.my insight 2762 (2 blocks of 12),Named from the OSM residential area it sits in
+way/265911898,(Permai Ria Apartment),12,checked,starproperty.my insight 2762,
+way/265911886,"(Twin Towers Condominium, south block)",22,checked,"starproperty.my insight 245 (2 blocks of 22); identified on Esri World Imagery with OSM outlines, viewed 1 Dec 2026","Second Twin Towers tower, south of way/265911887"
+way/265911892,(Coastal Towers),27,checked,"penang-traveltips.com/coastal-towers.htm (GPS 5.46883, 100.27482; two blocks of 27, 118 m); starproperty.my insight 239 (2 blocks of 27)",Matched by GPS and on imagery
+way/265911891,(Coastal Towers),27,checked,as above,
+way/275641902,(The Waterfront),20,checked,"penang-traveltips.com/the-waterfront.htm (GPS 5.46844, 100.27577; 20 storeys, 68 units); iproperty.com.my building pty_61774 (20 floors)",Matched by GPS and on imagery; exactly at the 20-storey line
+way/265911906,(Leader Garden),21,checked,"penang-traveltips.com/condos/taman-leader.htm (GPS 5.4642, 100.27707); starproperty.my insight 2759 (2 blocks of 21 and 1 block of 5)",Round tower; OSM circle sits about 20 m east of the roof
+way/265911907,(Leader Garden),21,checked,as above,Round tower; OSM circle sits about 20 m east of the roof
+way/265911905,"(Leader Garden, low-rise block)",5,checked,"starproperty.my insight 2759 (1 block of 5); slab on Esri World Imagery with OSM outlines, viewed 1 Dec 2026",Long slab beside the two round towers
+way/1452440313,Delite Guest House 03 @ Shamrock Beach,,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026",row of terrace-type villas
+way/840719213,Shamrock Beach 21,,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026",row of terrace-type villas
+way/458050635,Shamrock Beach Villa 20,,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026",row of terrace-type villas
+way/458050637,Shamrock Beach Villa 9 (3 star Hotel),,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026",row of terrace-type villas
+way/458050638,Shamrock Boutique Villa (4star Hotel),,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026",row of terrace-type villas
+way/271055728,Pusat Kegiatan Sukan Air,,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026","water sports centre, small building at the shore"
+way/271055726,,,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026",small building at the shore near the water sports centre
+way/271050261,,,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026",Tanjung Bungah town shop row
+way/271050262,,,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026",Tanjung Bungah town shop row
+way/271050263,,,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026",Tanjung Bungah town shop row
+way/271050265,,,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026",small shop building
+way/265911897,,,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026",shop row on Jalan Tanjung Bungah
+way/265911899,,,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026",shop row on Jalan Tanjung Bungah
+way/265911895,,,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026",Grand Ocean townhouse row (stepped roof)
+way/576639723,,,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026",flat podium or car park beside the Grand Ocean tower
+way/1365529509,,,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026",house
+way/1454263785,,,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026",small shop building on Jalan Tanjung Bungah
+way/783094408,,,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026",terrace house row
+way/783094409,,,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026",terrace house row
+way/783094410,,,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026",terrace house row
+way/576639724,,,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026",small stepped block
+way/265911884,,,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026","stepped low block south of Marina Tower, probably its 5-storey block"
+way/400735547,EcoWorld Gallery,,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026","sales gallery, single low building"
+relation/13316293,,,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026",long low apartment row beside terrace rows
+way/276665895,,,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026",small building on the hillside
+way/991902580,,,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026","round water tank, grass roof"
+way/991902581,,,low_rise,"Esri World Imagery with OSM outlines, viewed 1 Dec 2026","round water tank, grass roof"
+way/265911894,(1 Grand Ocean),20,checked,"Google Street View from Jalan Tanjung Bungah (panorama qvaMAEjguSdsjocmMwP_WQ), viewed 1 Dec 2026: 20 window rows counted above the podium deck; location from penang-traveltips.com/condos/grand-ocean.htm (GPS 5.46603, 100.27915)","Count of residential floors only; the multi-storey car park podium below the deck is not counted, so 20 is a minimum. No published storey count (propsocial: NIL)"

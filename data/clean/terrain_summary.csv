@@ -1,0 +1,6 @@
+box,model,cells,land_km2,elev_min_m,elev_max_m,slope_mean_deg,slope_p90_deg,share_ge25,share_ge30
+hk_midlevels,fabdem30,1749,1.54,44.7,542.8,22.7,39.1,0.422,0.291
+pg_tanjung_bungah,fabdem30,1268,1.199,0.6,203.3,13.5,27.4,0.14,0.068
+pg_paya_terubong,fabdem30,1568,1.483,29.0,374.0,20.3,31.6,0.353,0.147
+hk_midlevels,dtm5,59899,1.497,5.0,552.0,26.8,48.7,0.558,0.47
+hk_midlevels,dtm5_to_30m,1650,1.485,5.4,547.9,23.9,39.2,0.458,0.352

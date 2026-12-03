@@ -1,0 +1,223 @@
+id,name,storeys,slopes_within_30m,highest_category,nearest_m,kinds,dtm5_steepest_deg
+hk/14190,LKF Tower,23.0,5,1,0.5,R,44.9
+hk/14245,Printing House,21.0,2,1,10.3,CR R,63.1
+hk/16323,Regal Crest,26.0,6,1,3.7,FR R,68.9
+hk/16710,The Albany,33.0,7,1,8.8,C CR R,49.9
+hk/16713,,20.0,9,1,0.4,FR R,57.1
+hk/21853,2 & 3 Garden Terrace Block 3,37.0,12,1,2.4,C CR F FR R,64.2
+hk/41363,Honor Villa,26.0,4,1,17.5,CR R,43.8
+hk/58339,Conway Mansion Block E-F,20.0,6,1,1.8,CR ND R,63.5
+hk/58340,Conway Mansion Block C-D,20.0,6,1,2.0,CR ND R,57.4
+hk/61576,Bel Mount Garden,33.0,3,1,15.6,R,56.7
+hk/61583,Cordial Mansion,25.0,1,1,7.9,R,55.2
+hk/62281,Ruttonjee House,25.0,5,1,12.1,CR R,51.6
+hk/62334,Entertainment Building,,0,none,,,26.2
+hk/62336,Central Building,20.0,0,none,,,10.0
+hk/73627,Clovelly Court Block 1-2,40.0,11,1,0.0,C CR FR R,74.9
+hk/75472,Old Bailey Street Police Married Quarters,,3,1,2.7,R,33.9
+hk/75569,Lilian Court,25.0,0,none,,,33.9
+hk/75572,HOPSON MANSION,23.0,3,1,14.5,R,32.5
+hk/75574,South China Building,23.0,1,1,24.9,R,33.1
+hk/75670,Green Field Court,21.0,6,1,10.9,FR R,49.5
+hk/75729,The Fortune Gardens Block A,31.0,7,1,3.4,FR R,49.9
+hk/75730,Ying Fai Court,25.0,6,1,2.9,R,40.4
+hk/75731,The Fortune Gardens Block B,31.0,4,1,3.0,R,54.2
+hk/75787,Good View Court,25.0,4,1,2.3,R,58.2
+hk/76929,Woodlands Terrace,26.0,2,1,9.6,R,47.1
+hk/80451,Malahon Centre,21.0,0,none,,,26.2
+hk/80456,Central Tower,,0,none,,,27.6
+hk/80458,Kailey Tower,21.0,0,none,,,26.2
+hk/80629,ASIA PACIFIC CENTRE,25.0,1,1,26.9,R,35.8
+hk/80776,Hong Kong Diamond Exchange Building,25.0,2,1,0.0,CR R,63.1
+hk/80845,Botanical Court,24.0,3,1,23.2,R,51.1
+hk/84311,Hoover Court,24.0,5,1,0.0,CR FR R,63.6
+hk/84431,Macdonnell House,25.0,2,1,13.0,CR,65.7
+hk/84508,WELLESLEY,25.0,6,1,4.6,R,55.4
+hk/85180,18 On Lan Street,24.0,1,1,2.3,R,35.8
+hk/89825,LILY COURT TOWER 1,25.0,5,1,1.6,R,43.3
+hk/89883,Coda Plaza,22.0,6,1,15.8,C CR FR R,63.6
+hk/90648,SUNRISE HSE,22.0,1,1,13.3,R,32.5
+hk/91665,Peace Tower,22.0,2,1,6.7,R,52.4
+hk/91667,Ming Garden,23.0,3,1,9.2,R,60.8
+hk/93613,Hillsborough Court Tower 3,35.0,8,1,6.5,C CR F,77.7
+hk/93646,Tregunter Tower 2,34.0,5,1,3.6,C CR,69.9
+hk/93650,The Royal Tower,36.0,6,1,6.3,C F,77.7
+hk/93651,Hillsborough Court Tower 2,35.0,5,1,8.3,C CR F,77.7
+hk/93652,Hillsborough Court Tower 1,36.0,6,1,5.8,C CR,76.2
+hk/93653,Tregunter Tower 3,60.0,8,1,1.2,CR FR R,74.0
+hk/93691,Tregunter Tower 1,35.0,8,1,4.1,C CR F R,65.3
+hk/93693,Tavistock II,38.0,3,1,9.6,C F,63.7
+hk/93694,Aigburth,35.0,3,1,0.0,C F FR,69.5
+hk/95327,39 Conduit Road,34.0,9,1,0.0,C CR FR R,56.8
+hk/97084,Nikken Heights,24.0,6,1,0.2,R,35.1
+hk/97349,39 CONDUIT ROAD,34.0,5,1,0.6,C CR FR R,61.1
+hk/97439,Sunrise House,22.0,4,1,7.6,R,32.5
+hk/97873,Robinson Heights Block 1,29.0,2,1,21.9,R,66.9
+hk/98135,Wilson House,22.0,1,2,24.5,R,39.4
+hk/98244,Shun Ho Tower,22.0,5,1,5.0,CR R,50.8
+hk/98749,Robinson Heights Block 2,34.0,5,1,0.0,R,62.0
+hk/98881,Villa Elegance,20.0,7,1,0.6,FR R,62.8
+hk/100314,Garble Garden,26.0,7,1,3.1,FR R,52.6
+hk/104525,Fairmont Gardens,20.0,10,1,0.0,C CR FR R,63.2
+hk/107135,Bishop Lei International House,27.0,8,1,0.0,R,68.9
+hk/107341,California Tower,25.0,0,none,,,29.9
+hk/107343,Ho Lee Commercial Building,22.0,4,1,14.2,R,44.9
+hk/107446,St. Louis Mansion,27.0,2,1,12.8,CR R,73.2
+hk/107449,Park Rise,25.0,4,1,0.0,CR R,56.4
+hk/108922,Roc Ye Court,25.0,2,1,2.7,R,60.6
+hk/109130,Valverde,30.0,7,1,2.3,C CR F R,69.5
+hk/109145,New World Tower,,3,1,1.7,R,46.4
+hk/109146,1 Duddell Street,25.0,0,none,,,44.6
+hk/109179,Po Garden,28.0,15,1,0.0,C CR F R,61.0
+hk/109274,2 & 3 Garden Terrace Block 2,37.0,3,1,15.9,FR R,71.0
+hk/109335,Park Mansions,24.0,4,1,0.5,R,59.5
+hk/109454,Hollywood Heights,20.0,8,1,11.1,CR FR R,62.8
+hk/110000,Queen's Garden Block B,32.0,5,1,11.2,FR R,70.9
+hk/110059,Queen's Garden Block A,32.0,6,1,0.0,FR R,69.7
+hk/110094,St. John Tower,30.0,2,1,1.4,CR FR,66.1
+hk/110159,Queen's Garden Block C,32.0,1,1,0.0,R,72.4
+hk/110161,Estoril Court Block 1,43.0,5,1,1.0,CR FR R,65.5
+hk/110215,Wilshire Park,25.0,1,1,4.9,CR,66.8
+hk/110216,William Mansion,22.0,1,1,0.7,CR,73.2
+hk/110217,Woodland Garden,24.0,1,1,2.4,CR,66.1
+hk/110218,Silvercrest,24.0,3,1,9.3,CR R,67.8
+hk/110219,Dynasty Court Tower 3,37.0,4,1,0.4,F R,69.7
+hk/110649,Kennedy Park at Central,26.0,9,1,7.0,CR FR R,63.6
+hk/110802,Garden Terrace Block 1,36.0,4,1,15.3,FR R,71.0
+hk/123144,The Elgin,20.0,1,1,8.2,R,39.1
+hk/123442,CORDIAL MANSION,25.0,1,1,4.0,R,56.7
+hk/123493,Hing Wai Building,20.0,0,none,,,8.5
+hk/123563,Midland Court,24.0,6,1,2.4,R,43.8
+hk/123584,Central 8,25.0,4,1,4.0,R,58.2
+hk/123625,Winning Centre,23.0,3,1,2.0,R,55.2
+hk/123636,Rich Court,20.0,7,1,7.4,R,53.0
+hk/123649,CLIFFVIEW MANSIONS,26.0,6,1,1.9,CR R,53.3
+hk/123841,CORDIAL MANSION,25.0,1,1,2.3,R,55.2
+hk/123844,Flourish Court,42.0,12,1,5.5,CR R,66.0
+hk/125101,Caine Building,28.0,2,1,24.3,R,33.9
+hk/125334,Caine Road 15 Substation,25.0,1,1,25.5,R,51.0
+hk/135979,Estoril Court Block 2,41.0,8,1,1.3,CR F FR R,68.8
+hk/135980,Dynasty Court Tower 4,41.0,7,1,11.6,CR F FR R,66.8
+hk/135981,Estoril Court Block 3,39.0,8,1,7.7,C CR R,73.2
+hk/136219,Dynasty Court Tower 5,45.0,7,1,9.2,CR F FR R,75.1
+hk/141215,Vantage Park Block 1,30.0,7,1,1.3,R,65.1
+hk/142690,May Tower I,27.0,11,1,0.0,C CR FR R,66.3
+hk/142697,Century Tower I,33.0,11,1,0.3,C CR F FR R,73.3
+hk/155843,THE MORGAN,23.0,5,1,11.6,C CR R,62.8
+hk/161727,No.1 Robinson Road,,5,1,2.1,FR R,68.5
+hk/162317,Castle One by V,24.0,8,1,0.0,R,40.4
+hk/173800,Lily Court Tower II,24.0,4,1,1.9,R,52.4
+hk/173801,The Grand Panorama Block 2,39.0,1,1,29.0,R,61.6
+hk/173802,Lily Court Tower I,25.0,5,1,1.0,R,57.7
+hk/173803,,31.0,5,1,6.3,CR R,64.4
+hk/173805,East Sun Mansion,20.0,5,1,3.8,R,65.1
+hk/174017,Yukon Court,27.0,9,1,2.8,C CR FR R,65.0
+hk/175231,Soho 38,30.0,8,1,3.7,R,28.8
+hk/214514,,24.0,4,1,20.8,FR R,29.9
+hk/222490,Branksome Crest,36.0,5,1,0.0,FR R,75.3
+hk/230750,Tycoon Court Block A,32.0,7,1,2.7,C FR R,65.0
+hk/230751,Tycoon Court Block B,32.0,10,1,6.1,C CR FR R,64.5
+hk/248776,Tak Woo House,21.0,3,1,24.4,CR FR R,29.9
+hk/252779,Conduit Tower,28.0,5,1,0.6,CR R,65.1
+hk/252782,Jing Tai Garden,24.0,7,1,2.6,CR R,61.2
+hk/253339,Scenic Heights Block 2,25.0,3,1,7.9,CR FR R,71.4
+hk/253532,Robinson Place Tower 1,47.0,2,1,6.6,R,52.0
+hk/253534,Vienna Court,22.0,5,1,1.7,C FR R,62.9
+hk/253536,Venice Court,23.0,6,1,6.8,CR R,63.2
+hk/253538,Rome Court,22.0,5,1,13.5,C CR R,62.9
+hk/253539,Chinachem Hollywood Centre,21.0,2,1,16.5,R,50.4
+hk/253544,Scenic Heights Block 1,24.0,6,1,10.4,C CR R,56.8
+hk/253545,Somptueux Central,20.0,5,1,17.0,C CR FR R,26.2
+hk/253746,Paris Court,20.0,9,1,4.0,CR R,63.2
+hk/253748,London Court,20.0,12,1,1.7,CR R,62.5
+hk/253755,Treasure View Soho,23.0,2,1,1.4,R,32.5
+hk/253757,Winway Building,20.0,3,1,24.4,CR FR R,26.2
+hk/253758,Woodlands Court,26.0,5,1,2.7,R,36.6
+hk/253970,Million City,24.0,2,1,6.1,R,25.3
+hk/253971,Winsome House,28.0,11,1,0.8,C CR FR R,52.0
+hk/253973,Primrose Court,29.0,10,1,0.0,C CR R,56.8
+hk/253974,Woodland Court,26.0,5,1,5.5,R,32.5
+hk/253975,Blessings Garden Phase I,30.0,9,1,7.4,C CR R,70.2
+hk/253976,Garfield Mansion,25.0,4,1,0.8,FR R,44.9
+hk/253979,Villa Serene,25.0,0,none,,,33.9
+hk/253982,Robinson Place Tower 2,47.0,3,1,4.0,R,50.4
+hk/253983,Goldwin Heights,41.0,4,1,12.1,R,38.6
+hk/253984,Caine Mansion,24.0,6,1,3.1,R,43.8
+hk/254189,Bella Vista,35.0,7,1,2.5,R,40.4
+hk/254191,Excelsior Court,30.0,2,1,4.6,R,46.1
+hk/254192,Golden Pavilion,27.0,6,1,0.0,R,43.8
+hk/254193,Blessings Garden Phase 2,30.0,8,1,6.3,C CR R,59.2
+hk/254194,Cameo Court,22.0,3,1,2.9,CR R,40.3
+hk/254197,Kings Court,23.0,4,1,2.7,R,48.5
+hk/254402,Robinson Crest,20.0,5,1,5.5,R,48.9
+hk/254403,,30.0,8,1,0.7,FR R,46.7
+hk/254405,Valiant Park,37.0,5,1,8.7,R,60.0
+hk/254408,The Rednaxela,31.0,6,1,4.9,R,35.1
+hk/254409,Seymour Place,28.0,9,1,6.5,CR FR R,54.9
+hk/254411,Po Yue Yuk Building,24.0,2,1,26.5,R,44.6
+hk/254412,Tim Po Court,22.0,2,1,5.3,R,32.5
+hk/254413,The Centrium,36.0,11,1,5.3,R,53.1
+hk/254612,Palatial Crest,33.0,9,1,0.0,CR R,54.9
+hk/254619,Winsome Park,40.0,4,1,4.5,R,59.5
+hk/254620,On Hing Building,21.0,3,1,3.5,R,50.8
+hk/254621,Scenic Rise,36.0,5,1,4.1,R,40.0
+hk/254622,The Mood Soho,20.0,5,1,9.5,R,33.4
+hk/254624,Elegant Terrace Tower 1,35.0,4,1,5.3,CR R,59.5
+hk/254800,Scenecliff Tower II,31.0,9,1,0.2,C CR FR R,68.5
+hk/254801,Onfem Tower,22.0,1,2,13.1,R,33.1
+hk/254803,Elegant Terrace Tower 2,35.0,8,1,4.2,CR FR R,65.3
+hk/254804,Scenecliff Tower I,31.0,6,1,1.1,C CR FR R,68.5
+hk/254805,Ryan Mansion,23.0,7,1,12.2,R,50.4
+hk/255003,Orchid,23.0,6,1,11.4,R,32.5
+hk/255004,Universal Trade Centre,26.0,5,1,5.1,R,53.1
+hk/255005,Ovolo,20.0,5,1,1.6,R,53.1
+hk/255006,Dragon Court,26.0,1,1,22.5,R,37.7
+hk/255008,Conway Mansion Block A-B,20.0,4,1,17.3,R,59.2
+hk/255012,Fairview Height,33.0,11,1,0.0,CR R,54.8
+hk/255013,Shiu King Court,21.0,3,1,4.0,R,55.2
+hk/255016,The Grand Panorama Block 5,36.0,7,1,0.0,R,50.5
+hk/255017,Wyndham Place,25.0,4,1,6.7,R,54.9
+hk/255186,Arbuthnot House,21.0,3,1,3.7,R,56.7
+hk/255190,Ka Yee Court,25.0,6,1,3.0,R,38.1
+hk/255192,The Grand Panorama Block 1,32.0,5,1,0.5,R,21.3
+hk/255193,Greenville,25.0,4,1,10.7,CR R,56.7
+hk/255194,Fortune Court,24.0,4,1,2.3,R,56.7
+hk/255196,Sherwood Court,24.0,6,1,2.8,R,46.8
+hk/255197,Peach Blossom,24.0,4,1,0.1,R,46.8
+hk/255199,Losion Villa,24.0,5,1,3.8,R,60.8
+hk/255200,The Grand Panorama Block 4,36.0,5,1,5.5,R,58.2
+hk/255393,Floral Tower,,7,1,2.5,R,54.9
+hk/255394,The Grand Panorama Block 3,39.0,3,1,3.9,R,58.4
+hk/255396,Robinson Heights Block 3,29.0,4,1,3.4,R,21.3
+hk/255397,Vantage Park Block 2,30.0,8,1,3.4,CR R,65.6
+hk/255400,Arts Building,23.0,4,1,4.0,R,59.1
+hk/261535,Maxluck Court,26.0,5,1,3.5,R,57.7
+hk/262012,,28.0,4,1,0.0,CR R,51.4
+hk/264544,Branksome Crest,36.0,4,1,7.6,FR R,75.3
+hk/264547,Century Tower II,24.0,7,1,0.0,C CR FR R,74.6
+hk/264548,Branksome Grande,24.0,11,1,4.8,C CR FR R,75.3
+hk/267379,,22.0,2,1,14.2,R,40.0
+hk/271116,,25.0,7,1,2.2,R,54.9
+hk/271774,Fook Kee Court,23.0,3,1,4.9,R,58.2
+hk/275921,The Richmond,26.0,7,1,4.4,R,48.5
+hk/296406,,27.0,6,1,16.3,CR FR R,56.7
+hk/297910,Carfield Commercial Building,20.0,6,1,3.8,C FR R,52.0
+hk/306495,Caine Hill,23.0,3,1,0.2,CR R,43.8
+hk/307601,May Tower II,26.0,14,1,0.0,C CR FR R,66.3
+hk/308915,Wai Yan Court,25.0,3,1,4.9,R,48.9
+hk/318117,The Unit Soho,23.0,5,1,4.9,R,32.5
+hk/319261,Seymour,50.0,5,1,0.8,R,54.9
+hk/319563,Gramercy,28.0,3,1,2.8,R,40.0
+hk/327803,Townplace Soho,27.0,2,1,8.5,R,51.0
+hk/337809,Elegant Garden Block B,21.0,11,1,0.2,CR F R,69.2
+hk/337812,Elegant Garden Block A,21.0,11,1,6.8,CR F R,69.2
+hk/337814,Pearl Gardens Block E,21.0,11,1,0.4,CR ND R,67.9
+hk/337815,Pearl Gardens Block F,20.0,10,1,0.0,CR ND R,67.6
+hk/337817,Pearl Gardens Block C,22.0,11,1,2.3,CR ND R,69.2
+hk/337818,Pearl Gardens Block D,20.0,12,1,1.3,CR ND R,68.1
+hk/337819,Pearl Gardens Block B,20.0,13,1,7.5,C CR ND R,69.2
+hk/337916,Pearl Gardens Block A,21.0,14,1,1.4,C CR ND R,68.2
+hk/337920,Dynasty Court Tower 2,46.0,5,1,4.8,C CR FR ND R,72.4
+hk/337921,Dynasty Court Tower 1,41.0,4,1,0.2,C CR F R,72.4
+hk/338349,,20.0,8,1,10.3,CR FR R,56.4
+hk/341295,,23.0,3,1,7.9,CR R,45.8

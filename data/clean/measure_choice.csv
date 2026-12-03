@@ -1,0 +1,5 @@
+measure,buildings,correlation,mean_abs_diff_deg,bias_deg,dtm_share_ge25,kappa_ge25,dtm_share_ge30,kappa_ge30,kappa_mean
+max_30m,72,0.873,2.93,-0.18,0.361,0.751,0.167,0.614,0.682
+max_50m,72,0.831,3.39,-0.25,0.542,0.55,0.319,0.813,0.681
+mean_30m,72,0.942,1.71,0.23,0.125,0.697,0.0,0.0,0.348
+mean_50m,72,0.922,1.8,0.01,0.111,0.503,0.014,0.0,0.252

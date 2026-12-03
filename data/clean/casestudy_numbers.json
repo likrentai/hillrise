@@ -1,0 +1,98 @@
+{
+ "shared_measure": [
+  {
+   "box": "hk_midlevels",
+   "high_rise": 222,
+   "median_deg": 20.4,
+   "ge25": 72,
+   "share_ge25": 0.324,
+   "ge30": 40,
+   "share_ge30": 0.18
+  },
+  {
+   "box": "pg_paya_terubong",
+   "high_rise": 12,
+   "median_deg": 22.5,
+   "ge25": 5,
+   "share_ge25": 0.417,
+   "ge30": 2,
+   "share_ge30": 0.167
+  },
+  {
+   "box": "pg_tanjung_bungah",
+   "high_rise": 11,
+   "median_deg": 15.2,
+   "ge25": 3,
+   "share_ge25": 0.273,
+   "ge30": 0,
+   "share_ge30": 0.0
+  }
+ ],
+ "land_share": {
+  "hk_midlevels": {
+   "ge25": 0.458,
+   "ge30": 0.352,
+   "land_km2": 1.485
+  },
+  "pg_paya_terubong": {
+   "ge25": 0.353,
+   "ge30": 0.147,
+   "land_km2": 1.483
+  },
+  "pg_tanjung_bungah": {
+   "ge25": 0.14,
+   "ge30": 0.068,
+   "land_km2": 1.199
+  }
+ },
+ "register": {
+  "slopes_in_box": 722,
+  "by_category": {
+   "1": 397,
+   "2": 211,
+   "3": 92,
+   "blank": 22
+  },
+  "high_rise": 222,
+  "with_slope_within_30m": 212,
+  "share": 0.955,
+  "highest_category": {
+   "1": 210,
+   "none": 10,
+   "2": 2
+  },
+  "median_slopes_within_30m": 5.0,
+  "touching": 24,
+  "slopes_near_any_high_rise": 399,
+  "kinds_near": {
+   "R": 251,
+   "CR": 58,
+   "C": 41,
+   "FR": 33,
+   "F": 10,
+   "ND": 6
+  }
+ },
+ "ground_models_hk": [
+  {
+   "ground_model": "5 m DTM",
+   "share_ge25": 0.982,
+   "share_ge30": 0.932,
+   "median_deg": 56.7
+  },
+  {
+   "ground_model": "DTM averaged to 30 m",
+   "share_ge25": 0.324,
+   "share_ge30": 0.18,
+   "median_deg": 20.4
+  },
+  {
+   "ground_model": "FABDEM 30 m",
+   "share_ge25": 0.378,
+   "share_ge30": 0.131,
+   "median_deg": 21.3
+  }
+ ],
+ "fabdem_left_in_share": 0.716,
+ "note": "Written by 06casestudy.ipynb. Every number quoted in the case study comes from here."
+}
