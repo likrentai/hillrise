@@ -1,0 +1,163 @@
+{
+ "vertical_scale": 1.0,
+ "elevation_decoder": {
+  "rScaler": 256,
+  "gScaler": 1,
+  "bScaler": 0.00390625,
+  "offset": -32768
+ },
+ "slope_lines_deg": [
+  25,
+  30
+ ],
+ "slope_colours": {
+  "below": [
+   232,
+   226,
+   214,
+   255
+  ],
+  "ge25": [
+   240,
+   178,
+   92,
+   255
+  ],
+  "ge30": [
+   205,
+   92,
+   52,
+   255
+  ],
+  "sea": [
+   196,
+   216,
+   228,
+   255
+  ]
+ },
+ "boxes": {
+  "hk_midlevels": {
+   "study_box": [
+    114.1427,
+    22.273,
+    114.1573,
+    22.282
+   ],
+   "image_bounds": [
+    114.1412445,
+    22.2716148,
+    114.1587586,
+    22.2833546
+   ],
+   "centre": [
+    114.15,
+    22.2775
+   ],
+   "elevation_m": [
+    3.0,
+    551.9
+   ],
+   "display_cell_m": 5,
+   "ground_model": "dtm5_to_30m",
+   "terrain": "terrain_hk_midlevels.png",
+   "texture": "slope_hk_midlevels.png",
+   "buildings": "buildings_hk_midlevels.geojson",
+   "counts": {
+    "buildings": 1103,
+    "high_rise": 222,
+    "high_rise_ge25": 72,
+    "high_rise_ge30": 40
+   },
+   "land_share_by_slope_class": {
+    "below": 0.549,
+    "ge25": 0.115,
+    "ge30": 0.337
+   },
+   "slopes": "slopes_hk_midlevels.geojson"
+  },
+  "pg_tanjung_bungah": {
+   "study_box": [
+    100.2715,
+    5.4623,
+    100.2805,
+    5.4757
+   ],
+   "image_bounds": [
+    100.2701464,
+    5.4608697,
+    100.2818776,
+    5.4770564
+   ],
+   "centre": [
+    100.276,
+    5.469
+   ],
+   "elevation_m": [
+    0.0,
+    257.5
+   ],
+   "display_cell_m": 10,
+   "ground_model": "fabdem",
+   "terrain": "terrain_pg_tanjung_bungah.png",
+   "texture": "slope_pg_tanjung_bungah.png",
+   "buildings": "buildings_pg_tanjung_bungah.geojson",
+   "counts": {
+    "buildings": 81,
+    "high_rise": 11,
+    "high_rise_ge25": 3,
+    "high_rise_ge30": 0
+   },
+   "land_share_by_slope_class": {
+    "below": 0.851,
+    "ge25": 0.096,
+    "ge30": 0.053
+   }
+  },
+  "pg_paya_terubong": {
+   "study_box": [
+    100.2672,
+    5.3645,
+    100.2808,
+    5.3735
+   ],
+   "image_bounds": [
+    100.2658466,
+    5.3631007,
+    100.2821773,
+    5.3748564
+   ],
+   "centre": [
+    100.274,
+    5.369
+   ],
+   "elevation_m": [
+    26.4,
+    466.6
+   ],
+   "display_cell_m": 10,
+   "ground_model": "fabdem",
+   "terrain": "terrain_pg_paya_terubong.png",
+   "texture": "slope_pg_paya_terubong.png",
+   "buildings": "buildings_pg_paya_terubong.geojson",
+   "counts": {
+    "buildings": 75,
+    "high_rise": 12,
+    "high_rise_ge25": 5,
+    "high_rise_ge30": 2
+   },
+   "land_share_by_slope_class": {
+    "below": 0.605,
+    "ge25": 0.243,
+    "ge30": 0.152
+   }
+  }
+ },
+ "credits": [
+  "Hong Kong buildings, terrain (5 m DTM): Lands Department, HKSAR Government, via CSDI and DATA.GOV.HK",
+  "Hong Kong registered man-made slopes: Civil Engineering and Development Department, HKSAR Government, via CSDI",
+  "Penang buildings: OpenStreetMap contributors (ODbL); storeys checked by hand from public sources",
+  "Penang terrain: FABDEM V1-2 (Hawker et al. 2022, University of Bristol), CC BY-NC-SA 4.0, built on Copernicus DEM GLO-30 (DLR, Airbus, ESA)",
+  "Slope: 30 m hillside reading; steepest 30 m cell within 30 m of each building"
+ ]
+}

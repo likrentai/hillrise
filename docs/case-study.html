@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>High-rises on steep ground: case study</title>
+<meta name="description" content="Hong Kong's Mid-Levels and two Penang neighbourhoods, measured the same way: how many high-rises stand next to steep ground, and which city keeps a public record of its slopes.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+  @font-face { font-family: "Bricolage Grotesque"; src: url(fonts/BricolageGrotesque-Regular.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "Bricolage Grotesque"; src: url(fonts/BricolageGrotesque-SemiBold.woff2) format("woff2"); font-weight: 600 700; font-display: swap; }
+  @font-face { font-family: "Newsreader"; src: url(fonts/Newsreader-Regular.woff2) format("woff2"); font-weight: 400 500; font-display: swap; }
+
+  :root {
+    --ink: #24211d; --ink-soft: #5e574d; --paper: #faf7f1; --rule: #e2dacb;
+    --high: #1f4e79; --ge25: #f0b25c; --ge30: #cd5c34; --below: #e8e2d6; --tint: #f3ede1;
+    --sans: "Bricolage Grotesque", system-ui, sans-serif; --serif: "Newsreader", Georgia, serif;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); }
+  body { margin: 0; color: var(--ink); background: var(--paper); font-family: var(--serif); font-size: 19px; line-height: 1.55; }
+  a { color: var(--high); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+
+  /* the page: a text column, with wide figures; a strip of contour lines runs down the left margin */
+  .wrap { position: relative; max-width: 1040px; margin: 0 auto; padding: 56px 40px 72px 150px; }
+  .wrap::before {
+    content: ""; position: absolute; left: 34px; top: 0; bottom: 0; width: 76px; opacity: 0.55;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='240' viewBox='0 0 76 240'%3E%3Cg fill='none' stroke='%23d9cdb6' stroke-width='1.2'%3E%3Cpath d='M8 0 C 30 40, 6 80, 26 120 S 10 200, 8 240'/%3E%3Cpath d='M22 0 C 44 40, 20 80, 40 120 S 24 200, 22 240'/%3E%3Cpath d='M36 0 C 58 40, 34 80, 54 120 S 38 200, 36 240'/%3E%3Cpath d='M50 0 C 72 40, 48 80, 68 120 S 52 200, 50 240'/%3E%3C/g%3E%3C/svg%3E") repeat-y;
+  }
+  .col { max-width: 700px; }
+  .wide { max-width: 860px; }
+
+  header .kicker { font-family: var(--sans); font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ge30); font-weight: 600; margin: 0 0 10px; }
+  h1 { font-family: var(--sans); font-weight: 700; font-size: 52px; line-height: 1.02; letter-spacing: -0.02em; margin: 0 0 16px; }
+  .dek { font-size: 23px; line-height: 1.4; color: var(--ink-soft); margin: 0 0 18px; }
+  .meta { font-family: var(--sans); font-size: 14px; color: var(--ink-soft); margin: 0 0 30px; }
+  .meta a { font-weight: 600; }
+
+  h2 { position: relative; font-family: var(--sans); font-weight: 600; font-size: 29px; line-height: 1.15; letter-spacing: -0.01em; margin: 58px 0 14px; }
+  /* section marker in the margin: a tower on a slope, in the page colours */
+  h2::before {
+    content: ""; position: absolute; left: -112px; top: -6px; width: 52px; height: 46px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 46'%3E%3Cpath d='M0 46 L0 40 L20 32 L52 8 L52 46 Z' fill='%23f0b25c'/%3E%3Cpath d='M30 25 L52 8 L52 46 L40 46 Z' fill='%23cd5c34'/%3E%3Crect x='12' y='6' width='11' height='40' fill='%231f4e79'/%3E%3Crect x='25' y='16' width='7' height='30' fill='%231f4e79'/%3E%3C/svg%3E") no-repeat;
+  }
+  h3 { font-family: var(--sans); font-weight: 600; font-size: 19px; margin: 30px 0 8px; }
+  p { margin: 0 0 16px; }
+
+  /* one big number per finding */
+  .big { display: flex; gap: 18px; align-items: baseline; margin: 8px 0 18px; padding: 14px 0 12px; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--rule); }
+  .big b { font-family: var(--sans); font-weight: 700; font-size: 54px; line-height: 1; letter-spacing: -0.02em; color: var(--ge30); white-space: nowrap; }
+  .big b.navy { color: var(--high); }
+  .big span { font-family: var(--sans); font-size: 16px; line-height: 1.35; color: var(--ink-soft); }
+
+  figure { margin: 26px 0 30px; }
+  figure img { display: block; width: 100%; height: auto; border-radius: 4px; }
+  figure.scene img { border: 1px solid var(--rule); }
+  figcaption { font-family: var(--sans); font-size: 14px; line-height: 1.45; color: var(--ink-soft); margin-top: 9px; max-width: 700px; }
+  figcaption b { color: var(--ink); font-weight: 600; }
+  .lead-fig { margin-top: 6px; }
+
+  .key { display: flex; flex-wrap: wrap; gap: 6px 16px; font-family: var(--sans); font-size: 13.5px; color: var(--ink-soft); margin: 8px 0 0; }
+  .key i { display: inline-block; width: 14px; height: 11px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; border: 1px solid rgba(0,0,0,0.12); }
+  .key .ln { background: none; border: 1.6px solid #3b2a20; }
+
+  .takeaways { background: var(--tint); border-radius: 6px; padding: 18px 22px 6px; margin: 26px 0; }
+  .takeaways h3 { margin-top: 0; }
+  .takeaways ol { margin: 0 0 12px; padding-left: 22px; }
+  .takeaways li { margin-bottom: 8px; }
+
+  .box { border: 1.5px solid var(--ink); border-radius: 6px; padding: 18px 22px 8px; margin: 28px 0; background: #fffdf8; }
+  .box h3 { margin-top: 0; }
+
+  ul.limits { padding-left: 20px; margin: 0 0 16px; }
+  ul.limits li { margin-bottom: 8px; }
+
+  .sources { font-size: 15.5px; line-height: 1.45; }
+  .sources li { margin-bottom: 6px; }
+  footer { margin-top: 46px; padding-top: 14px; border-top: 1px solid var(--rule); font-family: var(--sans); font-size: 13.5px; color: var(--ink-soft); }
+  footer p { margin: 0 0 6px; }
+  .zh { font-family: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", var(--sans); }
+
+  @media screen and (max-width: 900px) {
+    .wrap { padding: 34px 20px 56px; }
+    .wrap::before, h2::before { display: none; }
+    body { font-size: 18px; }
+    h1 { font-size: 38px; }
+    .dek { font-size: 20px; }
+    h2 { font-size: 25px; margin-top: 46px; }
+    .big b { font-size: 42px; }
+    .big { flex-direction: column; gap: 6px; }
+  }
+
+  @page { size: A4; margin: 16mm 15mm 16mm 15mm; }
+  @media print {
+    html, body { background: #fff; }
+    body { font-size: 11pt; line-height: 1.5; }
+    .wrap { max-width: none; padding: 0 0 0 26mm; }
+    .wrap::before { left: 2mm; width: 16mm; opacity: 0.45; }
+    h1 { font-size: 30pt; }
+    .dek { font-size: 14pt; }
+    h2 { font-size: 17pt; margin-top: 26pt; break-after: avoid; }
+    h2::before { left: -24mm; top: -3pt; width: 15mm; height: 13mm; background-size: contain; }
+    h3 { break-after: avoid; }
+    .big { break-inside: avoid; break-after: avoid; }
+    .big b { font-size: 30pt; }
+    .big span { font-size: 10pt; }
+    figure { break-inside: avoid; margin: 12pt 0 16pt; }
+    figcaption { font-size: 9pt; }
+    .box, .takeaways { break-inside: avoid; }
+    .key { font-size: 9pt; }
+    .sources { font-size: 9.5pt; }
+    footer { font-size: 9pt; }
+    a { color: var(--ink); }
+    h2.newpage { break-before: page; margin-top: 0; }
+  }
+</style>
+</head>
+<body>
+<article class="wrap">
+
+<header class="col">
+  <p class="kicker">Case study</p>
+  <h1>High-rises on steep ground</h1>
+  <p class="dek">Hong Kong built towers on its hillsides decades ago, then put every man-made slope on a public register. Penang is building hillside towers now, without one. Three neighbourhoods of 1.5&nbsp;km&sup2;, measured the same way.</p>
+  <p class="meta">Lik Ren Tai &middot; December 2026 &middot; <a href="index.html">Open the 3D page</a> &middot; <a href="https://github.com/likrentai/hillrise">Code and data</a></p>
+</header>
+
+<figure class="lead-fig wide scene">
+  <img src="images/cs_lead.jpg" width="1800" height="1192" alt="3D view of Hong Kong's Mid-Levels looking up towards Victoria Peak. Dense navy tower blocks fill the lower slope; above them the hillside is mostly red, meaning 30 degrees or steeper, and unbuilt.">
+  <figcaption><b>Hong Kong: Mid-Levels (<span class="zh">香港半山區</span>)</b>, as drawn on the 3D page at true height, looking up to Victoria Peak (552&nbsp;m). Navy: high-rises of 20 or more storeys. Grey: lower buildings. Thin dark outlines: slopes on the government register.</figcaption>
+  <div class="key">
+    <span><i style="background:var(--below)"></i>Ground under 25&deg;</span>
+    <span><i style="background:var(--ge25)"></i>25 to 30&deg;</span>
+    <span><i style="background:var(--ge30)"></i>30&deg; or steeper</span>
+    <span><i class="ln"></i>Registered man-made slope</span>
+  </div>
+</figure>
+
+<section class="col">
+  <h2>Two hillside cities, fifty years apart</h2>
+  <p>On the night of 18 June 1972, after days of heavy rain, the hillside above Po Shan Road in Hong Kong's Mid-Levels gave way. The debris brought down Kotewall Court, a 12-storey block, and the building next to it, and 67 people died. Another landslide the same day, at Sau Mau Ping in Kowloon, killed 71.</p>
+  <p>Hong Kong's answer was a public slope safety system. The Geotechnical Engineering Office was set up in 1977, and its Catalogue of Slopes now lists about 61,000 man-made slopes and retaining walls, each with its own number and a record of who must maintain it, searchable by anyone online.</p>
+  <p>Penang island is also granite hills pressed against the sea, and it is building towers on its lower slopes now. Its rules limit building above 76&nbsp;m or on ground of 25&deg; or more, but it keeps no public record of its slopes. In November 2025 the head of Hong Kong's Geotechnical Engineering Office told Penang that its first step should be a detailed record of every slope.</p>
+  <p>This piece puts the two side by side: Hong Kong's Mid-Levels and two Penang neighbourhoods, <b>Paya Terubong</b> and <b>Tanjung Bungah</b>, each a box of 1.5&nbsp;km&sup2;. The same high-rise rule and the same steepness reading are applied in all three. Nothing here labels a building as at risk: steep ground next to a tower says nothing about how well its slopes were built.</p>
+
+  <div class="takeaways">
+    <h3>Three things to take away</h3>
+    <ol>
+      <li>Between a quarter and just over two fifths of the high-rises stand next to steep ground in every box, and Paya Terubong's sit on steeper ground than Hong Kong's.</li>
+      <li>In Hong Kong, at least 212 of the 222 high-rises (95%) have a registered slope within 30&nbsp;m. Almost every tower has a known, numbered slope beside it.</li>
+      <li>Penang has the same kind of ground and a rising count of landslides, but no public register to show which slopes sit beside its towers.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="col">
+  <h2>About a third of the towers stand next to steep ground, in both places</h2>
+  <div class="big"><b>42%</b><span>of Paya Terubong's high-rises (5 of 12) have ground of 25&deg; or more within 30&nbsp;m, against 32% in Hong Kong's Mid-Levels (72 of 222) and 27% in Tanjung Bungah (3 of 11).</span></div>
+  <p>A high-rise here means 20 or more storeys, about 60&nbsp;m. For each one, the reading is the steepest patch of ground within 30&nbsp;m of its footprint, taken from a ground model on a 30&nbsp;m grid. Both Hong Kong and Penang are read on the same grid, so the numbers can be compared.</p>
+</section>
+
+<figure class="wide">
+  <img src="images/cs_f1_share.png" width="1440" height="580" alt="Bar chart. Share of high-rises with ground of 25 degrees or more within 30 metres: Hong Kong Mid-Levels 32 percent, Paya Terubong 42 percent, Tanjung Bungah 27 percent. At 30 degrees or more: 18, 17 and 0 percent.">
+  <figcaption><b>The shared measure.</b> Share of high-rises with ground at 25&deg; (amber) or 30&deg; (red) or steeper within 30&nbsp;m, on the 30&nbsp;m hillside reading.</figcaption>
+</figure>
+
+<section class="col">
+  <p>The shares are close, but the towers do not sit the same way. Hong Kong's box is the steepest of the three: 35% of its land is at 30&deg; or more, against 15% in Paya Terubong and 7% in Tanjung Bungah. Yet only 18% of Hong Kong's towers stand next to ground that steep, about half the share of the land itself. They keep to a band along the lower Mid-Levels and leave the steepest slopes above largely unbuilt. In Paya Terubong, 17% of the towers are next to 30&deg; ground, about the same as the share of land, and the typical tower stands on steeper ground than in Hong Kong: a median reading of 22.5&deg;, against 20.4&deg;.</p>
+</section>
+
+<figure class="wide">
+  <img src="images/cs_f2_readings.png" width="1440" height="580" alt="Dot plot of the steepest ground within 30 metres of each high-rise. Hong Kong dots spread from 2 to 43 degrees, median 20.4. Paya Terubong median 22.5. Tanjung Bungah median 15.2.">
+  <figcaption><b>Every tower, one dot.</b> Steepest ground within 30&nbsp;m of each high-rise, in degrees. Medians: Hong Kong 20.4&deg;, Paya Terubong 22.5&deg;, Tanjung Bungah 15.2&deg;.</figcaption>
+</figure>
+
+<section class="col">
+  <h2>Hong Kong knows where its slopes are</h2>
+  <div class="big"><b class="navy">212 of 222</b><span>Hong Kong Mid-Levels high-rises (95%) have at least one registered man-made slope within 30&nbsp;m. The median tower has five.</span></div>
+  <p>The government's slope register is open data. Inside the Mid-Levels box it holds at least 722 slopes. Each slope carries a consequence-to-life category: Category 1, the highest, means a failure would put many people at risk, because of what stands below or beside it. It describes what is nearby, not how likely the slope is to fail. In this one box, 397 of the 722 slopes are Category 1.</p>
+  <p>Within 30&nbsp;m of the 222 high-rises there are 399 distinct registered slopes, and 24 of them touch a building's footprint. Most are retaining walls: 251 retaining walls, 58 mixed cut and wall, 41 cut slopes, 33 mixed fill and wall, 10 fill slopes and 6 areas of disturbed terrain. 210 of the towers have a Category 1 slope beside them.</p>
+</section>
+
+<figure class="wide">
+  <img src="images/cs_f3_register.png" width="1440" height="640" alt="Waffle chart of 222 squares, one per Hong Kong high-rise: 210 dark navy squares with a Category 1 slope within 30 metres, 2 lighter squares with a Category 2 slope, and 10 empty squares with no registered slope within 30 metres.">
+  <figcaption><b>One square per Hong Kong high-rise</b>, by the highest category of registered slope within 30&nbsp;m. The counts are a minimum: the register file covers slopes that touch the study box.</figcaption>
+</figure>
+
+<section class="col">
+  <h3>Close up, nearly every tower has steep ground beside it</h3>
+  <p>The 30&nbsp;m reading smooths out walls and cut faces, so it shows the hillside, not the engineering. Hong Kong also publishes a 5&nbsp;m ground model, and on it the picture changes: 98% of the Mid-Levels high-rises have ground at 25&deg; or more within 30&nbsp;m, 93% at 30&deg; or more, and the median steepest reading is 56.7&deg;. Those are the retaining walls and cut faces the register lists, standing right beside the towers. The 5&nbsp;m model also keeps some elevated roads, which adds a few false steep edges.</p>
+</section>
+
+<section class="col">
+  <h2 class="newpage">Penang: the same kind of ground, no register</h2>
+  <div class="big"><b>68</b><span>landslides on Penang island in 2025, more than double the 28 recorded in 2024 (Public Works Department and city council records, reported November 2025).</span></div>
+  <p><b>Paya Terubong</b> is a valley in the hills south west of George Town. Housing blocks fill the valley floor, and the high-rises stand where the valley meets its hillsides. Five of the twelve have ground of 25&deg; or more within 30&nbsp;m, and two have ground of 30&deg; or more.</p>
+</section>
+
+<figure class="wide scene">
+  <img src="images/cs_pt.jpg" width="1800" height="937" alt="3D view of Paya Terubong looking south. Grey housing blocks fill the valley floor along Jalan Paya Terubong; navy high-rises stand at the valley edges, next to patches of amber and red steep ground.">
+  <figcaption><b>Penang: Paya Terubong</b>, looking south along Jalan Paya Terubong. Twelve high-rises among 75 buildings; the lowest point in the box is 29&nbsp;m. Same colours as the Hong Kong scene, with no slope outlines to draw.</figcaption>
+</figure>
+
+<section class="col">
+  <p>The valley has a record of fatal slope failures. In October 2018 a cut slope at the Bukit Kukus paired road site, which links Paya Terubong to Relau, collapsed onto workers' quarters and killed nine people. On 25 October 2026 a slope behind a house in Taman Seri Rambai gave way and killed a 73-year-old doctor; the state's infrastructure chairman said the section that failed was where slope stabilisation works were still unfinished.</p>
+  <p><b>Tanjung Bungah</b> is on the north coast. Towers line the coastal strip and the foot of the hill, with steeper ground on the ridges behind. Three of its eleven high-rises have ground of 25&deg; or more within 30&nbsp;m, and none reaches 30&deg; on this reading.</p>
+</section>
+
+<figure class="wide scene">
+  <img src="images/cs_tb.jpg" width="1800" height="916" alt="3D view of Tanjung Bungah looking west, with the sea in the foreground right. Navy high-rises stand at the foot of a hill, below bands of amber and red steep ground. Labelled roads include Jalan Tanjung Bungah, Jalan Batu Feringgi and Jalan Lembah Permai.">
+  <figcaption><b>Penang: Tanjung Bungah</b>, looking west from the sea. Eleven high-rises among 81 buildings; the highest ground in the scene is 257&nbsp;m. The straight east to west edge of the sea is where the global water mask ends.</figcaption>
+</figure>
+
+<section class="col">
+  <p>On 21 October 2017, a cut slope at a housing construction site in Lengkok Lembah Permai, off Jalan Lembah Permai, collapsed and killed 11 workers. Jalan Lembah Permai is labelled in this scene.</p>
+  <p>Penang's rules for hill building are now under review. The draft Penang State Structure Plan 2040, released in August 2026, would let some projects above the 76&nbsp;m line be judged case by case, and asks for geotechnical and climate risk assessments on ground over 25&deg;. Critics writing in October 2026 said they knew of no public study or official database to judge such projects against. A news search on 3 December 2026 found no public slope register announced since the Taman Seri Rambai landslide.</p>
+</section>
+
+<section class="col">
+  <h2>Method and limits</h2>
+
+  <div class="box">
+    <h3>The ground model changes the answer</h3>
+    <p>The same 222 Hong Kong high-rises, read three ways:</p>
+    <img src="images/cs_f4_models.png" width="1440" height="520" alt="Bar chart of Hong Kong high-rises with steep ground within 30 metres, by ground model: 5 metre government model 98 percent at 25 degrees and 93 percent at 30 degrees; the same averaged to 30 metres 32 and 18 percent; FABDEM 30 metres 38 and 13 percent." style="width:100%;height:auto;display:block;margin:4px 0 12px">
+    <p>Grid size matters most: going from 5&nbsp;m to 30&nbsp;m cuts the share at 25&deg; from 98% to 32%. The free global model, FABDEM, comes close to Hong Kong's own model on open hillside, but it cannot see the ground under dense towers: 72% of Hong Kong's high-rises stand where FABDEM has left the tower cluster in as a raised block. Penang's high-rises are spread out and FABDEM shows no such block under them, but as Penang's tower districts grow denser, a global model will read them less well.</p>
+  </div>
+
+  <ul class="limits">
+    <li><b>High-rise</b>: 20 or more storeys. Hong Kong storeys from the Lands Department buildings data (or 60&nbsp;m of height where storeys are missing); Penang storeys checked by hand from public listings and street imagery, block by block. Lower buildings are drawn but not counted.</li>
+    <li><b>One Penang block left out</b>: Seaview Garden in Tanjung Bungah has conflicting storey counts (17 and 21), so it is not counted. Blocks that could not be settled near the 20-storey line are never counted as a guess.</li>
+    <li><b>The steepness reading</b>: the steepest 30&nbsp;m cell within 30&nbsp;m of a footprint. It was chosen against Hong Kong's 5&nbsp;m model on clean hillside before any Penang result was looked at. Hong Kong uses its 5&nbsp;m model averaged to the same 30&nbsp;m grid as Penang.</li>
+    <li><b>Penang is measured on FABDEM</b>, a global 30&nbsp;m ground model, not checked against a local survey.</li>
+    <li><b>Register counts are minimums</b>: the slope file holds the slopes that touch the study box, so towers near the box edge may have more.</li>
+    <li><b>No building is labelled at risk.</b> Steep ground and registered slopes describe where towers stand, not whether their slopes are safe.</li>
+  </ul>
+  <p>Every step, from download to chart, runs in numbered Jupyter notebooks, and every number quoted here is printed by the last one.</p>
+</section>
+
+<section class="col">
+  <h2>Sources</h2>
+  <ol class="sources">
+    <li>Lands Department, HKSAR Government: 3D building data and 5&nbsp;m digital terrain model, via the Common Spatial Data Infrastructure and DATA.GOV.HK.</li>
+    <li>Civil Engineering and Development Department, HKSAR Government: registered man-made slopes, via the Common Spatial Data Infrastructure; <a href="https://www.cedd.gov.hk/filemanager/eng/content_454/IN_2025_27E.pdf">Information Note 27/2025, Catalogue of Slopes</a>.</li>
+    <li>Hawker, L. et al. (2022). FABDEM V1-2, University of Bristol, CC BY-NC-SA 4.0, built on Copernicus DEM GLO-30 (DLR, Airbus, ESA).</li>
+    <li>OpenStreetMap contributors (ODbL): Penang buildings, street names and landmarks.</li>
+    <li>Development Bureau, HKSAR: <a href="https://www.devb.gov.hk/en/home/my_blog/index_id_269.html">On 40 years of landslip prevention</a>; CEDD, <a href="https://hkss.cedd.gov.hk/PoShanTunnel/">Po Shan Drainage Tunnel</a>.</li>
+    <li>Free Malaysia Today, 26 Nov 2025: <a href="https://www.freemalaysiatoday.com/category/nation/2025/11/26/compile-every-detail-of-slopes-to-cut-risk-of-landslides-hk-expert-tells-penang">Compile detail of slopes to reduce landslide risks, HK expert tells Penang govt</a>.</li>
+    <li>The Star, 21 Nov 2025: <a href="https://www.thestar.com.my/news/nation/2025/11/21/penang-sees-20-sinkholes-68-landslides">Penang sees 20 sinkholes, 68 landslides</a>.</li>
+    <li>New Straits Times, 25 Oct 2026: <a href="https://www.nst.com.my/amp/news/regional/2026/10/1563139/unfinished-slope-section-hit-fatal-landslide-paya-terubong-says-exco">Unfinished slope section hit by fatal landslide in Paya Terubong, says exco</a>.</li>
+    <li>Malay Mail, 26 Oct 2018: <a href="https://www.malaymail.com/amp/news/malaysia/2018/10/26/penang-forum-charge-developer-from-last-years-deadly-landslide-too/1686944">Penang Forum: Charge developer from last year's deadly landslide, too</a> (Tanjung Bungah 2017 and Bukit Kukus 2018).</li>
+    <li>Teh, E. and Kam, S. P., Aliran, 7 Oct 2026: <a href="https://m.aliran.com/aliran-csi/penangs-draft-plan-could-open-more-of-its-hills-to-building">Penang's draft plan could open more of its hills to building</a>.</li>
+  </ol>
+</section>
+
+<footer class="col">
+  <p>Hong Kong data under the DATA.GOV.HK terms. FABDEM-derived heightmaps on the 3D page carry its CC BY-NC-SA 4.0 licence. Map data &copy; OpenStreetMap contributors.</p>
+  <p><a href="index.html">Open the 3D page</a> &middot; Code and data: <a href="https://github.com/likrentai/hillrise">github.com/likrentai/hillrise</a></p>
+</footer>
+
+</article>
+</body>
+</html>

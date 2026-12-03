@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>High-rises on steep ground: Hong Kong and Penang</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/deck.gl@9.4.2/dist.min.js"></script>
+<style>
+  :root {
+    --ink: #24211d;
+    --ink-soft: #5e574d;
+    --paper: #faf7f1;
+    --rule: #e2dacb;
+    --below: #e8e2d6;
+    --ge25: #f0b25c;
+    --ge30: #cd5c34;
+    --sea: #c4d8e4;
+    --low: #9a958c;
+    --high: #1f4e79;
+    --high-dim: #a9b8c8;
+    --slope-line: #3b2a20;
+    --panel: 340px;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--paper); color: var(--ink); }
+  body { font-family: "Newsreader", Georgia, serif; font-size: 16px; line-height: 1.45; }
+  h1, h2, h3, .ui, button, .legend, .stat, .tip { font-family: "Bricolage Grotesque", system-ui, sans-serif; }
+
+  #app { display: grid; grid-template-columns: var(--panel) 1fr; height: 100vh; }
+  #panel { overflow-y: auto; padding: 22px 22px 28px; border-right: 1px solid var(--rule); background: var(--paper); }
+  #mapwrap { position: relative; min-height: 0; background: #f3efe7; }
+  #map { position: absolute; inset: 0; }
+
+  h1 { font-size: 25px; line-height: 1.12; margin: 0 0 4px; font-weight: 700; letter-spacing: -0.01em; }
+  .sub { font-family: "Bricolage Grotesque", sans-serif; color: var(--ink-soft); font-size: 14px; margin: 0 0 14px; }
+  .lead { margin: 0 0 16px; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-soft); margin: 22px 0 8px; font-weight: 600; }
+
+  .scenes { display: grid; gap: 6px; }
+  .scenes button {
+    text-align: left; border: 1px solid var(--rule); background: #fff; border-radius: 6px;
+    padding: 8px 10px; cursor: pointer; color: var(--ink); font-size: 14px; line-height: 1.25;
+  }
+  .scenes button small { display: block; color: var(--ink-soft); font-size: 12.5px; margin-top: 2px; }
+  .scenes button[aria-pressed="true"] { border-color: var(--ink); box-shadow: inset 3px 0 0 var(--ink); }
+
+  .legend { font-size: 13.5px; display: grid; gap: 5px; }
+  .legend div { display: flex; align-items: center; gap: 8px; }
+  .sw { width: 16px; height: 12px; border-radius: 2px; flex: none; border: 1px solid rgba(0,0,0,0.12); }
+  .sw.line { background: none; border: 1.5px solid var(--slope-line); }
+  label.ui { display: flex; gap: 8px; align-items: flex-start; font-size: 13.5px; margin-top: 6px; cursor: pointer; }
+  label.ui input { margin-top: 3px; }
+
+  /* shared measure chart */
+  .measure { font-family: "Bricolage Grotesque", sans-serif; font-size: 13px; }
+  .mrow { display: grid; grid-template-columns: 98px 1fr 40px; align-items: center; gap: 8px; margin: 6px 0; }
+  .mrow .name { line-height: 1.15; }
+  .mrow.on .name { font-weight: 700; }
+  .bar { position: relative; height: 14px; background: #efe9dd; border-radius: 2px; }
+  .bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 2px; }
+  .bar i.b25 { background: var(--ge25); }
+  .bar i.b30 { background: var(--ge30); }
+  .mrow .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .mnote { color: var(--ink-soft); font-size: 12.5px; margin-top: 6px; font-family: "Newsreader", serif; }
+
+  .watch p, .limits p { margin: 0 0 8px; font-size: 15px; }
+  .limits p { font-size: 14px; color: var(--ink-soft); }
+  .credits { font-size: 12px; color: var(--ink-soft); margin-top: 18px; border-top: 1px solid var(--rule); padding-top: 10px; }
+  .credits p { margin: 0 0 4px; }
+
+  .stat { position: absolute; left: 16px; top: 14px; background: rgba(250,247,241,0.92); border: 1px solid var(--rule);
+          border-radius: 6px; padding: 8px 12px; font-size: 13px; max-width: 360px; pointer-events: none; }
+  .stat b { font-size: 15px; display: block; }
+  .hint { position: absolute; right: 14px; bottom: 12px; font-family: "Bricolage Grotesque", sans-serif; font-size: 12px;
+          color: var(--ink-soft); background: rgba(250,247,241,0.85); padding: 3px 8px; border-radius: 4px; pointer-events: none; }
+
+  /* locator inset: where the box is in Hong Kong or on Penang island */
+  .inset { position: absolute; right: 14px; top: 14px; width: 220px; background: var(--paper); border: 1px solid var(--rule);
+           border-radius: 6px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,0.08); pointer-events: none; }
+  .inset .frame { position: relative; width: 220px; height: 200px; overflow: hidden; background: #eae6de; }
+  .inset .frame img { position: absolute; width: 256px; height: 256px; }
+  .inset svg { position: absolute; inset: 0; }
+  .inset .cap { font-family: "Bricolage Grotesque", sans-serif; font-size: 12px; padding: 5px 8px 6px; line-height: 1.25; color: var(--ink-soft); }
+  .inset .cap b { color: var(--ink); font-weight: 600; }
+
+  @media (max-width: 760px) {
+    #app { grid-template-columns: 1fr; grid-template-rows: 58vh auto; height: auto; }
+    #mapwrap { order: 1; height: 58vh; }
+    #panel { order: 2; border-right: 0; border-top: 1px solid var(--rule); overflow: visible; }
+    .stat { max-width: calc(100% - 32px); }
+    .inset { top: auto; bottom: 34px; right: 10px; width: 130px; }
+    .inset .frame { width: 130px; height: 118px; }
+    .inset .cap { font-size: 11px; }
+  }
+</style>
+</head>
+<body>
+<div id="app">
+  <aside id="panel">
+    <h1>High-rises on steep ground</h1>
+    <p class="sub">Hong Kong's Mid-Levels vs Penang, Malaysia</p>
+    <p class="lead">Hong Kong built towers on its hillsides decades ago, then mapped and engineered every man-made slope. Penang is building hillside towers now, without a public slope record. Three neighbourhoods, each 1.5 km&sup2;, drawn at true height, with the same colours and steepness reading.</p>
+
+    <h2>Choose a place</h2>
+    <div class="scenes" id="scenes"></div>
+
+    <h2>On the map</h2>
+    <div class="legend">
+      <div><span class="sw" style="background:var(--below)"></span>Ground under 25&deg;</div>
+      <div><span class="sw" style="background:var(--ge25)"></span>Ground 25 to 30&deg;</div>
+      <div><span class="sw" style="background:var(--ge30)"></span>Ground 30&deg; or steeper</div>
+      <div><span class="sw" style="background:var(--high)"></span>High-rise building (20+ storeys)</div>
+      <div><span class="sw" style="background:var(--low)"></span>Lower building</div>
+      <div id="lg-slopes"><span class="sw line"></span>Registered man-made slope (Hong Kong only)</div>
+      <div><span class="sw" style="background:#fff;border:1px solid #b9b2a6"></span>Main road</div>
+      <div id="lg-tram"><span class="sw" style="background:none;border:0;border-top:2.5px dashed var(--ink);height:0"></span>Peak Tram, and the Mid-Levels Escalator (dotted)</div>
+      <div><span class="sw" style="border:1.5px dashed var(--ink);background:none"></span>Study box (1.5 km&sup2;): only buildings inside are counted</div>
+    </div>
+    <label class="ui"><input type="checkbox" id="opt-mark"> Pick out the high-rises next to ground at 25&deg; or more</label>
+    <label class="ui"><input type="checkbox" id="opt-names" checked> Show names and heights</label>
+    <label class="ui" id="opt-slopes-wrap"><input type="checkbox" id="opt-slopes" checked> Show Hong Kong's registered slopes</label>
+
+    <h2>The shared measure</h2>
+    <div class="measure" id="measure"></div>
+    <p class="mnote">Share of high-rises with ground at 25&deg; (amber) or 30&deg; (red) or more within 30 m, read on a 30 m grid.</p>
+
+    <h2>What to watch for</h2>
+    <div class="watch" id="watch"></div>
+
+    <h2>Limitations</h2>
+    <div class="limits">
+      <p>Every steepness figure is a 30 m hillside reading. It smooths out retaining walls and cut faces: on Hong Kong's 5 m ground model, 98% of the high-rises have ground at 25&deg; or more within 30 m.</p>
+      <p>Penang is measured on FABDEM, a global 30 m ground model, not checked against a local survey. Hong Kong uses the Lands Department's 5 m model, averaged to the same 30 m grid.</p>
+      <p>Penang heights are storeys times 3 m from public listings. One block (Seaview Garden) has conflicting storey counts and is not counted.</p>
+      <p>No building here is labelled as at risk. Steep ground near a tower says nothing about how well its slopes were engineered.</p>
+    </div>
+
+    <div class="credits" id="credits"></div>
+  </aside>
+  <main id="mapwrap">
+    <div id="map"></div>
+    <div class="stat" id="stat"></div>
+    <div class="inset" id="inset"><div class="frame" id="inset-frame"></div><div class="cap" id="inset-cap"></div></div>
+    <div class="hint">Drag to pan, right-drag or Ctrl-drag to tilt and turn</div>
+  </main>
+</div>
+
+<script>
+const DATA = 'data/';
+const SCENES = [
+  { key: 'hk_midlevels', short: 'hk', name: 'Hong Kong: Mid-Levels (香港半山區)', bearing: 200,
+    watch: [
+      'The towers stand in a dense band along the lower Mid-Levels. Above them the ground rises to over 500 m, mostly 30&deg; or steeper and mostly left unbuilt.',
+      'The dark outlines are the 722 man-made slopes and retaining walls the government keeps on its register inside this box. Many sit directly behind or under a building.'
+    ] },
+  { key: 'pg_paya_terubong', short: 'pt', name: 'Penang: Paya Terubong', bearing: 180,
+    start: [100.27388, 5.36627, 15.56, 55, 180],  // lon, lat, zoom, pitch, bearing: chosen by Likren 3 Dec 2026
+    watch: [
+      'The valley floor is filling with housing blocks, and the high-rises stand where the valley meets its hillsides.',
+      'Five of the twelve high-rises have ground at 25&deg; or more within 30 m; two have ground at 30&deg; or more. There is no public slope register to outline here.'
+    ] },
+  { key: 'pg_tanjung_bungah', short: 'tb', name: 'Penang: Tanjung Bungah', bearing: 270,
+    start: [100.27377, 5.46936, 15.56, 55, 270],  // chosen by Likren 3 Dec 2026
+    watch: [
+      'Towers line the coastal strip and the foot of the hill, with steeper ground on the ridges to the west.',
+      'Three of the eleven high-rises have ground at 25&deg; or more within 30 m; none reaches 30&deg; on this reading.',
+      'The straight east-west edge of the sea in the north is where the global water mask ends, not a feature on the ground.'
+    ] }
+];
+
+const hex = h => { const n = parseInt(h.slice(1), 16); return [n >> 16 & 255, n >> 8 & 255, n & 255]; };
+const css = name => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+const C = { high: hex(css('--high')), highDim: hex(css('--high-dim')), low: hex(css('--low')), line: css('--slope-line') };
+
+const params = new URLSearchParams(location.search);
+let scene = null, sceneJson = null;
+const cache = {};
+let markOn = false, slopesOn = true, namesOn = true;
+const FONT = '"Bricolage Grotesque", "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif';
+const FORWARD_M = 170;  // start view: aim this far beyond the box centre, so the scene sits lower, clear of the info card
+
+const lighting = new deck.LightingEffect({
+  ambient: new deck.AmbientLight({ color: [255, 255, 255], intensity: 1.0 }),
+  sun: new deck.DirectionalLight({ color: [255, 252, 246], intensity: 1.0, direction: [-1, -2, -3] })
+});
+
+const deckgl = new deck.Deck({
+  parent: document.getElementById('map'),
+  controller: { inertia: true },
+  onViewStateChange: ({ viewState: v }) => { viewState = v; scheduleDeclutter(); },
+  effects: [lighting],
+  initialViewState: { longitude: 114.15, latitude: 22.2775, zoom: 15, pitch: 55, bearing: 200 },
+  getTooltip: ({ object }) => object && object.properties && object.properties.height_m !== undefined ? {
+    html: tipHtml(object.properties),
+    style: { fontFamily: 'Bricolage Grotesque, sans-serif', fontSize: '12.5px', background: '#24211d', color: '#faf7f1', borderRadius: '5px', padding: '7px 9px', maxWidth: '240px' }
+  } : null
+});
+
+function tipHtml(p) {
+  const nm = p.name ? `<b>${p.name}</b><br>` : '';
+  const st = p.storeys ? `${p.storeys} storeys, ` : '';
+  const kind = p.high_rise ? 'High-rise' : 'Lower building';
+  return `${nm}${kind}<br>${st}${Math.round(p.height_m)} m tall<br>Steepest ground within 30 m: ${p.ground_slope_deg.toFixed(1)}&deg;`;
+}
+
+// add each building's base height to its footprint so it stands on the terrain
+function lift(fc) {
+  for (const f of fc.features) {
+    const z = f.properties.base_m;
+    const g = f.geometry;
+    const polys = g.type === 'Polygon' ? [g.coordinates] : g.coordinates;
+    for (const poly of polys) for (const ring of poly) for (const pt of ring) pt[2] = z;
+  }
+  return fc;
+}
+
+// slope texture with Hong Kong's registered slopes drawn on top
+async function makeTexture(box, slopes, labels) {
+  const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = DATA + box.texture; });
+  const k = 3;
+  const cv = document.createElement('canvas');
+  cv.width = img.width * k; cv.height = img.height * k;
+  const ctx = cv.getContext('2d');
+  ctx.imageSmoothingEnabled = false;
+  ctx.drawImage(img, 0, 0, cv.width, cv.height);
+  const [w, s, e, n] = box.image_bounds;
+  const X = x => (x - w) / (e - w) * cv.width, Y = y => (n - y) / (n - s) * cv.height;
+  if (slopes) {
+    ctx.lineJoin = 'round';
+    ctx.strokeStyle = C.line; ctx.lineWidth = 1.6;
+    ctx.fillStyle = 'rgba(59,42,32,0.16)';
+    for (const f of slopes.features) {
+      const g = f.geometry;
+      const polys = g.type === 'Polygon' ? [g.coordinates] : g.coordinates;
+      ctx.beginPath();
+      for (const poly of polys) for (const ring of poly) {
+        ring.forEach((pt, i) => i ? ctx.lineTo(X(pt[0]), Y(pt[1])) : ctx.moveTo(X(pt[0]), Y(pt[1])));
+        ctx.closePath();
+      }
+      ctx.fill('evenodd'); ctx.stroke();
+    }
+  }
+  // main roads (white with a soft edge), Peak Tram (dashed), Escalator (dotted)
+  if (labels) {
+    const lines = labels.features.filter(f => f.geometry.type === 'MultiLineString');
+    const path = f => { ctx.beginPath(); for (const ln of f.geometry.coordinates) ln.forEach((pt, i) => i ? ctx.lineTo(X(pt[0]), Y(pt[1])) : ctx.moveTo(X(pt[0]), Y(pt[1]))); };
+    const mpp = (box.image_bounds[2] - box.image_bounds[0]) * 111320 * Math.cos(box.centre[1] * Math.PI / 180) / cv.width;  // metres per texture pixel
+    const px = m => Math.max(2, m / mpp);
+    ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.setLineDash([]);
+    for (const f of lines.filter(f => f.properties.kind === 'road')) { path(f); ctx.strokeStyle = 'rgba(120,112,100,0.55)'; ctx.lineWidth = px(11); ctx.stroke(); }
+    for (const f of lines.filter(f => f.properties.kind === 'road')) { path(f); ctx.strokeStyle = '#ffffff'; ctx.lineWidth = px(8); ctx.stroke(); }
+    for (const f of lines.filter(f => f.properties.kind === 'tram')) { path(f); ctx.strokeStyle = '#24211d'; ctx.lineWidth = px(4); ctx.setLineDash([px(12), px(7)]); ctx.stroke(); }
+    for (const f of lines.filter(f => f.properties.kind === 'escalator')) { path(f); ctx.strokeStyle = '#24211d'; ctx.lineWidth = px(4); ctx.setLineDash([px(1), px(6)]); ctx.stroke(); }
+    ctx.setLineDash([]);
+  }
+  // study box: only buildings inside it are counted
+  const [bw, bs, be, bn] = box.study_box;
+  ctx.setLineDash([10, 7]); ctx.lineWidth = 2.5; ctx.strokeStyle = 'rgba(36,33,29,0.7)';
+  ctx.strokeRect(X(bw), Y(bn), X(be) - X(bw), Y(bs) - Y(bn));
+  return cv;
+}
+
+// terrain mesh from the Terrarium heightmap: one vertex per pixel centre, metres east and south of the north-west corner
+async function makeMesh(box) {
+  const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = DATA + box.terrain; });
+  const W = img.width, H = img.height;
+  const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+  const ctx = cv.getContext('2d', { willReadFrequently: true });
+  ctx.drawImage(img, 0, 0);
+  const px = ctx.getImageData(0, 0, W, H).data;
+  const dec = sceneJson.elevation_decoder, vs = sceneJson.vertical_scale;
+  const [w, s, e, n] = box.image_bounds;
+  const R = 6378137, lat0 = (s + n) / 2 * Math.PI / 180;
+  const mx = (e - w) * Math.PI / 180 * R * Math.cos(lat0) / W;   // metres per pixel, east
+  const my = (n - s) * Math.PI / 180 * R / H;                    // metres per pixel, north
+  const z = new Float32Array(W * H);
+  for (let k = 0; k < W * H; k++)
+    z[k] = (px[4*k] * dec.rScaler + px[4*k+1] * dec.gScaler + px[4*k+2] * dec.bScaler + dec.offset) * vs;
+  const pos = new Float32Array(W * H * 3), nor = new Float32Array(W * H * 3), uv = new Float32Array(W * H * 2);
+  for (let j = 0; j < H; j++) for (let i = 0; i < W; i++) {
+    const k = j * W + i;
+    pos[3*k] = (i + 0.5) * mx; pos[3*k+1] = -(j + 0.5) * my; pos[3*k+2] = z[k];
+    const zl = z[j*W + Math.max(i-1, 0)], zr = z[j*W + Math.min(i+1, W-1)];
+    const zu = z[Math.max(j-1, 0)*W + i], zd = z[Math.min(j+1, H-1)*W + i];
+    const dx = (zr - zl) / (2 * mx), dy = (zu - zd) / (2 * my);
+    const L = Math.hypot(dx, dy, 1);
+    nor[3*k] = -dx / L; nor[3*k+1] = -dy / L; nor[3*k+2] = 1 / L;
+    uv[2*k] = (i + 0.5) / W; uv[2*k+1] = (j + 0.5) / H;
+  }
+  const idx = new Uint32Array((W - 1) * (H - 1) * 6);
+  let t = 0;
+  for (let j = 0; j < H - 1; j++) for (let i = 0; i < W - 1; i++) {
+    const a = j*W + i, b = a + 1, c = a + W, d2 = c + 1;
+    idx[t++] = a; idx[t++] = c; idx[t++] = b; idx[t++] = b; idx[t++] = c; idx[t++] = d2;
+  }
+  box._z = { z, W, H };
+  return { topology: 'triangle-list',
+    attributes: { POSITION: { value: pos, size: 3 }, NORMAL: { value: nor, size: 3 }, TEXCOORD_0: { value: uv, size: 2 } },
+    indices: { value: idx, size: 1 } };
+}
+
+// ground height (display terrain) at a point, nearest heightmap cell
+function zAt(box, lon, lat) {
+  const { z, W, H } = box._z; const [w, s, e, n] = box.image_bounds;
+  const i = Math.min(W - 1, Math.max(0, Math.floor((lon - w) / (e - w) * W)));
+  const j = Math.min(H - 1, Math.max(0, Math.floor((n - lat) / (n - s) * H)));
+  return z[j * W + i];
+}
+
+// highest ground in the scene, lowest land inside the study box
+function extremes(box) {
+  const { z, W, H } = box._z; const [w, s, e, n] = box.image_bounds; const [bw, bs, be, bn] = box.study_box;
+  let hi = -1e9, hiK = 0, lo = 1e9, loK = 0, sea = false;
+  for (let j = 0; j < H; j++) for (let i = 0; i < W; i++) {
+    const k = j * W + i, v = z[k];
+    if (v > hi) { hi = v; hiK = k; }
+    const lon = w + (i + 0.5) / W * (e - w), lat = n - (j + 0.5) / H * (n - s);
+    const inBox = lon > bw && lon < be && lat > bs && lat < bn;
+    if (inBox && v <= 0.5) sea = true;
+    if (inBox && v > 0.5 && v < lo) { lo = v; loK = k; }
+  }
+  const at = k => [w + ((k % W) + 0.5) / W * (e - w), n - (Math.floor(k / W) + 0.5) / H * (n - s)];
+  return { hi: { pos: at(hiK), m: hi }, lo: { pos: at(loK), m: lo }, seaInBox: sea };
+}
+
+function two(en, zh) { return zh ? `${en}\n${zh}` : en; }
+
+// every name and height label for one scene
+function makeLabels(box, labels, bld) {
+  const out = [];
+  const ext = extremes(box);
+  const near = (a, b) => Math.hypot((a[0] - b[0]) * 111320 * Math.cos(a[1] * Math.PI / 180), (a[1] - b[1]) * 110574) < 250;
+  let peakUsed = false;
+  for (const f of (labels ? labels.features : [])) {
+    const p = f.properties;
+    if (f.geometry.type === 'Point') {
+      const pos = f.geometry.coordinates;
+      if (p.kind === 'peak' && near(pos, ext.hi.pos)) { peakUsed = p; continue; }
+      out.push({ kind: 'place', text: two(p.name, p.name_zh), pos: [pos[0], pos[1], zAt(box, pos[0], pos[1])] });
+    } else if (p.label && p.label_lon !== undefined) {
+      out.push({ kind: p.kind === 'road' ? 'road' : 'line', text: two(p.name, p.name_zh), pos: [p.label_lon, p.label_lat, zAt(box, p.label_lon, p.label_lat)] });
+    }
+  }
+  const hiName = peakUsed ? two(peakUsed.name, peakUsed.name_zh) + '\n' : '';
+  out.push({ kind: 'height', text: `${hiName}${Math.round(ext.hi.m)} m, highest`, pos: [...ext.hi.pos, ext.hi.m] });
+  if (!ext.seaInBox) out.push({ kind: 'height', text: `${Math.round(ext.lo.m)} m, lowest`, pos: [...ext.lo.pos, ext.lo.m] });  // a box that reaches the sea starts at sea level
+  // named high-rises in Penang (Hong Kong has too many to name)
+  if (box.ground_model === 'fabdem') {
+    const seen = new Set();
+    for (const f of bld.features) {
+      const p = f.properties;
+      if (!p.high_rise || !p.name || seen.has(p.name)) continue;
+      seen.add(p.name);
+      const c = f.geometry.type === 'Polygon' ? f.geometry.coordinates[0] : f.geometry.coordinates[0][0];
+      const lon = c.reduce((a, q) => a + q[0], 0) / c.length, lat = c.reduce((a, q) => a + q[1], 0) / c.length;
+      out.push({ kind: 'tower', text: p.name, pos: [lon, lat, p.base_m + p.height_m * sceneJson.vertical_scale] });
+    }
+  }
+  return out;
+}
+
+async function load(key) {
+  if (cache[key]) return cache[key];
+  const box = sceneJson.boxes[key];
+  const bld = lift(await (await fetch(DATA + box.buildings)).json());
+  const slopes = box.slopes ? await (await fetch(DATA + box.slopes)).json() : null;
+  let labels = null;
+  try { const r = await fetch(DATA + 'labels_' + key + '.geojson'); if (r.ok) labels = await r.json(); } catch (e) { labels = null; }
+  const mesh = await makeMesh(box);
+  const plain = await makeTexture(box, null, labels);
+  const withSlopes = slopes ? await makeTexture(box, slopes, labels) : null;
+  const names = makeLabels(box, labels, bld);
+  return (cache[key] = { box, bld, slopes, mesh, plain, withSlopes, names });
+}
+
+function buildingColor(p) {
+  if (!p.high_rise) return [...C.low, 255];
+  if (markOn && !p.ground_ge25) return [...C.highDim, 255];
+  return [...C.high, 255];
+}
+
+// labels that fit: project every label to the screen and drop the less important one where two overlap
+const RANK = { height: 4, place: 3, tower: 3, line: 2, road: 1 };
+let shown = [], viewState = null, declutterTimer = null;
+function declutter() {
+  const d = scene && cache[scene.key];
+  if (!d || !viewState) return;
+  const el = document.getElementById('map');
+  const vp = new deck.WebMercatorViewport({ ...viewState, width: el.clientWidth, height: el.clientHeight });
+  const boxes = [];
+  const order = d.names.map((n, i) => ({ n, i })).sort((a, b) => RANK[b.n.kind] - RANK[a.n.kind] || a.i - b.i);
+  const keep = [];
+  for (const { n } of order) {
+    const [x, y] = vp.project(n.pos);
+    const lines = n.text.split('\n');
+    const w = Math.max(...lines.map(t => [...t].reduce((a, ch) => a + (ch.charCodeAt(0) > 0x2e80 ? 13 : 7), 0))) + 10;
+    const h = lines.length * 15 + 6;
+    const top = n.kind === 'road' ? y - h / 2 : y - 8 - h;
+    const b = [x - w / 2, top, x + w / 2, top + h];
+    if (b[0] < 4 || b[2] > el.clientWidth - 4 || b[1] < 4 || b[3] > el.clientHeight - 4) continue;  // not fully on screen
+    if (boxes.some(o => b[0] < o[2] + 4 && b[2] > o[0] - 4 && b[1] < o[3] + 2 && b[3] > o[1] - 2)) continue;
+    boxes.push(b); keep.push(n);
+  }
+  shown = keep;
+}
+function scheduleDeclutter() {
+  clearTimeout(declutterTimer);
+  declutterTimer = setTimeout(() => { declutter(); render(); }, 120);
+}
+
+function render() {
+  const d = scene && cache[scene.key];
+  if (!d) return;  // still loading
+  const vs = sceneJson.vertical_scale;
+  const tex = (d.withSlopes && slopesOn) ? d.withSlopes : d.plain;
+  deckgl.setProps({ layers: [
+    new deck.SimpleMeshLayer({
+      id: 'terrain-' + scene.key,
+      data: [0],
+      mesh: d.mesh,
+      texture: tex,
+      getPosition: () => [d.box.image_bounds[0], d.box.image_bounds[3], 0],
+      getColor: [255, 255, 255],
+      updateTriggers: { texture: slopesOn },
+      material: { ambient: 0.72, diffuse: 0.38, shininess: 1, specularColor: [0, 0, 0] }
+    }),
+    new deck.GeoJsonLayer({
+      id: 'bld-' + scene.key,
+      data: d.bld,
+      extruded: true,
+      filled: true,
+      stroked: false,
+      pickable: true,
+      getElevation: f => f.properties.height_m * vs,
+      getFillColor: f => buildingColor(f.properties),
+      updateTriggers: { getFillColor: markOn },
+      material: { ambient: 0.45, diffuse: 0.65, shininess: 12, specularColor: [25, 25, 25] }
+    }),
+    namesOn && new deck.ScatterplotLayer({
+      id: 'dots-' + scene.key,
+      data: shown.filter(n => n.kind === 'place' || n.kind === 'height'),
+      getPosition: n => n.pos,
+      getRadius: 4, radiusUnits: 'pixels', stroked: true, getLineWidth: 1.5, lineWidthUnits: 'pixels',
+      getFillColor: n => n.kind === 'height' ? [36, 33, 29] : [255, 255, 255], getLineColor: [36, 33, 29],
+      parameters: { depthTest: false }
+    }),
+    namesOn && new deck.TextLayer({
+      id: 'names-' + scene.key,
+      data: shown,
+      getPosition: n => n.pos,
+      getText: n => n.text,
+      characterSet: 'auto',
+      fontFamily: FONT,
+      fontWeight: 600,
+      getSize: n => n.kind === 'road' ? 12 : 12.5,
+      lineHeight: 1.15,
+      getColor: n => n.kind === 'road' ? [70, 64, 56] : [36, 33, 29],
+      getTextAnchor: 'middle',
+      getAlignmentBaseline: n => n.kind === 'road' ? 'center' : 'bottom',
+      getPixelOffset: n => n.kind === 'road' ? [0, 0] : [0, -8],
+      background: true,
+      getBackgroundColor: n => n.kind === 'road' ? [255, 255, 255, 200] : [250, 247, 241, 235],
+      backgroundBorderRadius: 3,
+      backgroundPadding: [4, 2],
+      parameters: { depthTest: false }
+    })
+  ]});
+}
+
+function flyTo(box, bearing, instant, start) {
+  const b = bearing * Math.PI / 180;
+  let v = { longitude: box.centre[0] + Math.sin(b) * FORWARD_M / (111320 * Math.cos(box.centre[1] * Math.PI / 180)),
+            latitude: box.centre[1] + Math.cos(b) * FORWARD_M / 110574, zoom: 15.25, pitch: 55, bearing };
+  if (start) {
+    // chosen on a 1472 x 851 map; on a smaller map, zoom out just enough to keep the same framing
+    const el = document.getElementById('map');
+    const fit = Math.min(1, el.clientWidth / 1472, el.clientHeight / 851);
+    v = { longitude: start[0], latitude: start[1], zoom: start[2] + Math.log2(fit), pitch: start[3], bearing: start[4] };
+  }
+  viewState = v;
+  const { longitude: lon, latitude: lat, zoom, pitch } = v;
+  bearing = v.bearing;
+  deckgl.setProps({ initialViewState: {
+    longitude: lon, latitude: lat, zoom, pitch, bearing,
+    transitionDuration: instant ? 0 : 1200,
+    transitionInterpolator: instant ? undefined : new deck.FlyToInterpolator()
+  }});
+}
+
+// locator inset: a few background map tiles, with the study boxes drawn on top
+const INSETS = {
+  hk: { centre: [114.172, 22.300], zoom: 11, title: 'Hong Kong (香港)', note: 'Hong Kong Island and Kowloon', boxes: ['hk_midlevels'] },
+  pg: { centre: [100.262, 5.385], zoom: 10, title: 'Penang (Pulau Pinang), Malaysia', note: 'the whole island', boxes: ['pg_tanjung_bungah', 'pg_paya_terubong'] }
+};
+// Esri Light Gray Canvas: plain base, with its place-name layer on top (CARTO tiles now need an API key)
+const TILES = ['https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}',
+               'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}'];
+function worldPx(lon, lat, z) {
+  const n = 256 * Math.pow(2, z), r = lat * Math.PI / 180;
+  return [(lon + 180) / 360 * n, (1 - Math.log(Math.tan(r) + 1 / Math.cos(r)) / Math.PI) / 2 * n];
+}
+function drawInset(key) {
+  const ins = key.startsWith('hk') ? INSETS.hk : INSETS.pg;
+  const frame = document.getElementById('inset-frame');
+  const W = frame.clientWidth, H = frame.clientHeight;
+  const k = W / 220;                                     // smaller inset on phones: same map, scaled
+  const z = ins.zoom, [cx, cy] = worldPx(ins.centre[0], ins.centre[1], z);
+  const x0 = cx - W / 2 / k, y0 = cy - H / 2 / k;       // top-left of the inset in world pixels
+  let html = '';
+  for (let tx = Math.floor(x0 / 256); tx <= Math.floor((x0 + W / k) / 256); tx++)
+    for (let ty = Math.floor(y0 / 256); ty <= Math.floor((y0 + H / k) / 256); ty++) {
+      for (const t of TILES) {
+        const url = t.replace('{z}', z).replace('{x}', tx).replace('{y}', ty);
+        html += `<img src="${url}" onerror="this.style.visibility='hidden'" alt="" style="left:${(tx * 256 - x0) * k}px;top:${(ty * 256 - y0) * k}px;width:${256 * k}px;height:${256 * k}px">`;
+      }
+    }
+  let svg = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">`;
+  for (const b of ins.boxes) {
+    const [w, s, e, n] = sceneJson.boxes[b].study_box;
+    const [ax, ay] = worldPx(w, n, z), [bx, by] = worldPx(e, s, z);
+    const X = (ax - x0) * k, Y = (ay - y0) * k, BW = Math.max(5, (bx - ax) * k), BH = Math.max(5, (by - ay) * k);
+    const on = b === key;
+    svg += `<rect x="${X}" y="${Y}" width="${BW}" height="${BH}" fill="${on ? 'var(--high)' : 'none'}" stroke="var(--ink)" stroke-width="${on ? 1.5 : 1.2}"/>`;
+    if (on) svg += `<circle cx="${X + BW / 2}" cy="${Y + BH / 2}" r="${11 * Math.max(k, 0.7)}" fill="none" stroke="var(--high)" stroke-width="2"/>`;
+  }
+  svg += '</svg>';
+  frame.innerHTML = html + svg;
+  const sc = SCENES.find(s => s.key === key);
+  document.getElementById('inset-cap').innerHTML = `<b>${ins.title}</b><br>Filled box: ${sc.name.replace(/^.*?: /, '')}; map shows ${ins.note}`;
+}
+
+function pct(a, b) { return Math.round(100 * a / b); }
+
+function drawMeasure() {
+  document.getElementById('measure').innerHTML = SCENES.map(s => {
+    const c = sceneJson.boxes[s.key].counts;
+    const p25 = 100 * c.high_rise_ge25 / c.high_rise, p30 = 100 * c.high_rise_ge30 / c.high_rise;
+    return `<div class="mrow${s === scene ? ' on' : ''}">
+      <span class="name">${s.name.replace(': ', ':<br>')}</span>
+      <span class="bar"><i class="b25" style="width:${p25}%"></i><i class="b30" style="width:${p30}%"></i></span>
+      <span class="num">${Math.round(p25)}%</span></div>`;
+  }).join('');
+}
+
+async function show(s, instant) {
+  scene = s;
+  document.querySelectorAll('#scenes button').forEach(b => b.setAttribute('aria-pressed', b.dataset.key === s.key));
+  const hk = s.key === 'hk_midlevels';
+  document.getElementById('opt-slopes-wrap').style.display = hk ? '' : 'none';
+  document.getElementById('lg-tram').style.display = hk ? '' : 'none';
+  document.getElementById('watch').innerHTML = s.watch.map(t => `<p>${t}</p>`).join('');
+  const c = sceneJson.boxes[s.key].counts;
+  document.getElementById('stat').innerHTML =
+    `<b>${s.name}</b>${c.high_rise} high-rises among ${c.buildings.toLocaleString('en')} buildings. ${c.high_rise_ge25} (${pct(c.high_rise_ge25, c.high_rise)}%) have ground at 25&deg; or more within 30 m; ${c.high_rise_ge30} (${pct(c.high_rise_ge30, c.high_rise)}%) at 30&deg; or more.` +
+    (hk ? ` ${sceneJson.boxes[s.key].slopes ? '722 registered slopes.' : ''}` : ' No public slope register.');
+  drawMeasure();
+  drawInset(s.key);
+  history.replaceState(null, '', '?scene=' + s.short);
+  await load(s.key);
+  flyTo(sceneJson.boxes[s.key], s.bearing, instant, s.start);
+  declutter();
+  render();
+}
+
+(async function init() {
+  sceneJson = await (await fetch(DATA + 'scene.json')).json();
+  const root = document.documentElement.style;
+  const rgb = a => `rgb(${a[0]},${a[1]},${a[2]})`;
+  const sc = sceneJson.slope_colours;
+  root.setProperty('--below', rgb(sc.below)); root.setProperty('--ge25', rgb(sc.ge25));
+  root.setProperty('--ge30', rgb(sc.ge30)); root.setProperty('--sea', rgb(sc.sea));
+
+  document.getElementById('scenes').innerHTML = SCENES.map(s => {
+    const c = sceneJson.boxes[s.key].counts;
+    return `<button data-key="${s.key}" aria-pressed="false">${s.name}<small>${c.high_rise} high-rises, ${c.high_rise_ge25} next to ground at 25&deg;+</small></button>`;
+  }).join('');
+  document.querySelectorAll('#scenes button').forEach(b =>
+    b.addEventListener('click', () => show(SCENES.find(s => s.key === b.dataset.key))));
+  document.getElementById('opt-mark').addEventListener('change', e => { markOn = e.target.checked; render(); });
+  document.getElementById('opt-slopes').addEventListener('change', e => { slopesOn = e.target.checked; render(); });
+  document.getElementById('opt-names').addEventListener('change', e => { namesOn = e.target.checked; render(); });
+  document.getElementById('credits').innerHTML = sceneJson.credits.map(t => `<p>${t}</p>`).join('') +
+    '<p>Street names and landmarks: OpenStreetMap contributors (ODbL). Inset map: Esri Light Gray Canvas (Esri, HERE, Garmin, &copy; OpenStreetMap contributors, and the GIS user community)</p>' +
+    '<p><a href="case-study.html">Read the case study</a> (also as a <a href="case-study.pdf">PDF</a>) &middot; <a href="https://github.com/likrentai/hillrise">Code and data on GitHub</a></p>';
+
+  const want = SCENES.find(s => s.short === params.get('scene')) || SCENES[0];
+  await show(want, true);
+  window.__ready = true;
+})();
+</script>
+</body>
+</html>
